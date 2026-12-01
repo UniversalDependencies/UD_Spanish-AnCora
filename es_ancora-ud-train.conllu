@@ -495447,9 +495447,11 @@
 # orig_file_sentence 108#76
 1	DOS	dos	DET	di00p0	Number=Plur|PronType=Ind	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,Title
 2	VISIONES	visión	NOUN	ncfp000	Gender=Fem|Number=Plur	0	root	0:root	_
-3	DEL	del	ADP	sps00	_	4	case	4:case	_
-4	TERROR	terror	NOUN	ncms000	Gender=Masc|Number=Sing	2	nmod	2:nmod	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD,Title)NOCOREF:Gen)|SpaceAfter=No
-5	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
+3-4	DEL	_	_	_	_	_	_	_	_
+3	DE	de	ADP	sps00	_	5	case	5:case	_
+4	EL	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
+5	TERROR	terror	NOUN	ncms000	Gender=Masc|Number=Sing	2	nmod	2:nmod	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD,Title)NOCOREF:Gen)|SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-P-20011102-25-s11
 # text = El rais egipcio y el presidente español expresaron dos visiones algo diferenciadas respecto al problema del terrorismo en el caso palestino.
