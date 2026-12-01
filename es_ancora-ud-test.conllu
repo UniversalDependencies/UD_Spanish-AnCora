@@ -21458,9 +21458,8 @@
 17	siria	sirio	ADJ	aq0fs0	Gender=Fem|Number=Sing	16	amod	16:amod	ArgTem=arg0:agt|Entity=CESSCASTAA200001094361c18)|SpaceAfter=No
 18	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	Entity=(CESSCASTAA200001094361c6-person-2-CorefType:pred.definit,gstype:spec
 19	Faruk	Faruk	PROPN	np00000	_	13	appos	13:appos	MWE=Faruk_Al_Chará|MWEPOS=PROPN
-20-21	Al	_	_	_	_	_	_	_	_
-20	A	a	ADP	_	_	22	case	22:case	_
-21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	_
+20	Al	Al	PROPN	np00000	_	22	case	22:case	ToDo=CollapsedMWT
+21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	ToDo=CollapsedMWTRemove
 22	Chará	Chará	PROPN	_	_	19	flat	19:flat	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	Entity=CESSCASTAA200001094361c6)CESSCASTAA200001094361c6)
 24	en	en	ADP	sps00	_	26	case	26:case	_
@@ -21655,9 +21654,8 @@
 15	siria	sirio	ADJ	aq0fs0	Gender=Fem|Number=Sing	14	amod	14:amod	ArgTem=arg0:agt|Entity=CESSCASTAA200001094361c18)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	Entity=(CESSCASTAA200001094361c6-person-2-CorefType:pred.definit,gstype:spec
 17	Faruk	Faruk	PROPN	np00000	_	11	appos	11:appos	MWE=Faruk_Al_Chará|MWEPOS=PROPN
-18-19	Al	_	_	_	_	_	_	_	_
-18	A	a	ADP	_	_	20	case	20:case	_
-19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
+18	Al	Al	PROPN	np00000	_	20	case	20:case	ToDo=CollapsedMWT
+19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	ToDo=CollapsedMWTRemove
 20	Chará	Chará	PROPN	_	_	17	flat	17:flat	SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	Entity=CESSCASTAA200001094361c6)
 22	ministro	ministro	NOUN	ncms000	Gender=Masc|Number=Sing	11	appos	11:appos	Entity=(CESSCASTAA200001094361c6-person-1-CorefType:pred.definit,gstype:spec

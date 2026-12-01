@@ -5,28 +5,28 @@
        fused is the number of tokens that are split to two or more syntactic words
        The words and fused elements can be omitted if no token is split to smaller syntactic words. -->
   <size>
-    <total><sentences>17662</sentences><tokens>547558</tokens><words>560138</words><fused>12558</fused></total>
-    <train><sentences>14287</sentences><tokens>442892</tokens><words>453040</words><fused>10130</fused></train>
-    <dev><sentences>1654</sentences><tokens>52212</tokens><words>53476</words><fused>1262</fused></dev>
-    <test><sentences>1721</sentences><tokens>52454</tokens><words>53622</words><fused>1166</fused></test>
+    <total><sentences>17662</sentences><tokens>547586</tokens><words>560139</words><fused>12531</fused></total>
+    <train><sentences>14287</sentences><tokens>442909</tokens><words>453041</words><fused>10114</fused></train>
+    <dev><sentences>1654</sentences><tokens>52221</tokens><words>53476</words><fused>1253</fused></dev>
+    <test><sentences>1721</sentences><tokens>52456</tokens><words>53622</words><fused>1164</fused></test>
   </size>
-  <lemmas unique="25952" /><!-- el, de, ,, ., que, en, a, y, él, uno, ", ser, por, su, haber -->
-  <forms unique="38806" /><!-- de, ,, el, la, ., que, en, a, y, ", los, se, un, las, por -->
+  <lemmas unique="25951" /><!-- el, de, ,, ., que, en, a, y, él, uno, ", ser, por, su, haber -->
+  <forms unique="38805" /><!-- de, ,, el, la, ., que, en, a, y, ", los, se, un, las, por -->
   <fusions unique="1095" /><!-- del, al, hacerlo, hacerse, haberse, convertirse, darle, enfrentarse, encontrarse, darse, presentarse, reunirse, situarse, ponerse, producirse -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="17">
     <tag name="ADJ">36941</tag><!-- primero, nuevo, último, pasado, próximo, español, gran, político, mayor, segundo -->
-    <tag name="ADP">87871</tag><!-- de, en, a, por, con, para, entre, sobre, sin, desde -->
+    <tag name="ADP">87843</tag><!-- de, en, a, por, con, para, entre, sobre, sin, desde -->
     <tag name="ADV">18732</tag><!-- no, más, hoy, también, ya, mucho, ayer, sólo, después, ahora -->
     <tag name="AUX">13619</tag><!-- ser, haber, estar, poder, deber, saber, querer, be, sein -->
     <tag name="CCONJ">14914</tag><!-- y, pero, o, e, ni, sino, i, u, bien, ó -->
-    <tag name="DET">84494</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
+    <tag name="DET">84495</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">178</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
     <tag name="NOUN">100526</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
     <tag name="NUM">9183</tag><!-- dos, ciento, tres, cinco, cuatro, ambos, seis, 20, 30, siete -->
     <tag name="PART">2</tag><!-- nicht, to -->
     <tag name="PRON">25202</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
-    <tag name="PROPN">41200</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
+    <tag name="PROPN">41228</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
     <tag name="PUNCT">65625</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
     <tag name="SCONJ">12690</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
     <tag name="SYM">427</tag><!-- %, ibex-35, .14, .23, .46, 23, a, a-7, b, cac-40 -->
@@ -42,7 +42,7 @@
     <feat name="Case" value="Com" upos="PRON">15</feat><!-- conmigo, consigo, contigo -->
     <feat name="Case" value="Dat" upos="PRON">2217</feat><!-- le, se, les, me, nos, te, os -->
     <feat name="Case" value="Nom" upos="PRON">160</feat><!-- yo, tú, Ella -->
-    <feat name="Definite" value="Def" upos="DET,PRON">63366</feat><!-- el, la, los, las, lo, the, les, a, le, o -->
+    <feat name="Definite" value="Def" upos="DET,PRON">63367</feat><!-- el, la, los, las, lo, the, les, a, le, o -->
     <feat name="Definite" value="Ind" upos="DET">9565</feat><!-- un, una, unos, unas, uno -->
     <feat name="Degree" value="Abs" upos="ADJ,DET,PRON">52</feat><!-- muchísimos, importantísimo, mismísimo, altísimo, dificilísimo, importantísima, muchísimas, rapidísimo, altísima, anticuadísimo -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
@@ -54,13 +54,13 @@
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">740</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,AUX,CCONJ,DET,INTJ,NOUN,NUM,PART,PROPN,PUNCT,VERB,X">307</feat><!-- the, de, Baix, les, els, Times, a, le, New, York -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">85919</feat><!-- la, las, una, esta, vez, parte, pesetas, primera, política, esa -->
-    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118644</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
+    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118645</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
     <feat name="Mood" value="Cnd" upos="AUX,VERB">841</feat><!-- sería, podría, habría, debería, podrían, deberían, tendría, estaría, haría, habrían -->
     <feat name="Mood" value="Imp" upos="AUX,VERB">86</feat><!-- mira, vea, digamos, esperemos, hagamos, haz, imaginen, He, Supongamos, lea -->
     <feat name="Mood" value="Ind" upos="AUX,VERB">39231</feat><!-- es, ha, han, fue, está, tiene, son, dijo, había, hay -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">3122</feat><!-- sea, pese, haya, hubiera, pueda, fuera, puedan, sean, tenga, esté -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">72691</feat><!-- los, las, sus, dos, años, han, millones, son, tres, nos -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202895</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202896</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">263</feat><!-- nuestra, nuestro, nuestros, nuestras, vuestra, vuestras -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">249</feat><!-- mi, mis, tu, mío, mía, tus, tuya, tuyo -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">5495</feat><!-- 20, 30, 10, 15, 12, 2, 25, 50, 16, 18 -->
@@ -77,7 +77,7 @@
     <feat name="Poss" value="Yes" upos="DET,PRON">5634</feat><!-- su, sus, mi, nuestra, nuestro, cuyo, cuya, nuestros, mis, nuestras -->
     <feat name="PrepCase" value="Npr" upos="PRON">9941</feat><!-- se, lo, me, nos, la, los, las, te, os -->
     <feat name="PrepCase" value="Pre" upos="PRON">139</feat><!-- mí, sí, ti, conmigo, consigo, contigo, mi -->
-    <feat name="PronType" value="Art" upos="DET">71990</feat><!-- el, la, los, un, las, una, unos, unas, the, les -->
+    <feat name="PronType" value="Art" upos="DET">71991</feat><!-- el, la, los, un, las, una, unos, unas, the, les -->
     <feat name="PronType" value="Dem" upos="DET,PRON">4453</feat><!-- este, esta, esa, ese, eso, estos, lo, mismo, estas, esto -->
     <feat name="PronType" value="Exc" upos="DET,PRON">13</feat><!-- qué -->
     <feat name="PronType" value="Ind" upos="DET,PRON">3806</feat><!-- otros, uno, otro, algunos, otra, otras, una, muchos, algo, unos -->
@@ -128,7 +128,7 @@
     <dep name="csubj">1165</dep>
     <dep name="csubj:pass">5</dep>
     <dep name="dep">264</dep>
-    <dep name="det">84378</dep>
+    <dep name="det">84379</dep>
     <dep name="discourse">7</dep>
     <dep name="dislocated">103</dep>
     <dep name="expl">299</dep>

@@ -107920,9 +107920,8 @@
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec,HomoDD
 17	guerra	guerra	NOUN	ncfs000	Gender=Fem|Number=Sing	14	obl:arg	14:obl:arg	ArgTem=arg2:tem
 18	de	de	ADP	sps00	_	21	case	21:case	_
-19-20	Al	_	_	_	_	_	_	_	MWE=Al_Alamin|MWEPOS=PROPN
-19	A	a	ADP	np0000l	_	25	case	25:case	Entity=(NOCOREF:Spec.location-place-3-gstype:spec|MWE=Al_Alamin|MWEPOS=PROPN
-20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
+19	Al	Al	PROPN	np00000	_	25	case	25:case	Entity=(NOCOREF:Spec.location-place-3-gstype:spec|MWE=Al_Alamin|MWEPOS=PROPN|ToDo=CollapsedMWT
+20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	ToDo=CollapsedMWTRemove
 21	Alamin	Alamin	PROPN	_	_	17	nmod	17:nmod	SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 23	en	en	ADP	sps00	_	25	case	25:case	_
@@ -116219,9 +116218,8 @@
 27	candidato	candidato	NOUN	ncms000	Gender=Masc|Number=Sing	25	conj	25:conj	_
 28	demócrata	demócrata	ADJ	aq0cs0	Number=Sing	27	amod	27:amod	SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	Entity=(CESSCASTA2000022116730c12-person-4-CorefType:pred.definit,gstype:spec
-30-31	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-30	A	a	ADP	np0000p	_	32	case	32:case	MWE=Al_Gore|MWEPOS=PROPN
-31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	_
+30	Al	Al	PROPN	np00000	_	32	case	32:case	MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	ToDo=CollapsedMWTRemove
 32	Gore	Gore	PROPN	_	_	25	appos	25:appos	SpaceAfter=No
 33	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	Entity=CESSCASTA2000022116730c12)CESSCASTA2000022116730c12)
 34	insistiendo	insistir	VERB	vmg0000	VerbForm=Ger	10	xcomp	10:xcomp	ArgTem=argM:adv
@@ -156143,9 +156141,8 @@
 3	Los	el	DET	np0000l	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	ArgTem=argM:loc|Entity=(CESSCASTA2000081610242c14-place-2-CorefType:ident,gstype:spec|MWE=Los_Angeles|MWEPOS=PROPN
 4	Angeles	Angeles	PROPN	_	_	9	obl	9:obl	Entity=CESSCASTA2000081610242c14)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-6-7	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-6	A	a	ADP	np0000p	_	8	case	8:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000081610242c12-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
+6	Al	Al	PROPN	np00000	_	8	case	8:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000081610242c12-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	ToDo=CollapsedMWTRemove
 8	Gore	Gore	PROPN	_	_	9	nsubj	9:nsubj	Entity=CESSCASTA2000081610242c12)
 9	recogió	recoger	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -156346,9 +156343,8 @@
 19	lucha	luchar	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	17	acl	17:acl	_
 19.1	_	_	PRON	p	_	_	_	19:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000081610242c24--1-gstype:gen)
 20	por	por	ADP	sps00	_	23	case	23:case	_
-21-22	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-21	A	a	ADP	np0000p	_	23	case	23:case	ArgTem=arg1:tem|Entity=(CESSCASTA2000081610242c12-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	23:det	_
+21	Al	Al	PROPN	np00000	_	23	case	23:case	ArgTem=arg1:tem|Entity=(CESSCASTA2000081610242c12-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	23:det	ToDo=CollapsedMWTRemove
 23	Gore	Gore	PROPN	_	_	19	obl:arg	19:obl:arg	Entity=CESSCASTA2000081610242c12)|SpaceAfter=No
 24	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
 25	porque	porque	SCONJ	cs	_	28	mark	28:mark	_
@@ -156990,9 +156986,8 @@
 # orig_file_sentence 033#27
 1	Mañana	mañana	ADV	rg	_	11	advmod	11:advmod	ArgTem=argM:tmp|Entity=(CESSCASTA2000081711033c8--11|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
-3-4	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-3	A	a	ADP	np0000p	_	9	case	9:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000081711033c1-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
+3	Al	Al	PROPN	np00000	_	9	case	9:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000081711033c1-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	ToDo=CollapsedMWTRemove
 5	Gore	Gore	PROPN	_	_	11	nsubj	11:nsubj	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 7	de	de	ADP	sps00	_	9	case	9:case	_
@@ -157084,9 +157079,8 @@
 19.1	_	_	PRON	p	_	_	_	20:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000081711033c11--1-CorefType:ident,gstype:gen)
 20	apoyéis	apoyar	VERB	vmsp2p0	Mood=Sub|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	18	ccomp	18:ccomp	ArgTem=arg1:pat
 21	a	a	ADP	sps00	_	24	case	24:case	_
-22-23	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-22	A	a	ADP	np0000p	_	24	case	24:case	ArgTem=arg1:pat|Entity=(CESSCASTA2000081711033c1-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	24:det	_
+22	Al	Al	PROPN	np00000	_	24	case	24:case	ArgTem=arg1:pat|Entity=(CESSCASTA2000081711033c1-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	24:det	ToDo=CollapsedMWTRemove
 24	Gore	Gore	PROPN	_	_	20	obl:arg	20:obl:arg	Entity=CESSCASTA2000081711033c1)
 25	porque	porque	SCONJ	cs	_	28	mark	28:mark	_
 25.1	_	_	PRON	p	_	_	_	26:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTA2000081711033c1-person-1-CorefType:ident,gstype:spec)
@@ -170024,9 +170018,8 @@
 7	"	"	PUNCT	fe	PunctType=Quot	3	punct	3:punct	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 9	afirmó	afirmar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
-10-11	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-10	A	a	ADP	np0000p	_	12	case	12:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000101813809c3--3-CorefType:ident|MWE=Al_Gore|MWEPOS=PROPN
-11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
+10	Al	Al	PROPN	np00000	_	12	case	12:case	ArgTem=arg0:agt|Entity=(CESSCASTA2000101813809c3--3-CorefType:ident|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	ToDo=CollapsedMWTRemove
 12	Gore	Gore	PROPN	_	_	9	nsubj	9:nsubj	Entity=CESSCASTA2000101813809c3)|SpaceAfter=No
 13	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
@@ -182252,9 +182245,8 @@
 34	a	a	ADP	sps00	_	36	case	36:case	_
 35	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	36	det	36:det	Entity=(CESSCASTA2000112015355c7-person-2-gstype:spec(CESSCASTA2000112015355c5-organization-1-CorefType:ident,gstype:spec)
 36	candidato	candidato	NOUN	ncms000	Gender=Masc|Number=Sing	33	obl:arg	33:obl:arg	ArgTem=arg1:pat
-37-38	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-37	A	a	ADP	np0000p	_	39	case	39:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	_
+37	Al	Al	PROPN	np00000	_	39	case	39:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	ToDo=CollapsedMWTRemove
 39	Gore	Gore	PROPN	_	_	36	appos	36:appos	Entity=NOCOREF:Spec.person)CESSCASTA2000112015355c7)
 40	a	a	ADP	sps00	_	41	mark	41:mark	_
 41	superar	superar	VERB	vmn0000	VerbForm=Inf	33	xcomp	33:xcomp	ArgTem=arg2:tem
@@ -186398,9 +186390,8 @@
 43	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	Entity=(CESSCASTA2000121410656c6-person-2-CorefType:pred.definit,gstype:spec
 44	Abdel	Abdel	PROPN	np0000p	_	41	appos	41:appos	MWE=Abdel_Karim_Al_Ariani|MWEPOS=PROPN
 45	Karim	Karim	PROPN	_	_	44	flat	44:flat	_
-46-47	Al	_	_	_	_	_	_	_	_
-46	A	a	ADP	_	_	48	case	48:case	_
-47	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	_
+46	Al	Al	PROPN	np00000	_	48	case	48:case	ToDo=CollapsedMWT
+47	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	ToDo=CollapsedMWTRemove
 48	Ariani	Ariani	PROPN	_	_	44	flat	44:flat	Entity=CESSCASTA2000121410656c6)CESSCASTA2000121410656c6)|SpaceAfter=No
 49	.	.	PUNCT	fp	PunctType=Peri	20	punct	20:punct	_
 
@@ -299820,9 +299811,8 @@
 29	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	det	30:det	Entity=(CESSCASTAA200011074216c6-person-2-gstype:spec(CESSCASTAA200011074216c1-person-1-CorefType:ident,gstype:spec)
 30	rival	rival	NOUN	nccs000	Number=Sing	27	nmod	27:nmod	SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	Entity=(CESSCASTAA200011074216c6-person-4-CorefType:pred.definit,gstype:spec
-32-33	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-32	A	a	ADP	np00000	_	34	case	34:case	MWE=Al_Gore|MWEPOS=PROPN
-33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
+32	Al	Al	PROPN	np00000	_	34	case	34:case	MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	ToDo=CollapsedMWTRemove
 34	Gore	Gore	PROPN	_	_	30	appos	30:appos	SpaceAfter=No
 35	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	Entity=CESSCASTAA200011074216c6)CESSCASTAA200011074216c6)CESSCASTAA200011074216c1)NOCOREF:Gen)
 36	y	y	CCONJ	cc	_	38	cc	38:cc	_
@@ -299992,9 +299982,8 @@
 17	a	a	ADP	spcms	_	19	case	19:case	_
 18	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	_
 19	demócrata	demócrata	NOUN	nccs000	Number=Sing	10	obj	10:obj	ArgTem=arg1:pat|Entity=(CESSCASTAA200011074216c6-person-1-CorefType:ident,gstype:spec
-20-21	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-20	A	a	ADP	np00000	_	22	case	22:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	_
+20	Al	Al	PROPN	np00000	_	22	case	22:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	ToDo=CollapsedMWTRemove
 22	Gore	Gore	PROPN	_	_	19	appos	19:appos	Entity=NOCOREF:Spec.person)CESSCASTAA200011074216c6)|SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 24	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -300311,9 +300300,8 @@
 29	entre	entre	ADP	sps00	_	30	mark	30:mark	_
 30	votar	votar	VERB	vmn0000	VerbForm=Inf	28	xcomp	28:xcomp	ArgTem=arg1:tem
 31	a	a	ADP	sps00	_	34	case	34:case	_
-32-33	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-32	A	a	ADP	np00000	_	34	case	34:case	ArgTem=arg1:pat|Entity=(CESSCASTAA200011074216c6-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
+32	Al	Al	PROPN	np00000	_	34	case	34:case	ArgTem=arg1:pat|Entity=(CESSCASTAA200011074216c6-person-3-CorefType:ident,gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	ToDo=CollapsedMWTRemove
 34	Gore	Gore	PROPN	_	_	30	obl:arg	30:obl:arg	Entity=CESSCASTAA200011074216c6)|SpaceAfter=No
 35	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
 36	en	en	ADP	sps00	_	38	case	38:case	_
@@ -395980,9 +395968,8 @@
 8	entre	entre	ADP	sps00	_	10	case	10:case	_
 9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	Entity=(CESSCASTP2000020240c6-person-2-gstype:spec
 10	vicepresidente	vicepresidente	NOUN	ncms000	Gender=Masc|Number=Sing	7	nmod	7:nmod	ArgTem=arg0:agt
-11-12	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-11	A	a	ADP	np00000	_	13	case	13:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	_
+11	Al	Al	PROPN	np00000	_	13	case	13:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	ToDo=CollapsedMWTRemove
 13	Gore	Gore	PROPN	_	_	10	appos	10:appos	Entity=NOCOREF:Spec.person)CESSCASTP2000020240c6)
 14	y	y	CCONJ	cc	_	17	cc	17:cc	_
 15	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	Entity=(CESSCASTP2000020240c7-person-3-gstype:spec
@@ -399467,9 +399454,8 @@
 54	,	,	PUNCT	fc	PunctType=Comm	56	punct	56:punct	Entity=(CESSCASTP2000030135c3-person-3-CorefType:pred.definit,gstype:spec
 55	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	56	det	56:det	_
 56	vicepresidente	vicepresidente	NOUN	ncms000	Gender=Masc|Number=Sing	52	appos	52:appos	_
-57-58	Al	_	_	_	_	_	_	_	MWE=Al_Gore|MWEPOS=PROPN
-57	A	a	ADP	np00000	_	59	case	59:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN
-58	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	59:det	_
+57	Al	Al	PROPN	np00000	_	59	case	59:case	Entity=(NOCOREF:Spec.person-person-3-gstype:spec|MWE=Al_Gore|MWEPOS=PROPN|ToDo=CollapsedMWT
+58	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	59:det	ToDo=CollapsedMWTRemove
 59	Gore	Gore	PROPN	_	_	56	appos	56:appos	Entity=NOCOREF:Spec.person)CESSCASTP2000030135c3)CESSCASTP2000030135c3)|SpaceAfter=No
 60	.	.	PUNCT	fp	PunctType=Peri	10	punct	10:punct	_
 
@@ -489480,9 +489466,8 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 2	Intifada	Intifada	PROPN	np00000	_	17	nsubj	17:nsubj	ArgTem=arg0:cau|MWE=Intifada_de_Al_Aqsa|MWEPOS=PROPN
 3	de	de	ADP	_	_	6	case	6:case	_
-4-5	Al	_	_	_	_	_	_	_	_
-4	A	a	ADP	_	_	6	case	6:case	_
-5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
+4	Al	Al	PROPN	np00000	_	6	case	6:case	ToDo=CollapsedMWT
+5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	ToDo=CollapsedMWTRemove
 6	Aqsa	Aqsa	PROPN	_	_	2	flat	2:flat	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 8	llamada	llamado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	2	amod	2:amod	_
@@ -518019,9 +518004,8 @@
 22	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 23	organización	organización	NOUN	ncfs000	Gender=Fem|Number=Sing	20	nmod	20:nmod	ArgTem=arg2:tem
 24	terrorista	terrorista	ADJ	aq0cs0	Number=Sing	23	amod	23:amod	ArgTem=arg0:agt
-25-26	Al	_	_	_	_	_	_	_	MWE=Al_Qaida|MWEPOS=PROPN
-25	A	a	ADP	np00000	_	27	case	27:case	Entity=(NOCOREF:Spec.organization-organization-3-gstype:spec|MWE=Al_Qaida|MWEPOS=PROPN
-26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_
+25	Al	Al	PROPN	np00000	_	27	case	27:case	Entity=(NOCOREF:Spec.organization-organization-3-gstype:spec|MWE=Al_Qaida|MWEPOS=PROPN|ToDo=CollapsedMWT
+26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	ToDo=CollapsedMWTRemove
 27	Qaida	Qaida	PROPN	_	_	23	appos	23:appos	Entity=NOCOREF:Spec.organization)
 28	de	de	ADP	sps00	_	29	case	29:case	_
 29	Osama	Osama	PROPN	np00000	_	23	nmod	23:nmod	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Osama_bin_Laden|MWEPOS=PROPN
@@ -528993,9 +528977,8 @@
 28	Caballo	Caballo	PROPN	np00000	_	25	nmod	25:nmod	MWE=Caballo_maldito|MWEPOS=PROPN
 29	maldito	maldito	PROPN	_	_	28	flat	28:flat	_
 30	y	y	CCONJ	cc	_	33	cc	33:cc	_
-31-32	Al	_	_	_	_	_	_	_	MWE=Al_Andalus|MWEPOS=PROPN
-31	A	a	ADP	np00000	_	33	case	33:case	MWE=Al_Andalus|MWEPOS=PROPN
-32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	_
+31	Al	Al	PROPN	np00000	_	33	case	33:case	MWE=Al_Andalus|MWEPOS=PROPN|ToDo=CollapsedMWT
+32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	ToDo=CollapsedMWTRemove
 33	Andalus	Andalus	PROPN	_	_	28	conj	28:conj	Entity=NOCOREF:Gen)|SpaceAfter=No
 34	.	.	PUNCT	fp	PunctType=Peri	17	punct	17:punct	_
 
