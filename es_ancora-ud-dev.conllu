@@ -25491,11 +25491,11 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 2	artillero	artillero	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
 3	Víctor	Víctor	PROPN	np00000	_	2	appos	2:appos	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Víctor_Hugo_"Tucho"_Antelo|MWEPOS=PROPN
-4	Hugo	Hugo	PROPN	_	_	3	flat	3:flat	_
-5	"	"Tucho"	PROPN	_	_	3	flat	3:flat	SpaceAfter=No|ToDo=CheckSplit
-6	Tucho	Tucho	PROPN	_	_	5	dep	5:dep	SpaceAfter=No|ToDo=CheckSplit
-7	"	"	PROPN	_	_	5	dep	5:dep	ToDo=CheckSplit
-8	Antelo	Antelo	PROPN	_	_	3	flat	3:flat	Entity=NOCOREF:Spec.person)NOCOREF:Spec.person)
+4	Hugo	Hugo	PROPN	np00000	_	3	flat	3:flat	_
+5	"	"	PUNCT	fe	_	6	punct	6:punct	SpaceAfter=No
+6	Tucho	Tucho	PROPN	np00000	_	3	flat	3:flat	SpaceAfter=No
+7	"	"	PUNCT	fe	_	6	punct	6:punct	_
+8	Antelo	Antelo	PROPN	np00000	_	3	flat	3:flat	Entity=NOCOREF:Spec.person)NOCOREF:Spec.person)
 9	marcó	marcar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	Entity=(CESSCASTAA200005042181c1--3-gstype:gen,HomoDD
 11	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	12	nummod	12:nummod	_
