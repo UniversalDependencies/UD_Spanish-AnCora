@@ -267251,10 +267251,10 @@
 2	futbolista	futbolista	NOUN	nccs000	Number=Sing	10	nsubj	10:nsubj	ArgTem=arg0:agt
 3	colombiano	colombiano	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	2:amod	_
 4	Carlos	Carlos	PROPN	np00000	_	2	appos	2:appos	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Carlos_"El_PIbe"_Valderrama|MWEPOS=PROPN
-5	"	"	PUNCT	fe	_	7	punct	7:punct	SpaceAfter=No
-6	El	el	DET	da0ms0	_	7	det	7:det	_
+5	"	"	PUNCT	fe	PunctType=Quot	7	punct	7:punct	SpaceAfter=No
+6	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	_
 7	PIbe	pibe	NOUN	ncms000	Gender=Masc|Number=Sing|Typo=Yes	4	flat	4:flat	CorrectForm=Pibe|SpaceAfter=No
-8	"	"	PUNCT	fe	_	7	punct	7:punct	_
+8	"	"	PUNCT	fe	PunctType=Quot	7	punct	7:punct	_
 9	Valderrama	Valderrama	PROPN	np00000	_	4	flat	4:flat	Entity=NOCOREF:Spec.person)CESSCASTAA2000073124289c1)
 10	anunció	anunciar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 11	hoy	hoy	ADV	rg	_	10	advmod	10:advmod	ArgTem=argM:tmp
