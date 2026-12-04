@@ -132838,7 +132838,7 @@
 19-20	del	_	_	_	_	_	_	_	_
 19	de	de	ADP	_	_	21	case	21:case	_
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
-21	G-77,	G-77,	PROPN	_	_	18	flat	18:flat	_
+21	G-77,	G-77,	PROPN	np00000	_	18	flat	18:flat	_
 22	celebrada	celebrado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	18	amod	18:amod	_
 23	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	24	det	24:det	Entity=(NOCOREF:Gen--2-gstype:gen
 24	semana	semana	NOUN	ncfs000	Gender=Fem|Number=Sing	22	obl	22:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)
@@ -138614,7 +138614,7 @@
 2	:	:	PUNCT	fd	PunctType=Colo	3	punct	3:punct	_
 3	1-0	1-0	NUM	dn0000	NumForm=Digit|NumType=Card	1	nummod	1:nummod	Entity=(NOCOREF:Spec.number-number-1-gstype:spec|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	Entity=NOCOREF:Spec.number)
-5	m.14:	.14	SYM	_	_	3	appos	3:appos	Entity=(CESSCASTA2000051813703c21-number-1-gstype:spec)
+5	m.14:	.14	PROPN	np00000	_	3	appos	3:appos	Entity=(CESSCASTA2000051813703c21-number-1-gstype:spec)
 6	Angel	Angel	PROPN	np0000p	_	3	appos	3:appos	Entity=(CESSCASTA2000051813703c1--1-CorefType:ident)|SpaceAfter=No
 7	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
@@ -138623,7 +138623,7 @@
 # orig_file_sentence 037#5
 1	1-1	1-1	NUM	dn0000	NumForm=Digit|NumType=Card	0	root	0:root	Entity=(CESSCASTA2000051813703c45-number-1-gstype:spec|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	Entity=CESSCASTA2000051813703c45)
-3	m.30:	.30	SYM	_	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c23-number-1-gstype:spec)
+3	m.30:	.30	PROPN	np00000	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c23-number-1-gstype:spec)
 4	Riquelme	Riquelme	PROPN	np0000p	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c2--1-CorefType:ident)|SpaceAfter=No
 5	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
@@ -138632,7 +138632,7 @@
 # orig_file_sentence 037#6
 1	2-1	2-1	NUM	dn0000	NumForm=Digit|NumType=Card	0	root	0:root	Entity=(CESSCASTA2000051813703c14-number-1-gstype:spec|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	Entity=CESSCASTA2000051813703c14)
-3	m.47:	.47	SYM	_	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c22-number-1-gstype:spec)
+3	m.47:	.47	PROPN	np00000	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c22-number-1-gstype:spec)
 4	Saviola	Saviola	PROPN	np0000p	_	1	appos	1:appos	Entity=(CESSCASTA2000051813703c3--1-CorefType:ident)|SpaceAfter=No
 5	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
@@ -161207,7 +161207,7 @@
 1	Gol	gol	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	Entity=(CESSCASTA2000091813507c15--1-gstype:gen)|SpaceAfter=No
 2	:	:	PUNCT	fd	PunctType=Colo	3	punct	3:punct	_
 3	0-1,	0-1	NUM	dn0000	NumForm=Digit|NumType=Card	1	nummod	1:nummod	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
-4	m.14:	.14	SYM	_	_	3	appos	3:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
+4	m.14:	.14	PROPN	np00000	_	3	appos	3:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)
 5	Karina	Karina	PROPN	np0000p	_	3	appos	3:appos	Entity=(CESSCASTA2000091813507c1--1-CorefType:ident|MWE=Karina_Masotta|MWEPOS=PROPN
 6	Masotta	Masotta	PROPN	_	_	5	flat	5:flat	Entity=CESSCASTA2000091813507c1)|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
@@ -177355,7 +177355,7 @@
 27	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 28	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	25	obl	25:obl	ArgTem=argM:adv
 29	Hutchison	Hutchison	PROPN	np0000o	_	28	appos	28:appos	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Hutchison_3G|MWEPOS=PROPN
-30	3G	3G	PROPN	_	_	29	flat	29:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)
+30	3G	3G	PROPN	np00000	_	29	flat	29:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)
 31	y	y	CCONJ	cc	_	32	cc	32:cc	_
 32	representa	representar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	conj	25:conj	_
 33	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	34	det	34:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -177413,7 +177413,7 @@
 20	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	17	obl	17:obl	ArgTem=argM:adv
 21	de	de	ADP	sps00	_	22	case	22:case	_
 22	Mannesmann	Mannesmann	PROPN	np0000o	_	20	nmod	20:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Mannesmann_3G|MWEPOS=PROPN
-23	3G	3G	PROPN	_	_	22	flat	22:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)
+23	3G	3G	PROPN	np00000	_	22	flat	22:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)
 24	y	y	CCONJ	cc	_	26	cc	26:cc	_
 25	en	en	ADP	sps00	_	26	case	26:case	_
 26	representación	representación	NOUN	ncfs000	Gender=Fem|Number=Sing	20	conj	20:conj	_
@@ -469238,7 +469238,7 @@
 2	bus	bus	NOUN	ncms000	Gender=Masc|Number=Sing	15	nsubj	15:nsubj	ArgTem=arg1:tem|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 4	matrícula	matrícula	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	Entity=(NOCOREF:Gen--1-gstype:gen
-5	M-9958-TK	m-9958-tk	SYM	_	_	4	appos	4:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)NOCOREF:Gen)
+5	M-9958-TK	m-9958-tk	PROPN	np00000	_	4	appos	4:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)NOCOREF:Gen)
 6	y	y	CCONJ	cc	_	7	cc	7:cc	_
 7	ocupado	ocupado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	4	conj	4:conj	_
 8	por	por	ADP	sps00	_	10	case	10:case	_
