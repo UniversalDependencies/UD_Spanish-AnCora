@@ -5,8 +5,8 @@
        fused is the number of tokens that are split to two or more syntactic words
        The words and fused elements can be omitted if no token is split to smaller syntactic words. -->
   <size>
-    <total><sentences>17662</sentences><tokens>547572</tokens><words>560127</words><fused>12533</fused></total>
-    <train><sentences>14287</sentences><tokens>442904</tokens><words>453038</words><fused>10116</fused></train>
+    <total><sentences>17662</sentences><tokens>547575</tokens><words>560130</words><fused>12533</fused></total>
+    <train><sentences>14287</sentences><tokens>442907</tokens><words>453041</words><fused>10116</fused></train>
     <dev><sentences>1654</sentences><tokens>52214</tokens><words>53469</words><fused>1253</fused></dev>
     <test><sentences>1721</sentences><tokens>52454</tokens><words>53620</words><fused>1164</fused></test>
   </size>
@@ -15,7 +15,7 @@
   <fusions unique="1097" /><!-- del, al, hacerlo, hacerse, haberse, convertirse, darle, enfrentarse, encontrarse, darse, presentarse, reunirse, situarse, ponerse, producirse -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="17">
-    <tag name="ADJ">36941</tag><!-- primero, nuevo, último, pasado, próximo, español, gran, político, mayor, segundo -->
+    <tag name="ADJ">36940</tag><!-- primero, nuevo, último, pasado, próximo, español, gran, político, mayor, segundo -->
     <tag name="ADP">87843</tag><!-- de, en, a, por, con, para, entre, sobre, sin, desde -->
     <tag name="ADV">18732</tag><!-- no, más, hoy, también, ya, mucho, ayer, sólo, después, ahora -->
     <tag name="AUX">13619</tag><!-- ser, haber, estar, poder, deber, saber, querer, be, sein -->
@@ -23,13 +23,13 @@
     <tag name="DET">84468</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">178</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
     <tag name="NOUN">99623</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
-    <tag name="NUM">10087</tag><!-- dos, ciento, tres, cinco, cuatro, 1999, ambos, seis, 20, 2000 -->
+    <tag name="NUM">10088</tag><!-- dos, ciento, tres, cinco, cuatro, 1999, ambos, seis, 20, 2000 -->
     <tag name="PART">2</tag><!-- nicht, to -->
     <tag name="PRON">25204</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
     <tag name="PROPN">41280</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
     <tag name="PUNCT">65624</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
     <tag name="SCONJ">12690</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
-    <tag name="SYM">387</tag><!-- %, a, b, *, -0.7, -0.9, -1.1, 22, 23, 8 -->
+    <tag name="SYM">390</tag><!-- %, a, b, *, -0.7, -0.9, -1.1, 22, 23, 8 -->
     <tag name="VERB">48532</tag><!-- tener, hacer, decir, dar, haber, ir, llegar, ver, querer, poner -->
     <tag name="X">3</tag><!-- hi, ja, som -->
   </tags>
@@ -63,10 +63,10 @@
     <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202891</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">263</feat><!-- nuestra, nuestro, nuestros, nuestras, vuestra, vuestras -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">249</feat><!-- mi, mis, tu, mío, mía, tus, tuya, tuyo -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">6414</feat><!-- 1999, 20, 30, 2000, 10, 15, 12, 1998, 2, 25 -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">6418</feat><!-- 1999, 20, 30, 2000, 10, 15, 12, 1998, 2, 25 -->
     <feat name="NumForm" value="Roman" upos="NUM">121</feat><!-- II, XX, V, VI, XXI, XVIII, XXIII, IX, XIX, XV -->
     <feat name="NumForm" value="Word" upos="NUM">3576</feat><!-- dos, ciento, tres, cinco, cuatro, seis, ambos, siete, diez, ocho -->
-    <feat name="NumType" value="Card" upos="DET,NUM,PRON">10815</feat><!-- dos, ciento, tres, cinco, cuatro, muchos, 1999, seis, 20, 30 -->
+    <feat name="NumType" value="Card" upos="DET,NUM,PRON">10816</feat><!-- dos, ciento, tres, cinco, cuatro, muchos, 1999, seis, 20, 30 -->
     <feat name="NumType" value="Frac" upos="NUM">2</feat><!-- 1-0 -->
     <feat name="NumType" value="Ord" upos="ADJ">2034</feat><!-- primer, primera, últimos, segunda, último, segundo, última, primeros, últimas, primero -->
     <feat name="Person" value="1" upos="AUX,DET,PRON,VERB">3823</feat><!-- me, nos, mi, yo, he, hemos, nosotros, nuestra, creo, nuestro -->
@@ -128,7 +128,7 @@
     <dep name="cop">5617</dep>
     <dep name="csubj">1165</dep>
     <dep name="csubj:pass">5</dep>
-    <dep name="dep">264</dep>
+    <dep name="dep">267</dep>
     <dep name="det">84352</dep>
     <dep name="discourse">7</dep>
     <dep name="dislocated">103</dep>
