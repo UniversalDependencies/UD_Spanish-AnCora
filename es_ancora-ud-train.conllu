@@ -344069,23 +344069,23 @@
 24	produjeron	producir	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	advcl	5:advcl	_
 25	en	en	ADP	sps00	_	26	case	26:case	_
 26	Alemania	Alemania	PROPN	np00000	_	24	obl	24:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)
-27	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	28	punct	28:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
-28	-0,7	-0.7	SYM	_	NumForm=Digit	26	appos	26:appos	SpaceAfter=No|ToDo=CheckSplit
-29	%	%	SYM	_	NumForm=Digit	28	dep	28:dep	SpaceAfter=No|ToDo=CheckSplit
-30	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	28	punct	28:punct	Entity=NOCOREF:Spec.number)|SpaceAfter=No
+27	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	29	punct	29:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
+28	-0,7	-0.7	NUM	dn0000	NumForm=Digit|NumType=Card	29	nummod	29:nummod	SpaceAfter=No
+29	%	%	SYM	_	_	26	appos	26:appos	SpaceAfter=No
+30	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	29	punct	29:punct	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
 32	Italia	Italia	PROPN	np00000	_	26	flat	26:flat	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec(NOCOREF:Spec.organization-organization-1-gstype:spec)|SpaceAfter=No
-33	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
-34	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	35	punct	35:punct	SpaceAfter=No
-35	-0,9	-0.9	SYM	_	NumForm=Digit	32	appos	32:appos	SpaceAfter=No|ToDo=CheckSplit
-36	%	%	SYM	_	NumForm=Digit	35	dep	35:dep	SpaceAfter=No|ToDo=CheckSplit
-37	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	35	punct	35:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
+33	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
+34	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	36	punct	36:punct	SpaceAfter=No
+35	-0,9	-0.9	NUM	dn0000	NumForm=Digit|NumType=Card	36	nummod	36:nummod	SpaceAfter=No
+36	%	%	SYM	_	_	32	appos	32:appos	SpaceAfter=No
+37	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	36	punct	36:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)
 38	y	y	CCONJ	cc	_	39	cc	39:cc	_
 39	Dinamarca	Dinamarca	PROPN	np00000	_	26	conj	26:conj	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec(NOCOREF:Spec.organization-organization-1-gstype:spec)
-40	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	41	punct	41:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
-41	-1,1	-1.1	SYM	_	NumForm=Digit	39	appos	39:appos	SpaceAfter=No|ToDo=CheckSplit
-42	%	%	SYM	_	NumForm=Digit	41	dep	41:dep	SpaceAfter=No|ToDo=CheckSplit
-43	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	41	punct	41:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)|SpaceAfter=No
+40	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	42	punct	42:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
+41	-1,1	-1.1	NUM	dn0000	NumForm=Digit|NumType=Card	42	nummod	42:nummod	SpaceAfter=No
+42	%	%	SYM	_	_	39	appos	39:appos	SpaceAfter=No
+43	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	42	punct	42:punct	Entity=NOCOREF:Spec.number)NOCOREF:Spec.organization)|SpaceAfter=No
 44	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
 
 # sent_id = CESS-CAST-P-19990501-113_c-s7
