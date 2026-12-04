@@ -22,12 +22,12 @@
     <tag name="CCONJ">14914</tag><!-- y, pero, o, e, ni, sino, i, u, bien, ó -->
     <tag name="DET">84468</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">178</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
-    <tag name="NOUN">100528</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
+    <tag name="NOUN">100543</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
     <tag name="NUM">9183</tag><!-- dos, ciento, tres, cinco, cuatro, ambos, seis, 20, 30, siete -->
     <tag name="PART">2</tag><!-- nicht, to -->
     <tag name="PRON">25204</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
     <tag name="PROPN">41224</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
-    <tag name="PUNCT">65639</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
+    <tag name="PUNCT">65624</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
     <tag name="SCONJ">12690</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
     <tag name="SYM">427</tag><!-- %, ibex-35, .14, .23, .46, 23, a, a-7, b, cac-40 -->
     <tag name="VERB">48532</tag><!-- tener, hacer, decir, dar, haber, ir, llegar, ver, querer, poner -->
@@ -54,13 +54,13 @@
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">740</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,AUX,CCONJ,DET,INTJ,NOUN,NUM,PART,PROPN,PUNCT,VERB,X">308</feat><!-- the, de, Baix, les, els, Times, a, le, New, York -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">85919</feat><!-- la, las, una, esta, vez, parte, pesetas, primera, política, esa -->
-    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118620</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
+    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118636</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
     <feat name="Mood" value="Cnd" upos="AUX,VERB">841</feat><!-- sería, podría, habría, debería, podrían, deberían, tendría, estaría, haría, habrían -->
     <feat name="Mood" value="Imp" upos="AUX,VERB">87</feat><!-- mira, vea, digamos, esperemos, hagamos, haz, imaginen, He, Supongamos, lea -->
     <feat name="Mood" value="Ind" upos="AUX,VERB">39231</feat><!-- es, ha, han, fue, está, tiene, son, dijo, había, hay -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">3120</feat><!-- sea, pese, haya, hubiera, pueda, fuera, puedan, sean, tenga, esté -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">72692</feat><!-- los, las, sus, dos, años, han, millones, son, tres, nos -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202871</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202887</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">263</feat><!-- nuestra, nuestro, nuestros, nuestras, vuestra, vuestras -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">249</feat><!-- mi, mis, tu, mío, mía, tus, tuya, tuyo -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">5495</feat><!-- 20, 30, 10, 15, 12, 2, 25, 50, 16, 18 -->
@@ -124,7 +124,7 @@
     <dep name="cc">15008</dep>
     <dep name="ccomp">6082</dep>
     <dep name="compound">1441</dep>
-    <dep name="conj">16018</dep>
+    <dep name="conj">16033</dep>
     <dep name="cop">5617</dep>
     <dep name="csubj">1165</dep>
     <dep name="csubj:pass">5</dep>
@@ -151,7 +151,7 @@
     <dep name="obl:arg">7799</dep>
     <dep name="orphan">1</dep>
     <dep name="parataxis">489</dep>
-    <dep name="punct">65638</dep>
+    <dep name="punct">65623</dep>
     <dep name="root">17662</dep>
     <dep name="vocative">1</dep>
     <dep name="xcomp">5392</dep>
