@@ -24815,7 +24815,7 @@
 23	a	a	ADP	spcms	_	25	case	25:case	_
 24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
 25	índice	índice	NOUN	ncms000	Gender=Masc|Number=Sing	21	obl:arg	21:obl:arg	ArgTem=arg2:atr|Entity=(CESSCASTAA200004096498c13--1
-26	Ibex-35	ibex-35	SYM	_	_	25	appos	25:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)CESSCASTAA200004096498c13)
+26	Ibex-35	ibex-35	PROPN	np00000	_	25	appos	25:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)CESSCASTAA200004096498c13)
 27	e	e	CCONJ	cc	_	28	cc	28:cc	_
 28	Ibex	Ibex	PROPN	np00000	_	25	conj	25:conj	_
 29	complementario	complementario	ADJ	aq0ms0	Gender=Masc|Number=Sing	28	amod	28:amod	SpaceAfter=No
@@ -27984,7 +27984,7 @@
 5	Rosa	Rosa	PROPN	_	_	2	flat	2:flat	Entity=NOCOREF:Spec.person)
 6	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	7	punct	7:punct	Entity=(CESSCASTAA2000062923978c38-organization-2-gstype:spec|SpaceAfter=No
 7	Arrows	Arrows	PROPN	np00000	_	2	flat	2:flat	MWE=Arrows_A21_Supertec|MWEPOS=PROPN
-8	A21	A21	PROPN	_	_	7	flat	7:flat	_
+8	A21	A21	PROPN	np00000	_	7	flat	7:flat	_
 9	Supertec	Supertec	PROPN	_	_	7	flat	7:flat	SpaceAfter=No
 10	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	7	punct	7:punct	Entity=CESSCASTAA2000062923978c38)CESSCASTAA2000062923978c14)
 11	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	12	det	12:det	Entity=(CESSCASTAA2000062923978c2-other-2-CorefType:ident,gstype:spec
@@ -28030,7 +28030,7 @@
 48	Diniz	Diniz	PROPN	_	_	47	flat	47:flat	Entity=NOCOREF:Spec.person)
 49	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	50	punct	50:punct	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec|SpaceAfter=No
 50	Sauber	Sauber	PROPN	np00000	_	46	appos	46:appos	MWE=Sauber_C19_Petronas|MWEPOS=PROPN
-51	C19	C19	PROPN	_	_	50	flat	50:flat	_
+51	C19	C19	PROPN	np00000	_	50	flat	50:flat	_
 52	Petronas	Petronas	PROPN	_	_	50	flat	50:flat	SpaceAfter=No
 53	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	50	punct	50:punct	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 54	,	,	PUNCT	fc	PunctType=Comm	57	punct	57:punct	_
@@ -28246,7 +28246,7 @@
 # orig_file_sentence 006#90
 1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD(CESSCASTAA2000062923978c39--2-gstype:gen,HomoDD
 2	Jordan	Jordan	PROPN	np00000	_	82	nsubj	82:nsubj	ArgTem=arg1:tem|MWE=Jordan_EJ10|MWEPOS=PROPN
-3	EJ10	EJ10	PROPN	_	_	2	flat	2:flat	_
+3	EJ10	EJ10	PROPN	np00000	_	2	flat	2:flat	_
 4-5	del	_	_	_	_	_	_	_	_
 4	de	de	ADP	spcms	_	6	case	6:case	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
@@ -32621,7 +32621,7 @@
 17	reciente	reciente	ADJ	aq0cs0	Number=Sing	18	amod	18:amod	_
 18	campeón	campeón	NOUN	ncms000	Gender=Masc|Number=Sing	23	nsubj	23:nsubj	ArgTem=arg0:agt
 19	mundial	mundial	ADJ	aq0cs0	Number=Sing	18	amod	18:amod	_
-20	sub-18	sub-18	SYM	_	_	18	appos	18:appos	_
+20	sub-18	sub-18	PROPN	np00000	_	18	appos	18:appos	_
 21	Paco	Paco	PROPN	np00000	_	18	appos	18:appos	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Paco_Vallejo|MWEPOS=PROPN
 22	Vallejo	Vallejo	PROPN	_	_	21	flat	21:flat	Entity=NOCOREF:Spec.person)NOCOREF:Spec.person)
 23	perdía	perder	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	conj	8:conj	_
@@ -32972,7 +32972,7 @@
 17-18	del	_	_	_	_	_	_	_	_
 17	de	de	ADP	_	_	16	fixed	16:fixed	_
 18	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	_
-19	km.24	24	SYM	_	_	14	obl	14:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)|SpaceAfter=No
+19	km.24	24	PROPN	np00000	_	14	obl	14:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	Entity=CESSCASTAA2000112620778c4)
 21	a	a	ADP	sps00	_	23	case	23:case	_
 22	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	det	23:det	Entity=(CESSCASTAA2000112620778c5--2-CorefType:ident(CESSCASTAA2000112620778c3--1-CorefType:ident)
@@ -33227,7 +33227,7 @@
 15	hasta	hasta	ADP	sps00	_	18	case	18:case	_
 16	aproximadamente	aproximadamente	ADV	rg	_	18	advmod	18:advmod	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-18	km.12	12	SYM	_	_	11	nummod	11:nummod	Entity=NOCOREF:Spec.number)CESSCASTAA2000112620778c12)CESSCASTAA2000112620778c12)
+18	km.12	12	PROPN	np00000	_	11	nummod	11:nummod	Entity=NOCOREF:Spec.number)CESSCASTAA2000112620778c12)CESSCASTAA2000112620778c12)
 19	y	y	CCONJ	cc	_	21	cc	21:cc	_
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	Mohamed	Mohamed	PROPN	np00000	_	6	conj	6:conj	Entity=(CESSCASTAA2000112620778c13-person-1-gstype:spec|MWE=Mohamed_Erraoui|MWEPOS=PROPN
@@ -40330,7 +40330,7 @@
 7	coche	coche	NOUN	ncms000	Gender=Masc|Number=Sing	5	nmod	5:nmod	ArgTem=argM:mnr|Entity=CESSCASTP1999090238_dc2)
 8	en	en	ADP	sps00	_	10	case	10:case	_
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	Entity=(NOCOREF:Spec.location-place-2-gstype:spec,Title
-10	A-7	a-7	SYM	_	_	2	obl	2:obl	ArgTem=argM:loc|Entity=NOCOREF:Spec.location)|SpaceAfter=No
+10	A-7	a-7	PROPN	np00000	_	2	obl	2:obl	ArgTem=argM:loc|Entity=NOCOREF:Spec.location)|SpaceAfter=No
 11	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-P-19990902-38_d-s2
