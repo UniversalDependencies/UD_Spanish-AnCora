@@ -128241,7 +128241,7 @@
 3	nacionales	nacional	ADJ	aq0cp0	Number=Plur	2	amod	2:amod	_
 4	de	de	ADP	sps00	_	5	case	5:case	_
 5	fútbol	fútbol	NOUN	ncms000	Gender=Masc|Number=Sing	2	nmod	2:nmod	_
-6	sub'23	.23	PROPN	np00000	_	2	nummod	2:nummod	_
+6	sub'23	.23	PROPN	np00000	_	2	appos	2:appos	_
 7	de	de	ADP	sps00	_	8	case	8:case	_
 8	México	México	PROPN	np0000l	_	2	nmod	2:nmod	Entity=(CESSCASTA2000032117070c5-place-1-gstype:spec)CESSCASTA2000032117070c4)
 9	y	y	CCONJ	cc	_	11	cc	11:cc	_
@@ -128309,7 +128309,7 @@
 20	y	y	CCONJ	cc	_	26	cc	26:cc	_
 21	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	Entity=(CESSCASTA2000032117070c4-organization-2-CorefType:ident,gstype:spec
 22	equipo	equipo	NOUN	ncms000	Gender=Masc|Number=Sing	26	nsubj	26:nsubj	ArgTem=arg1:tem
-23	sub'23	.23	PROPN	np00000	_	22	nummod	22:nummod	_
+23	sub'23	.23	PROPN	np00000	_	22	appos	22:appos	_
 24	de	de	ADP	sps00	_	25	case	25:case	_
 25	México	México	PROPN	np0000l	_	22	nmod	22:nmod	Entity=(CESSCASTA2000032117070c5-place-1-CorefType:ident,gstype:spec)CESSCASTA2000032117070c4)
 26	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	2:conj	_
@@ -194898,7 +194898,7 @@
 41	Terra	Terra	PROPN	np00000	_	39	nmod	39:nmod	ArgTem=arg1:tem|Entity=(CESSCASTAA2000012719731c18-organization-1-gstype:spec)
 42	en	en	ADP	sps00	_	44	case	44:case	_
 43	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	44:det	Entity=(CESSCASTAA2000012719731c5-other-2-CorefType:ident,gstype:spec
-44	Ibex-35	ibex-35	PROPN	np00000	_	39	nummod	39:nummod	ArgTem=arg2:loc|Entity=CESSCASTAA2000012719731c5)|SpaceAfter=No
+44	Ibex-35	ibex-35	PROPN	np00000	_	39	nmod	39:nmod	ArgTem=arg2:loc|Entity=CESSCASTAA2000012719731c5)|SpaceAfter=No
 45	,	,	PUNCT	fc	PunctType=Comm	48	punct	48:punct	Entity=(CESSCASTAA2000012719731c8-time-4-gstype:spec
 46	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	_
 47	próximo	próximo	ADJ	aq0ms0	Gender=Masc|Number=Sing	48	amod	48:amod	_
@@ -203217,7 +203217,7 @@
 10	de	de	ADP	sps00	_	12	case	12:case	_
 11	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTAA200002065021c3-organization-2-gstype:spec
 12	selección	selección	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nmod	9:nmod	_
-13	sub`23	23	PROPN	np00000	_	12	nummod	12:nummod	_
+13	sub`23	23	PROPN	np00000	_	12	appos	12:appos	_
 14	de	de	ADP	sps00	_	15	case	15:case	_
 15	Brasil	Brasil	PROPN	np00000	_	12	nmod	12:nmod	Entity=(CESSCASTAA200002065021c19-place-1-gstype:spec)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
