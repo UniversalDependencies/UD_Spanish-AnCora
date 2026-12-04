@@ -2573,7 +2573,7 @@
 48	sentido	sentido	NOUN	ncms000	Gender=Masc|Number=Sing	44	nmod	44:nmod	ArgTem=argM:adv
 49	de	de	ADP	sps00	_	50	case	50:case	_
 50	claro	claro	ADJ	aq0ms0	Gender=Masc|Number=Sing	48	amod	48:amod	_
-51	/	/	PUNCT	fh	PunctType=Colo	52	punct	52:punct	_
+51	/	/	PUNCT	fh	PunctType=Slsh	52	punct	52:punct	_
 52	ilustre	ilustre	ADJ	aq0cs0	Number=Sing	50	conj	50:conj	SpaceAfter=No
 53	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	44	punct	44:punct	_
 54	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	55	aux	55:aux	_
@@ -13611,7 +13611,7 @@
 6	web	web	NOUN	ncfs000	Gender=Fem|Number=Sing	5	nmod	5:nmod	_
 7	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	8	punct	8:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|SpaceAfter=No
 8	www.iber-x.com	www.iber-x.com	PROPN	np0000a	_	5	appos	5:appos	SpaceAfter=No
-9	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	8	punct	8:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)
+9	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	8	punct	8:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.other)
 10	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	Entity=(CESSCASTA2000041612432c18--2-gstype:gen
 11	índice	índice	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	2:obj	ArgTem=arg1:pat
 12	diario	diario	ADJ	aq0ms0	Gender=Masc|Number=Sing	11	amod	11:amod	_
@@ -14077,7 +14077,7 @@
 4	que	que	SCONJ	cs	_	6	mark	6:mark	_
 5	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	6	obl:arg	6:obl:arg	ArgTem=arg2:ben|Entity=(CESSCASTA2000042317037c1-person-1-CorefType:ident,gstype:spec)
 6	gustaría	gustar	VERB	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
-7	"	"	PUNCT	_	PunctType=Quot	8	punct	8:punct	SpaceAfter=No
+7	"	"	PUNCT	fe	PunctType=Quot	8	punct	8:punct	SpaceAfter=No
 8	ver	ver	VERB	vmn0000	VerbForm=Inf	6	csubj	6:csubj	ArgTem=arg1:tem
 9	a	a	ADP	sps00	_	10	case	10:case	_
 10	Mayor	Mayor	PROPN	np0000p	_	8	obj	8:obj	ArgTem=arg1:pat|Entity=(CESSCASTA2000042317037c16-person-1-gstype:spec|MWE=Mayor_Oreja|MWEPOS=PROPN
@@ -15005,7 +15005,7 @@
 17	de	de	ADP	sps00	_	18	case	18:case	_
 18	internet	internet	NOUN	nccn000	_	16	nmod	16:nmod	_
 19	Yahoo	Yahoo	PROPN	np0000o	_	16	appos	16:appos	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|SpaceAfter=No
-20	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	19	punct	19:punct	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)
+20	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	19	punct	19:punct	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)
 21	con	con	ADP	sps00	_	22	case	22:case	_
 22	intenciones	intención	NOUN	ncfp000	Gender=Fem|Number=Plur	8	obl	8:obl	ArgTem=argM:adv|Entity=(NOCOREF:Gen--1-gstype:gen
 23	parecidas	parecido	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	22	amod	22:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
@@ -25492,9 +25492,9 @@
 2	artillero	artillero	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
 3	Víctor	Víctor	PROPN	np00000	_	2	appos	2:appos	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Víctor_Hugo_"Tucho"_Antelo|MWEPOS=PROPN
 4	Hugo	Hugo	PROPN	np00000	_	3	flat	3:flat	_
-5	"	"	PUNCT	fe	_	6	punct	6:punct	SpaceAfter=No
+5	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
 6	Tucho	Tucho	PROPN	np00000	_	3	flat	3:flat	SpaceAfter=No
-7	"	"	PUNCT	fe	_	6	punct	6:punct	_
+7	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	_
 8	Antelo	Antelo	PROPN	np00000	_	3	flat	3:flat	Entity=NOCOREF:Spec.person)NOCOREF:Spec.person)
 9	marcó	marcar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	Entity=(CESSCASTAA200005042181c1--3-gstype:gen,HomoDD
@@ -26683,7 +26683,7 @@
 9	firma	firma	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl:agent	3:obl:agent	ArgTem=arg0:agt
 10	estadounidense	estadounidense	ADJ	aq0cs0	Number=Sing	9	amod	9:amod	_
 11	Penn	Penn	PROPN	np00000	_	9	appos	9:appos	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Penn_,_Schoen_&amp;_Berland|MWEPOS=PROPN|SpaceAfter=No
-12	,	,	PUNCT	_	PunctType=Comm	13	punct	13:punct	_
+12	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 13	Schoen	Schoen	PROPN	_	_	11	flat	11:flat	_
 14	&	&	PROPN	_	_	13	flat	13:flat	_
 15	Berland	Berland	PROPN	_	_	13	flat	13:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)|SpaceAfter=No
@@ -34061,7 +34061,7 @@
 # orig_file_sentence 008#61
 1	2000	2000	NUM	_	NumForm=Digit|NumType=Card	9	obl	9:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=2000_Enero|MWEPOS=NOUN
 2	Enero	Enero	NOUN	_	_	1	nmod	1:nmod	_
-3	/	/	PUNCT	fh	PunctType=Colo	4	punct	4:punct	_
+3	/	/	PUNCT	fh	PunctType=Slsh	4	punct	4:punct	_
 4	Febrero	Febrero	NOUN	_	_	1	conj	1:conj	SpaceAfter=No
 5	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 6	-	-	PUNCT	fg	PunctType=Dash	1	punct	1:punct	Entity=NOCOREF:Spec.date)
@@ -38041,7 +38041,7 @@
 35	vas	ir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	31	parataxis	31:parataxis	_
 36	a	a	ADP	_	_	37	mark	37:mark	_
 37	enterar	enterar	VERB	_	VerbForm=Inf	35	xcomp	35:xcomp	SpaceAfter=No
-38	,	,	PUNCT	_	PunctType=Comm	40	punct	40:punct	_
+38	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
 39	te	tú	PRON	_	Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	40	expl:pv	40:expl:pv	_
 40	vas	ir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	37	conj	37:conj	_
 41	a	a	ADP	_	_	42	mark	42:mark	_
@@ -43337,7 +43337,7 @@
 45	por	por	ADP	_	_	47	case	47:case	_
 46	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	47:det	_
 47	pueblo	pueblo	NOUN	_	_	43	appos	43:appos	SpaceAfter=No
-48	,	,	PUNCT	_	PunctType=Comm	49	punct	49:punct	_
+48	,	,	PUNCT	fc	PunctType=Comm	49	punct	49:punct	_
 49	pero	pero	NOUN	_	_	44	compound	44:compound	_
 50	sin	sin	ADP	_	_	52	case	52:case	_
 51	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	52	det	52:det	_
@@ -55770,7 +55770,7 @@
 # text = Euskadi: dolor y esperanza es el título del programa especial que Antena 3 TV ofrece esta noche (23.55), con motivo de las elecciones vascas.
 # orig_file_sentence 013#34
 1	Euskadi	euskadi	PROPN	np00000	_	8	nsubj	8:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP20010502193c1-other-1-gstype:spec|MWE=Euskadi_:_dolor_y_esperanza|MWEPOS=PROPN|SpaceAfter=No
-2	:	:	PUNCT	_	PunctType=Colo	3	punct	3:punct	_
+2	:	:	PUNCT	fd	PunctType=Colo	3	punct	3:punct	_
 3	dolor	dolor	PROPN	_	_	1	flat	1:flat	_
 4	y	y	CCONJ	_	_	5	cc	5:cc	_
 5	esperanza	esperanza	PROPN	_	_	3	conj	3:conj	Entity=CESSCASTP20010502193c1)
@@ -55908,7 +55908,7 @@
 19	de	de	ADP	sps00	_	21	mark	21:mark	_
 20	Cuba	Cuba	PROPN	nc00000	Gender=Fem|Number=Sing	21	nsubj	21:nsubj	MWE=Cuba_sí_,_yanquis_no|MWEPOS=NOUN
 21	sí	sí	INTJ	_	_	18	acl	18:acl	SpaceAfter=No
-22	,	,	PUNCT	_	PunctType=Comm	24	punct	24:punct	_
+22	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
 23	yanquis	yanqui	NOUN	_	Gender=Masc|Number=Plur	24	nsubj	24:nsubj	_
 24	no	no	INTJ	rn	Polarity=Neg	21	conj	21:conj	Entity=NOCOREF:Gen)
 25	en	en	ADP	sps00	_	27	case	27:case	_
@@ -58574,7 +58574,7 @@
 8	de	de	ADP	sps00	_	9	mark	9:mark	_
 9	responder	responder	VERB	vmn0000	VerbForm=Inf	7	advcl	7:advcl	SpaceAfter=No
 10	:	:	PUNCT	fd	PunctType=Colo	14	punct	14:punct	_
-11	"	"	PUNCT	_	PunctType=Quot	14	punct	14:punct	SpaceAfter=No
+11	"	"	PUNCT	fe	PunctType=Quot	14	punct	14:punct	SpaceAfter=No
 12	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	14	obl:arg	14:obl:arg	ArgTem=arg2:exp|Entity=(CESSCASTP20011202122c10-person-1-CorefType:ident,gstype:spec)
 13	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	14:aux	_
 14	extrañado	extrañar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	ccomp	9:ccomp	ArgTem=arg1:pat
