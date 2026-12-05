@@ -65149,11 +65149,11 @@
 19	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	det	20:det	_
 20	desgracia	desgracia	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	ArgTem=argM:adv|SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
-22	debajo	debajo	ADV	spcms	ExtPos=ADP	25	case	25:case	MWE=debajo_del|MWEPOS=ADP
+22	debajo	debajo	ADV	spcms	_	16	obl:arg	16:obl:arg	MWE=debajo_del|MWEPOS=ADP
 23-24	del	_	_	_	_	_	_	_	_
-23	de	de	ADP	_	_	22	fixed	22:fixed	_
+23	de	de	ADP	_	_	25	case	25:case	_
 24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
-25	agujero	agujero	NOUN	ncms000	Gender=Masc|Number=Sing	16	obl:arg	16:obl:arg	ArgTem=arg2:loc|SpaceAfter=No
+25	agujero	agujero	NOUN	ncms000	Gender=Masc|Number=Sing	22	obl	22:obl	ArgTem=arg2:loc|SpaceAfter=No
 26	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_
 
 # sent_id = 3LB-CAST-dc2-7-s2
@@ -441043,10 +441043,10 @@
 16	poner	poner	VERB	vmn0000	VerbForm=Inf	15	xcomp	15:xcomp	ArgTem=arg1:pat|Entity=(CESSCASTP20001001136c8--1
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Gen--2-gstype:gen
 18	cabeza	cabeza	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obj	16:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-19	debajo	debajo	ADV	sps00	ExtPos=ADP	22	case	22:case	MWE=debajo_de|MWEPOS=ADP
-20	de	de	ADP	_	_	19	fixed	19:fixed	_
+19	debajo	debajo	ADV	sps00	_	16	advmod	16:advmod	MWE=debajo_de|MWEPOS=ADP
+20	de	de	ADP	_	_	22	case	22:case	_
 21	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	22:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-22	pata	pata	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	ArgTem=arg2:loc
+22	pata	pata	NOUN	ncfs000	Gender=Fem|Number=Sing	19	obl	19:obl	ArgTem=arg2:loc
 23	de	de	ADP	sps00	_	25	case	25:case	_
 24	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	Entity=(NOCOREF:Gen--2-gstype:gen
 25	elefante	elefante	NOUN	ncms000	Gender=Masc|Number=Sing	22	nmod	22:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)CESSCASTP20001001136c8)

@@ -30647,10 +30647,10 @@
 29	ETA	ETA	PROPN	np00000	_	27	nmod	27:nmod	Entity=(CESSCASTAA2000092319559c6-organization-1-CorefType:ident,gstype:spec)CESSCASTAA2000092319559c28)
 30	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	31	expl:pv	31:expl:pv	_
 31	metieran	meter	VERB	vmsi3p0	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	22	advcl	22:advcl	_
-32	debajo	debajo	ADV	sps00	ExtPos=ADP	35	case	35:case	MWE=debajo_de|MWEPOS=ADP
-33	de	de	ADP	_	_	32	fixed	32:fixed	_
+32	debajo	debajo	ADV	sps00	_	31	advmod	31:advmod	MWE=debajo_de|MWEPOS=ADP
+33	de	de	ADP	_	_	35	case	35:case	_
 34	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	35	det	35:det	_
-35	piedras	piedra	NOUN	ncfp000	Gender=Fem|Number=Plur	31	obl	31:obl	ArgTem=arg2:loc
+35	piedras	piedra	NOUN	ncfp000	Gender=Fem|Number=Plur	32	obl	32:obl	ArgTem=arg2:loc
 36	y	y	CCONJ	cc	_	39	cc	39:cc	_
 36.1	_	_	PRON	p	_	_	_	39:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000092319559c28--1-CorefType:ident,gstype:gen)
 37	no	no	ADV	rn	Polarity=Neg	39	advmod	39:advmod	_
@@ -30816,13 +30816,13 @@
 21	"	"	PUNCT	fe	PunctType=Quot	17	punct	17:punct	SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 23-24	al	_	_	_	_	_	_	_	MWE=al_margen_de|MWEPOS=ADP
-23	a	a	ADP	sps00	ExtPos=ADP	29	case	29:case	MWE=al_margen_de|MWEPOS=ADP
-24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	fixed	23:fixed	_
-25	margen	margen	NOUN	_	_	23	fixed	23:fixed	_
-26	de	de	ADP	_	_	23	fixed	23:fixed	_
+23	a	a	ADP	sps00	_	25	case	25:case	MWE=al_margen_de|MWEPOS=ADP
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
+25	margen	margen	NOUN	_	_	17	obl	17:obl	_
+26	de	de	ADP	_	_	29	case	29:case	_
 27	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	29:det	Entity=(CESSCASTAA2000092723199c4--3-gstype:gen,HomoDD
 28	negativa	negativo	ADJ	aq0fs0	Gender=Fem|Number=Sing	29	amod	29:amod	_
-29	imagen	imagen	NOUN	ncfs000	Gender=Fem|Number=Sing	17	obl	17:obl	ArgTem=argM:adv
+29	imagen	imagen	NOUN	ncfs000	Gender=Fem|Number=Sing	25	nmod	25:nmod	ArgTem=argM:adv
 30	exterior	exterior	ADJ	aq0cs0	Number=Sing	29	amod	29:amod	_
 31	que	que	PRON	pr0cn000	PronType=Rel	33	nsubj	33:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000092723199c4--1-CorefType:ident,gstype:gen)
 32	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	aux	33:aux	_
@@ -31760,12 +31760,12 @@
 # text = Al contrario de otras épocas, Colombia llegó al proceso del domingo con la promesa de las principales guerrillas izquierdistas, las FARC y el ELN, de que no iban a interferir en los comicios, que de hecho cumplieron, con una sola excepción.
 # orig_file_sentence 007#3
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_contrario_de|MWEPOS=ADP
-1	A	a	ADP	sps00	ExtPos=ADP	6	case	6:case	MWE=Al_contrario_de|MWEPOS=ADP
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	contrario	contrario	NOUN	_	_	1	fixed	1:fixed	_
-4	de	de	ADP	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	3	case	3:case	MWE=Al_contrario_de|MWEPOS=ADP
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	contrario	contrario	NOUN	_	_	9	obl	9:obl	_
+4	de	de	ADP	_	_	6	case	6:case	_
 5	otras	otro	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Ind	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen
-6	épocas	época	NOUN	ncfp000	Gender=Fem|Number=Plur	9	obl	9:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
+6	épocas	época	NOUN	ncfp000	Gender=Fem|Number=Plur	3	nmod	3:nmod	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 8	Colombia	Colombia	PROPN	np00000	_	9	nsubj	9:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)
 9	llegó	llegar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
