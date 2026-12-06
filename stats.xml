@@ -48,8 +48,8 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
     <feat name="Degree" value="Sup" upos="ADJ">174</feat><!-- máximo, máxima, mínimo, máximos, mínimas, mínima, mínimos, pésimo, máximas, óptima -->
     <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">1048</feat><!-- a, junto, respecto, en, pese, por, gracias, debido, además, de -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1799</feat><!-- en, por, a, de, sin, no, sobre, más, un, ni -->
-    <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">316</feat><!-- así, sino, no, es, además, o, junto, esto, más, Cuanto -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1628</feat><!-- en, por, a, de, no, sobre, más, un, ni, tal -->
+    <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">315</feat><!-- así, sino, no, es, además, o, junto, esto, más, Cuanto -->
     <feat name="ExtPos" value="PROPN" upos="VERB">2</feat><!-- Save, Speed -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">728</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,AUX,CCONJ,DET,INTJ,NOUN,NUM,PART,PROPN,PUNCT,VERB,X">308</feat><!-- the, de, Baix, les, els, Times, a, le, New, York -->
@@ -115,13 +115,13 @@
     <dep name="acl">2896</dep>
     <dep name="acl:relcl">7875</dep>
     <dep name="advcl">9223</dep>
-    <dep name="advmod">18826</dep>
+    <dep name="advmod">18655</dep>
     <dep name="amod">29609</dep>
     <dep name="appos">7529</dep>
     <dep name="aux">6339</dep>
     <dep name="aux:pass">922</dep>
-    <dep name="case">78301</dep>
-    <dep name="cc">15005</dep>
+    <dep name="case">78475</dep>
+    <dep name="cc">15004</dep>
     <dep name="ccomp">6082</dep>
     <dep name="compound">1441</dep>
     <dep name="conj">16033</dep>
@@ -136,17 +136,17 @@
     <dep name="expl:impers">365</dep>
     <dep name="expl:pass">2233</dep>
     <dep name="expl:pv">3215</dep>
-    <dep name="fixed">4701</dep>
+    <dep name="fixed">4527</dep>
     <dep name="flat">14240</dep>
     <dep name="list">21</dep>
     <dep name="mark">20024</dep>
-    <dep name="nmod">40639</dep>
+    <dep name="nmod">40640</dep>
     <dep name="nsubj">29239</dep>
     <dep name="nsubj:outer">14</dep>
     <dep name="nsubj:pass">750</dep>
     <dep name="nummod">6044</dep>
     <dep name="obj">23999</dep>
-    <dep name="obl">24535</dep>
+    <dep name="obl">24706</dep>
     <dep name="obl:agent">1287</dep>
     <dep name="obl:arg">7799</dep>
     <dep name="orphan">1</dep>

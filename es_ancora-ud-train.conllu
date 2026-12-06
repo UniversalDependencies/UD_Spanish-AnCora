@@ -641,8 +641,8 @@
 # sent_id = 3LB-CAST-104_c-2-s1
 # text = Sin embargo, los abogados de la empresa indicaron una vez más que proyectan insistir en las apelaciones para impedir que esos remedios "extremos y sin justificación" se lleven a efecto.
 # orig_file_sentence 001#72
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	abogados	abogado	NOUN	ncmp000	Gender=Masc|Number=Plur	9	nsubj	9:nsubj	ArgTem=arg0:agt
@@ -1712,8 +1712,8 @@
 # sent_id = 3LB-CAST-104_c-3-s4
 # text = Sin embargo, la Confederación General del Trabajo (CGT) consideró que el proyecto elaborado por el Movimiento de empresas francesas (Medef) supone "un retroceso social importante" ya que "no da respuesta", entre otras cuestiones, al problema de los parados que no cobran una indemnización (cuatro de cada diez).
 # orig_file_sentence 001#93
-1	Sin	sin	ADP	cc	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 5	Confederación	Confederación	PROPN	np0000o	_	13	nsubj	13:nsubj	ArgTem=arg0:agt|MWE=Confederación_General_del_Trabajo|MWEPOS=PROPN
@@ -4446,8 +4446,8 @@
 # sent_id = 3LB-CAST-104_C-6-s2
 # text = Sin embargo, a lo largo de la década de los noventa se registró un descenso que se calcula entre el 1 y el 2 por ciento.
 # orig_file_sentence 001#45
-1	Sin	sin	ADP	cc	ExtPos=ADV	14	advmod	14:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	a	a	ADP	sps00	_	6	case	6:case	MWE=a_lo_largo_de|MWEPOS=ADP
 5	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	6	det	6:det	_
@@ -9584,8 +9584,8 @@
 # sent_id = 3LB-CAST-2000060104_5-2-s6
 # text = Sin embargo, el presidente de la CIU dijo que compartía algunas de las medidas adoptadas por el presidente Jorge Batlle, como el recorte del gasto público y las desregulaciones, pero advirtió de que el año 2000 "no muestra mejorías y la industria nacional peligra".
 # orig_file_sentence 003#4
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 5	presidente	presidente	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
@@ -13721,8 +13721,8 @@
 # sent_id = 3LB-CAST-204_C-1-s5
 # text = Sin embargo, para estudios de formación de la construcción, sector donde más oferta de empleo existe, sólo hay 172 alumnos matriculados en la CAV.
 # orig_file_sentence 003#95
-1	Sin	sin	ADP	cc	ExtPos=ADV	21	advmod	21:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	21:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	para	para	ADP	sps00	_	5	case	5:case	_
 5	estudios	estudio	NOUN	ncmp000	Gender=Masc|Number=Plur	21	obl	21:obl	ArgTem=argM:fin
@@ -18509,8 +18509,8 @@
 2	más	más	ADV	rg	Degree=Cmp	3	advmod	3:advmod	ArgTem=arg1:tem
 3	agrias	agrio	ADJ	aq0fp0	Gender=Fem|Number=Plur	11	nsubj	11:nsubj	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	11	cop	11:cop	_
 9	entre	entre	ADP	sps00	_	11	case	11:case	_
@@ -22839,8 +22839,8 @@
 # sent_id = 3LB-CAST-211_C-6-s4
 # text = Sin embargo, el que inclinará el fiel de la balanza respecto a Peres o Katsav - del partido de derechas Likud - será, como ocurre últimamente, la formación política ultrarreligiosa sefardí Shas, con 17 de los 120 diputados del Parlamento, y cuyos votantes están divididos respecto a los dos candidatos.
 # orig_file_sentence 005#90
-1	Sin	sin	ADP	rg	ExtPos=ADV	32	advmod	32:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	32	obl	32:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
 5	que	que	PRON	pr0cn000	PronType=Rel	6	nsubj	6:nsubj	ArgTem=arg0:cau
@@ -25360,8 +25360,8 @@
 2	debe	deber	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	3:aux	_
 3	contar	contar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	cc	ExtPos=ADV	3	advmod	3:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	cc	_	6	case	6:case	MWE=sin_embargo|MWEPOS=CCONJ
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	obl	3:obl	SpaceAfter=No
 7	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = 3LB-CAST-a1-5-s6
@@ -28478,8 +28478,8 @@
 14	tras	tras	ADP	sps00	_	15	case	15:case	CxnElt=13:NPN.P
 15	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	13	nmod	13:nmod	CxnElt=13:NPN.N2|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
-17	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	fixed	17:fixed	SpaceAfter=No
+17	sin	sin	ADP	rg	_	18	case	18:case	MWE=sin_embargo|MWEPOS=ADV
+18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 20	como	como	SCONJ	cs	_	26	mark	26:mark	_
 21	si	si	SCONJ	cs	_	26	mark	26:mark	_
@@ -38561,8 +38561,8 @@
 1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	2:det	_
 2	dos	dos	NUM	pn0cp000	Number=Plur|NumForm=Word|NumType=Card	17	nsubj	17:nsubj	ArgTem=arg1:tem
 3	que	que	PRON	pr0cn000	PronType=Rel	7	nsubj	7:nsubj	ArgTem=arg0:agt
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	_
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	_
 6	se	él	PRON	pp3cn000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pass	7:expl:pass	ArgTem=arg1:pat
 7	consideraban	considerar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	2	advcl	2:advcl	_
 8	-	-	PUNCT	fg	PunctType=Dash	10	punct	10:punct	_
@@ -43102,8 +43102,8 @@
 # sent_id = 3LB-CAST-d1-10-s10
 # text = Sin embargo, sabiendo defender se provocan más faltas de ataque con una defensa agresiva, ya que los atacantes necesitan actuar con más velocidad y es más difícil controlar sus acciones.
 # orig_file_sentence 012#56
-1	Sin	sin	ADP	cc	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	sabiendo	saber	AUX	vmg0000	VerbForm=Ger	5	aux	5:aux	_
 5	defender	defender	VERB	vmn0000	VerbForm=Inf	7	advcl	7:advcl	ArgTem=arg1:pat
@@ -46744,8 +46744,8 @@
 # sent_id = 3LB-CAST-d1-5-s2
 # text = Sin embargo, ahora te vemos distinto.
 # orig_file_sentence 013#58
-1	Sin	sin	ADP	cc	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	ahora	ahora	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:tmp
 5	te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	6	obj	6:obj	ArgTem=arg1:pat
@@ -47170,8 +47170,8 @@
 # sent_id = 3LB-CAST-d1-9-s2
 # text = Sin embargo, si hay unanimidad en pensar que los mejores equipos de la NBA son mejores que los nuestros, también se admite que la defensa de ellos es mucho mejor que la nuestra y que probablemente ahí es donde radica la mayor diferencia entre un baloncesto y otro.
 # orig_file_sentence 013#78
-1	Sin	sin	ADP	cc	ExtPos=ADV	24	advmod	24:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	24	obl	24:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 4	si	si	SCONJ	cs	_	5	mark	5:mark	_
 5	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	advcl	24:advcl	CxnElt=24:Conditional-NeutralEpistemic.Protasis@f
@@ -47682,8 +47682,8 @@
 10	Indurain	Indurain	PROPN	_	_	9	flat	9:flat	SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	Entity=NOCOREF:Spec.person)NOCOREF:Spec.person)
 12	y	y	CCONJ	cc	_	18	cc	18:cc	_
-13	sin	sin	ADP	cc	ExtPos=ADV	18	advmod	18:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	fixed	13:fixed	_
+13	sin	sin	ADP	cc	_	14	case	14:case	MWE=sin_embargo|MWEPOS=CCONJ
+14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	18	obl	18:obl	_
 15	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	16:det	_
 16	cimientos	cimiento	NOUN	ncmp000	Gender=Masc|Number=Plur	18	nsubj	18:nsubj	ArgTem=arg1:tem
 17	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	18	expl:pv	18:expl:pv	_
@@ -49084,8 +49084,8 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 2	sábado	sábado	NOUN	_	_	7	obl	7:obl	ArgTem=argM:tmp|Entity=NOCOREF:Spec.date)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	cc	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	cc	_	5	case	5:case	MWE=sin_embargo|MWEPOS=CCONJ
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	hizo	hacer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 8	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	_
@@ -52655,8 +52655,8 @@
 23	huesos	hueso	NOUN	ncmp000	Gender=Masc|Number=Plur	16	obl	16:obl	_
 24	y	y	CCONJ	cc	_	31	cc	31:cc	SpaceAfter=No
 25	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
-26	sin	sin	ADP	cc	ExtPos=ADV	31	advmod	31:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-27	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	26	fixed	26:fixed	SpaceAfter=No
+26	sin	sin	ADP	cc	_	27	case	27:case	MWE=sin_embargo|MWEPOS=CCONJ
+27	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	31	obl	31:obl	SpaceAfter=No
 28	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
 29	muchos	mucho	PRON	pi0mp000	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	31	nsubj	31:nsubj	ArgTem=arg0:agt
 30	los	él	PRON	pp3mpa00	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	31	obj	31:obj	ArgTem=arg1:pat
@@ -56099,8 +56099,8 @@
 # sent_id = 3LB-CAST-dc1-6-s11
 # text = Sin embargo, el exceso de precipitaciones puede acarrear consecuencias catastróficas.
 # orig_file_sentence 016#93
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
 5	exceso	exceso	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
@@ -58868,8 +58868,8 @@
 # sent_id = 3LB-CAST-dc10-3-s10
 # text = Sin embargo, el sistema inmunológico de la persona es incapaz de reconocer esta nueva formación.
 # orig_file_sentence 017#86
-1	Sin	sin	ADP	cc	ExtPos=ADV	11	advmod	11:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
 5	sistema	sistema	NOUN	ncms000	Gender=Masc|Number=Sing	11	nsubj	11:nsubj	ArgTem=arg1:tem
@@ -58969,8 +58969,8 @@
 # text = Y sin embargo son uno de nuestros más encarnizados enemigos.
 # orig_file_sentence 017#90
 1	Y	y	CCONJ	cc	_	5	cc	5:cc	_
-2	sin	sin	ADP	cc	ExtPos=ADV	5	advmod	5:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	fixed	2:fixed	_
+2	sin	sin	ADP	cc	_	3	case	3:case	MWE=sin_embargo|MWEPOS=CCONJ
+3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	_
 4	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	5:cop	_
 5	uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	0	root	0:root	ArgTem=arg2:atr
 6	de	de	ADP	sps00	_	10	case	10:case	_
@@ -59959,8 +59959,8 @@
 # sent_id = 3LB-CAST-dc10-8-s6
 # text = Sin embargo el duelista no sólo debía estar preparado en todo momento; estrategas de oficio conocían perversos ardides para desajustar de alguna manera la igualdad que garantizaban las reglas del juego.
 # orig_file_sentence 018#19
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	_
 3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	_
 4	duelista	duelista	NOUN	nccs000	Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem
 5	no	no	ADV	rn	Polarity=Neg	9	advmod	9:advmod	_
@@ -60644,8 +60644,8 @@
 # orig_file_sentence 018#35
 1	Todavía	todavía	ADV	rg	_	26	advmod	26:advmod	SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
-3	sin	sin	ADP	cc	ExtPos=ADV	26	advmod	26:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	fixed	3:fixed	SpaceAfter=No
+3	sin	sin	ADP	cc	_	4	case	4:case	MWE=sin_embargo|MWEPOS=CCONJ
+4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	26	obl	26:obl	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 6	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	26	obl	26:obl	ArgTem=argM:tmp
 7	más	más	ADV	rg	Degree=Cmp	8	advmod	8:advmod	_
@@ -61478,8 +61478,8 @@
 # sent_id = 3LB-CAST-dc2-1-s6
 # text = Sin embargo, la aparición de los gases asfixiantes en la Gran Guerra produjo un aparente milagro: ninguno de los contendientes se atrevió a usarlos, temerosos de la reacción, también química, del contrario.
 # orig_file_sentence 018#56
-1	Sin	sin	ADP	cc	ExtPos=ADV	14	advmod	14:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	_
 5	aparición	aparición	NOUN	ncfs000	Gender=Fem|Number=Sing	14	nsubj	14:nsubj	ArgTem=arg0:agt
@@ -63378,8 +63378,8 @@
 # sent_id = 3LB-CAST-dc2-2-s4
 # text = Sin embargo, en la práctica resultó no ser tan sencillo.
 # orig_file_sentence 019#9
-1	Sin	sin	ADP	cc	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	en	en	ADP	sps00	_	6	case	6:case	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	_
@@ -64693,8 +64693,8 @@
 # sent_id = 3LB-CAST-dc2-5-s9
 # text = Sin embargo, estas naciones serían también las víctimas más indefensas y propiciatorias, ya que sus deficientes estructuras sanitarias no permitirían ni la pronta identificación del agente agresor, ni desde luego una eficaz atención a los afectados que, a la postre, acabarían además convertidos en vectores de contagio involuntarios.
 # orig_file_sentence 019#47
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	estas	este	DET	dd0fp0	Gender=Fem|Number=Plur|PronType=Dem	5	det	5:det	_
 5	naciones	nación	NOUN	ncfp000	Gender=Fem|Number=Plur	9	nsubj	9:nsubj	ArgTem=arg1:tem
@@ -66639,8 +66639,8 @@
 1	Este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	2	det	2:det	_
 2	cuadro	cuadro	NOUN	ncms000	Gender=Masc|Number=Sing	8	nsubj	8:nsubj	ArgTem=arg0:cau|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	cc	ExtPos=ADV	8	advmod	8:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	cc	_	5	case	5:case	MWE=sin_embargo|MWEPOS=CCONJ
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	8:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux	8:aux	_
 8	cambiado	cambiar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
@@ -68584,8 +68584,8 @@
 # sent_id = 3LB-CAST-dc3-14-s2
 # text = Sin embargo, desde hace algún tiempo también se utiliza como agrupación funcional en la molécula aceptora el grupo cianimino (=N-CN) con el que recientemente se han sintetizado un ya elevado número de nuevas moléculas aceptoras, que junto con los dadores apropiados, han conducido a nuevos compuestos orgánicos conductores.
 # orig_file_sentence 020#57
-1	Sin	sin	ADP	cc	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	desde	desde	ADP	sps00	_	5	mark	5:mark	_
 5	hace	hacer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	10:advcl	ArgTem=argM:tmp
@@ -68748,8 +68748,8 @@
 # sent_id = 3LB-CAST-dc3-2-s1
 # text = Sin embargo, incluso los polímeros con estructura policonjugada son aislantes.
 # orig_file_sentence 020#61
-1	Sin	sin	ADP	cc	ExtPos=ADV	11	advmod	11:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	incluso	incluso	ADV	rg	_	6	advmod	6:advmod	_
 5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	_
@@ -69035,8 +69035,8 @@
 # sent_id = 3LB-CAST-dc3-2-s10
 # text = Sin embargo, esta teoría de bandas no justifica el valor tan elevado de la conductividad para el caso del poliacetileno y otros polímeros a causa, fundamentalmente, de que el número de spines libres, medido por la técnica de resonancia de spin electrónico, es mucho menor del que cabía esperar para justificar la conductividad observada.
 # orig_file_sentence 020#70
-1	Sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	5	det	5:det	_
 5	teoría	teoría	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
@@ -69911,8 +69911,8 @@
 # sent_id = 3LB-CAST-dc3-5-s12
 # text = Sin embargo, los complejos de metalomacrociclos no siempre cristalizan de este modo, y puede no darse el solapamiento de orbitales, perdiéndose así uno de los requerimientos necesarios para la conductividad.
 # orig_file_sentence 020#92
-1	Sin	sin	ADP	cc	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	complejos	complejo	NOUN	ncmp000	Gender=Masc|Number=Plur	10	nsubj	10:nsubj	ArgTem=arg1:tem
@@ -70545,8 +70545,8 @@
 # sent_id = 3LB-CAST-dc3-7-s6
 # text = Sin embargo, los valores de la conductividad eléctrica observados no son especialmente elevados.
 # orig_file_sentence 021#9
-1	Sin	sin	ADP	cc	ExtPos=ADV	14	advmod	14:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	valores	valor	NOUN	ncmp000	Gender=Masc|Number=Plur	14	nsubj	14:nsubj	ArgTem=arg1:tem
@@ -70636,8 +70636,8 @@
 # sent_id = 3LB-CAST-dc3-7-s9
 # text = Sin embargo, la búsqueda de conductores orgánicos no se desarrolló hasta el descubrimiento del potente aceptor de electrones tetraciano-p-quinodima (TCNQ) en 1960 y el potente dador electrónico tetratiafulvaleno (TTF) en 1970, lo que condujo en 1973 a su combinación para formar el complejo n-molecular dadoraceptor (TTF-TCNQ) (fig. 3), con una conductividad semejante a los metales (véase la tabla 1).
 # orig_file_sentence 021#12
-1	Sin	sin	ADP	cc	ExtPos=ADV	11	advmod	11:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	_
 5	búsqueda	búsqueda	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nsubj	11:nsubj	ArgTem=arg1:tem
@@ -71418,8 +71418,8 @@
 # sent_id = 3LB-CAST-dc3-9-s9
 # text = Sin embargo, por debajo de 59 K a cae bruscamente y la sustancia se comporta como un semiconductor, a consecuencia del mencionado - efecto Peierls -, en cierto modo análogo al efecto Jan-Teller.
 # orig_file_sentence 021#33
-1	Sin	sin	ADP	cc	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	por	por	ADP	sps00	ExtPos=ADP	8	case	8:case	MWE=por_debajo_de|MWEPOS=ADP
 5	debajo	debajo	ADV	_	_	4	fixed	4:fixed	_
@@ -72072,8 +72072,8 @@
 # sent_id = 3LB-CAST-e1-1-s5
 # text = Sin embargo, esto no es todo.
 # orig_file_sentence 021#53
-1	Sin	sin	ADP	cc	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	esto	este	PRON	pd0ns000	Number=Sing|PronType=Dem	7	nsubj	7:nsubj	ArgTem=arg1:tem
 5	no	no	ADV	rn	Polarity=Neg	7	advmod	7:advmod	_
@@ -73573,8 +73573,8 @@
 # sent_id = 3LB-CAST-e1-4-s5
 # text = Sin embargo, es lo que queda insinuado en el relato ZZadjNM de lo ocurrido en la sima de ZZlugar y, aún peor, cuando el hidalgo abandona a ZZNM en manos de sus enemigos, en el capítulo ZZcantidad de la segunda parte.
 # orig_file_sentence 021#91
-1	Sin	sin	ADP	cc	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	7	det	7:det	_
@@ -74338,8 +74338,8 @@
 # sent_id = 3LB-CAST-e2-0-s8
 # text = Sin embargo serán probablemente los cultivadores de la filosofía del espíritu los que establezcan explícitamente la distinción entre Naturussenchaften (ciencias naturales) y Kulturwissenchaffen (ciencias de la cultura).
 # orig_file_sentence 022#10
-1	Sin	sin	ADP	cc	ExtPos=ADV	3	advmod	3:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	obl	3:obl	_
 3	serán	ser	AUX	vsif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 4	probablemente	probablemente	ADV	rg	_	3	advmod	3:advmod	ArgTem=argM:adv
 5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	_
@@ -77806,8 +77806,8 @@
 # sent_id = 3LB-CAST-e3-2-s7
 # text = Sin embargo, la dicotomía del a priori formal y la materia empírica le impide, en la Critica de la razón pura, reconocer entre lo sensible y lo intelectual otra distinción que la correspondiente a dos clases de representaciones, de modo que el mundo corpóreo en su totalidad no sería más que el fenómeno en la sensibilidad del sujeto (A,383), lo que vuelve vanos sus intentos de disipar la anfibología de los conceptos de reflexión y de justificar que, en el fenómeno, las categorías subsumen efectiva realidad exterior, puesto que la materia misma no es más que - pura representación del psiquismo, dice (A, 387 y 391), e incluso no es más que ¡mera forma! (Die Materie ist nicht anders -LSB-) (A,385).
 # orig_file_sentence 022#81
-1	Sin	sin	ADP	cc	ExtPos=ADV	16	advmod	16:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	16:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	_
 5	dicotomía	dicotomía	NOUN	ncfs000	Gender=Fem|Number=Sing	16	nsubj	16:nsubj	ArgTem=arg0:agt
@@ -82836,8 +82836,8 @@
 # sent_id = 3LB-CAST-n1-8-s4
 # text = Sin embargo, nadie habla de un pequeño grupo de pioneros, unos 250.000, que ha cruzado la frontera en dirección contraria, que ha marchado al - salvaje Este -, como se dice medio en serio medio en broma.
 # orig_file_sentence 024#46
-1	Sin	sin	ADP	cc	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	nadie	nadie	PRON	pi0cs000	Number=Sing|PronType=Neg	5	nsubj	5:nsubj	ArgTem=arg0:agt
 5	habla	hablar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -84759,8 +84759,8 @@
 # sent_id = 3LB-CAST-r2-12-s1
 # text = Sin embargo, su gestión al frente de Industria - con otra coyuntura económica, sobre todo en los primeros años - se caracterizó, efectivamente, por evitar en todo lo posible una política poco beligerante.
 # orig_file_sentence 025#20
-1	Sin	sin	ADP	cc	ExtPos=ADV	25	advmod	25:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	25	obl	25:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	5:det	ArgTem=arg0:agt
 5	gestión	gestión	NOUN	ncfs000	Gender=Fem|Number=Sing	25	nsubj	25:nsubj	ArgTem=arg0:agt
@@ -87487,8 +87487,8 @@
 14	ex	ex	NOUN	ncms000	_	11	nmod	11:nmod	MWE=ex_ministro|MWEPOS=NOUN
 15	ministro	ministro	NOUN	_	_	14	compound	14:compound	SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	Entity=NOCOREF:Spec.person)
-17	sin	sin	ADP	rg	ExtPos=ADV	20	advmod	20:advmod	MWE=sin_embargo|MWEPOS=ADV
-18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	fixed	17:fixed	_
+17	sin	sin	ADP	rg	_	18	case	18:case	MWE=sin_embargo|MWEPOS=ADV
+18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	20	obl	20:obl	_
 19	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	20:cop	_
 20	contundente	contundente	ADJ	aq0cs0	Number=Sing	0	root	0:root	ArgTem=arg2:atr
 21-22	al	_	_	_	_	_	_	_	_
@@ -89059,8 +89059,8 @@
 # text = Y sin embargo, cuando lo veían salir de la casa instigado por ellas mismas a tragarse el mundo, entonces eran ellas las que se quedaban con el terror de que el hombre no volviera nunca.
 # orig_file_sentence 026#40
 1	Y	y	CCONJ	cc	_	23	cc	23:cc	_
-2	sin	sin	ADP	rg	ExtPos=ADV	23	advmod	23:advmod	MWE=sin_embargo|MWEPOS=ADV
-3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	fixed	2:fixed	SpaceAfter=No
+2	sin	sin	ADP	rg	_	3	case	3:case	MWE=sin_embargo|MWEPOS=ADV
+3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	23	obl	23:obl	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 5	cuando	cuando	SCONJ	cs	_	7	mark	7:mark	_
 6	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	7	nsubj	7:nsubj	ArgTem=arg0:agt
@@ -89190,8 +89190,8 @@
 # sent_id = 3LB-CAST-t1-4-s3
 # text = Sin embargo, él estaba convencido de que una viuda desconsolada, más que cualquier otra mujer, podía llevar adentro la semilla de la felicidad.
 # orig_file_sentence 026#43
-1	Sin	sin	ADP	cc	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=CCONJ
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	cc	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=CCONJ
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	6:nsubj	ArgTem=arg1:tem
 5	estaba	estar	AUX	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	6:cop	_
@@ -89855,8 +89855,8 @@
 3	más	más	ADV	rg	Degree=Cmp	4	advmod	4:advmod	_
 4	temibles	temible	ADJ	aq0cp0	Number=Plur	2	amod	2:amod	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
-6	sin	sin	ADP	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	fixed	6:fixed	SpaceAfter=No
+6	sin	sin	ADP	cc	_	7	case	7:case	MWE=sin_embargo|MWEPOS=CCONJ
+7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 9	empezaron	empezar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 10	tan	tan	NOUN	cs	ExtPos=SCONJ	13	mark	13:mark	MWE=tan_pronto_como|MWEPOS=SCONJ
@@ -91096,8 +91096,8 @@
 # text = Y sin embargo una dama de cartón y purpurina en el sombrero de copa guiñaba el ojo para proponer la fiesta de fin de año, Happy New Year 1984, cincuenta dólares todo incluido.
 # orig_file_sentence 026#97
 1	Y	y	CCONJ	cc	_	15	cc	15:cc	_
-2	sin	sin	ADP	cc	ExtPos=ADV	15	advmod	15:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	fixed	2:fixed	_
+2	sin	sin	ADP	cc	_	3	case	3:case	MWE=sin_embargo|MWEPOS=CCONJ
+3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	15:obl	_
 4	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	_
 5	dama	dama	NOUN	ncfs000	Gender=Fem|Number=Sing	15	nsubj	15:nsubj	ArgTem=arg0:agt
 6	de	de	ADP	sps00	_	7	case	7:case	_
@@ -93243,8 +93243,8 @@
 # text = Y sin embargo, el tibio mar en el que estaba inmerso le prestaba un calor de abrigo, como una manta, un cuerpo de mujer | la sensación de estar en casa un día de otoño, la lluvia más allá de los cristales.
 # orig_file_sentence 028#1
 1	Y	y	CCONJ	cc	_	14	cc	14:cc	_
-2	sin	sin	ADP	cc	ExtPos=ADV	14	advmod	14:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	fixed	2:fixed	SpaceAfter=No
+2	sin	sin	ADP	cc	_	3	case	3:case	MWE=sin_embargo|MWEPOS=CCONJ
+3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	_
 6	tibio	tibio	ADJ	aq0ms0	Gender=Masc|Number=Sing	7	amod	7:amod	_
@@ -99255,8 +99255,8 @@
 11	Ayuntamiento	Ayuntamiento	PROPN	np0000o	_	8	obl	8:obl	ArgTem=argM:loc|Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 13	y	y	CCONJ	cc	_	18	cc	18:cc	_
-14	sin	sin	ADP	cc	ExtPos=ADV	18	advmod	18:advmod	MWE=sin_embargo|MWEPOS=CCONJ
-15	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	fixed	14:fixed	_
+14	sin	sin	ADP	cc	_	15	case	15:case	MWE=sin_embargo|MWEPOS=CCONJ
+15	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	18	obl	18:obl	_
 16	nunca	nunca	ADV	rg	_	18	advmod	18:advmod	ArgTem=argM:tmp
 17	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	18	aux	18:aux	_
 18	mostrado	mostrar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	3:conj	_
@@ -101275,8 +101275,8 @@
 1	En	en	ADP	sps00	_	2	case	2:case	_
 2	1994	1994	NUM	dn0000	NumForm=Digit|NumType=Card	7	obl	7:obl	ArgTem=argM:tmp|Entity=(CESSCASTA2000011912375c39--1-CorefType:ident)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 6.1	_	_	PRON	p	_	_	_	7:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000011912375c3-person-1-CorefType:ident,gstype:spec)
 7	rompió	romper	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -102818,8 +102818,8 @@
 39	y	y	CCONJ	cc	_	40	cc	40:cc	_
 40	1999	1999	NUM	dn0000	NumForm=Digit|NumType=Card	38	conj	38:conj	Entity=NOCOREF:Spec.date)CESSCASTA2000012014013c7)CESSCASTA2000012014013c6)NOCOREF:Gen)|SpaceAfter=No
 41	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
-42	sin	sin	ADP	cc	_	0	root	0:root	MWE=sin_embargo|MWEPOS=CCONJ
-43	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	42	fixed	42:fixed	_
+42	sin	sin	ADP	cc	_	43	case	43:case	MWE=sin_embargo|MWEPOS=CCONJ
+43	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	0	root	0:root	_
 44	sólo	sólo	ADV	rg	_	46	advmod	46:advmod	ArgTem=argM:adv|Entity=(CESSCASTA2000012014013c12--3
 45	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	46	aux:pass	46:aux:pass	_
 46	localizados	localizar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	42	parataxis	42:parataxis	_
@@ -104227,8 +104227,8 @@
 # sent_id = CESS-CAST-A-20000121-14635-s14
 # text = Sin embargo, el tiempo pasa, los costes siguen subiendo y con ellos el malestar de la población, que el Gobierno intenta aplacar con el análisis de la posible eliminación de aranceles a productos básicos con el fin de abrir paso a la importación.
 # orig_file_sentence 039#49
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	Entity=(CESSCASTA2000012114635c33--6|MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	Entity=(CESSCASTA2000012114635c33--6|MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	6	nsubj	6:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
@@ -105498,8 +105498,8 @@
 # sent_id = CESS-CAST-A-20000125-17655-s5
 # text = Sin embargo y contra toda previsión de la administración, en los últimos seis años el desempleo ha crecido de manera alarmante y hoy alcanza a más del 30 por ciento de la población activa.
 # orig_file_sentence 046#78
-1	Sin	sin	ADP	rg	ExtPos=ADV	19	advmod	19:advmod	ArgTem=argM:adv|MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	rg	_	2	case	2:case	ArgTem=argM:adv|MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	_
 3	y	y	CCONJ	cc	_	6	cc	6:cc	_
 4	contra	contra	ADP	sps00	_	6	case	6:case	_
 5	toda	todo	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Tot	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -106436,8 +106436,8 @@
 # sent_id = CESS-CAST-A-20000125-17784-s12
 # text = Sin embargo, la Comisión Europea propondrá, como ya adelantó Prodi en Helsinki, que se aborden otra serie de asuntos, entre ellos la posibilidad de recurrir a la "cooperación reforzada" para que los Estados que quieran realizar políticas en común no se vean frenados por el resto, como sucede ahora en materia de armonización fiscal, por ejemplo.
 # orig_file_sentence 047#22
-1	Sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTA2000012517784c6-organization-2-CorefType:ident,gstype:spec
 5	Comisión	Comisión	PROPN	np0000o	_	7	nsubj	7:nsubj	ArgTem=arg0:agt|MWE=Comisión_Europea|MWEPOS=PROPN
@@ -109929,8 +109929,8 @@
 # sent_id = CESS-CAST-A-20000216-13146-s7
 # text = Sin embargo, la explosión de otra bomba colocada por el mismo comando en esa ciudad española ese mismo día costó la vida al sargento Miguel Angel Ayllón Díez-González e hirió a cuatro personas: el capitán Antonio Duque Manzano y el alférez Antonio Granado Bermejo, así como los civiles Manuel Espino Madueño y su esposa, Antonia Lara Andreu.
 # orig_file_sentence 036#25
-1	Sin	sin	ADP	rg	ExtPos=ADV	21	advmod	21:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	21:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTA2000021613146c17--2-gstype:gen,HomoDD
 5	explosión	explosión	NOUN	ncfs000	Gender=Fem|Number=Sing	21	nsubj	21:nsubj	ArgTem=arg1:tem
@@ -112676,8 +112676,8 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTA2000021814710c28-organization-2-CorefType:ident,gstype:spec
 2	organización	organización	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=CESSCASTA2000021814710c28)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	agrega	agregar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	que	que	SCONJ	cs	_	17	mark	17:mark	_
@@ -112821,8 +112821,8 @@
 2	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	Entity=(CESSCASTA2000021814710c32-person-2-CorefType:ident,gstype:spec
 3	analista	analista	NOUN	nccs000	Number=Sing	11	obl	11:obl	Entity=CESSCASTA2000021814710c32)|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	esas	ese	PRON	pd0fp000	Gender=Fem|Number=Plur|PronType=Dem	11	nsubj	11:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
 9	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	_
@@ -120052,8 +120052,8 @@
 10	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	11	expl:pv	11:expl:pv	_
 11	negó	negar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
-13	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	fixed	13:fixed	SpaceAfter=No
+13	sin	sin	ADP	rg	_	14	case	14:case	MWE=sin_embargo|MWEPOS=ADV
+14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 16	a	a	ADP	sps00	_	17	mark	17:mark	_
 17	responder	responder	VERB	vmn0000	VerbForm=Inf	11	xcomp	11:xcomp	ArgTem=arg1:tem
@@ -121405,8 +121405,8 @@
 38	PSOE	PSOE	PROPN	np0000o	_	32	obl	32:obl	ArgTem=argM:adv|SpaceAfter=No
 39	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	_
 40	que	que	PRON	pr0cn000	PronType=Rel	43	nsubj	43:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTA2000031310084c4-organization-1-CorefType:ident,gstype:spec)
-41	sin	sin	ADP	rg	ExtPos=ADV	43	advmod	43:advmod	MWE=sin_embargo|MWEPOS=ADV
-42	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	41	fixed	41:fixed	_
+41	sin	sin	ADP	rg	_	42	case	42:case	MWE=sin_embargo|MWEPOS=ADV
+42	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	43	obl	43:obl	_
 43	sigue	seguir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	38	acl:relcl	38:acl:relcl	_
 44	siendo	ser	AUX	vsg0000	VerbForm=Ger	46	cop	46:cop	_
 45	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	46	det	46:det	Entity=(CESSCASTA2000031310084c4-organization-2-CorefType:pred.definit,gstype:spec
@@ -124169,8 +124169,8 @@
 1	Cárdenas	Cárdenas	PROPN	np0000p	_	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000031814944c14-person-1-CorefType:ident,gstype:spec|MWE=Cárdenas_Gutiérrez|MWEPOS=PROPN
 2	Gutiérrez	Gutiérrez	PROPN	_	_	1	flat	1:flat	Entity=CESSCASTA2000031814944c14)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	admitió	admitir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 8	que	que	SCONJ	cs	_	13	mark	13:mark	_
@@ -127176,8 +127176,8 @@
 # sent_id = CESS-CAST-A-20000320-16577-s11
 # text = Sin embargo, dijo que Trinidad se había equivocado al no quererle dar la revancha a De La Hoya en la categoría de los pesos wélter porque era la pelea que todos los aficionados estaban esperando.
 # orig_file_sentence 043#98
-1	Sin	sin	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 3.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000032016577c20-person-1-CorefType:ident,gstype:spec)
 4	dijo	decir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -127766,8 +127766,8 @@
 # sent_id = CESS-CAST-A-20000321-16875-s5
 # text = Sin embargo, Bell resaltó el gran esfuerzo que el Gobierno está haciendo y enumeró los avances logrados en los últimos años en materia de protección de la población civil y de los defensores de derechos humanos, la tipificación en el Código Penal del reclutamiento de menores o las investigaciones de los presuntos delitos cometidos por miembros de las Fuerzas Armadas.
 # orig_file_sentence 044#72
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Bell	Bell	PROPN	np0000p	_	5	nsubj	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000032116875c1-person-1-CorefType:ident,gstype:spec)
 5	resaltó	resaltar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -130090,8 +130090,8 @@
 # sent_id = CESS-CAST-A-20000322-18381-s5
 # text = Sin embargp, el manejador de los Yanquis, Joe Torre, dijo que, aunque el equipo no ganase ni un solo partido más en el campo de entrenamiento, su confianza en los jugadores es completa.
 # orig_file_sentence 047#90
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargp|MWEPOS=ADV
-2	embargp	embargp	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargp|MWEPOS=ADV
+2	embargp	embargp	NOUN	_	_	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTA2000032218381c8-person-2-gstype:spec
 5	manejador	manejador	NOUN	nc00000	_	13	nsubj	13:nsubj	ArgTem=arg0:agt
@@ -130631,8 +130631,8 @@
 # sent_id = CESS-CAST-A-20000322-18381-s17
 # text = Sin embargo, este año sólo han sido cinco triunfos en los partidos de exhibición y la marca ha hecho que a Steinbrenner, que llegó feliz a su cuartel de Legends Field en Tampa (Florida), se le haya ido la sonrisa de su cara y no se sienta cómodo.
 # orig_file_sentence 048#2
-1	Sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	5	det	5:det	Entity=(CESSCASTA2000032218381c6--2-CorefType:ident,gstype:gen
 5	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	10:obl	ArgTem=argM:tmp|Entity=CESSCASTA2000032218381c6)
@@ -131001,8 +131001,8 @@
 27	territoriales	territorial	ADJ	aq0cp0	Number=Plur	26	amod	26:amod	Entity=NOCOREF:Gen)
 28	pero	pero	CCONJ	cc	_	34	cc	34:cc	SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
-30	sin	sin	ADP	rg	ExtPos=ADV	34	advmod	34:advmod	MWE=sin_embargo|MWEPOS=ADV
-31	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	30	fixed	30:fixed	SpaceAfter=No
+30	sin	sin	ADP	rg	_	31	case	31:case	MWE=sin_embargo|MWEPOS=ADV
+31	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	34	obl	34:obl	SpaceAfter=No
 32	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 32.1	_	_	PRON	p	_	_	_	34:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000032318827c4-person-1-CorefType:ident,gstype:spec)
 33	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	aux	34:aux	_
@@ -134157,8 +134157,8 @@
 13	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	14:aux	_
 14	presumir	presumir	VERB	vmn0000	VerbForm=Inf	0	root	0:root	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
-16	sin	sin	ADP	rg	ExtPos=ADV	14	advmod	14:advmod	MWE=sin_embargo|MWEPOS=ADV
-17	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	fixed	16:fixed	SpaceAfter=No
+16	sin	sin	ADP	rg	_	17	case	17:case	MWE=sin_embargo|MWEPOS=ADV
+17	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 18	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
 19	de	de	ADP	sps00	_	21	mark	21:mark	_
 20	ser	ser	AUX	vsn0000	VerbForm=Inf	21	cop	21:cop	ArgTem=arg1:tem
@@ -151842,8 +151842,8 @@
 # sent_id = CESS-CAST-A-20000718-13774-s4
 # text = Sin embargo, Schuttler logró finalmente la victoria y con un resultado de 6-4, 4-6 y 6-3 consiguió el pasaporte para la segunda ronda, en la que se enfrentará a su compatriota Tommy Haas, sexto cabeza de serie del torneo de Stuttgart, dotado con un millón de dólares en premios.
 # orig_file_sentence 037#72
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Schuttler	Schuttler	PROPN	np0000p	_	5	nsubj	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000071813774c3-person-1-CorefType:ident,gstype:spec)
 5	logró	lograr	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -157227,8 +157227,8 @@
 # sent_id = CESS-CAST-A-20000817-11033-s9
 # text = Sin embargo, el padre de Albert Gore, del mismo nombre, llegó a ser senador.
 # orig_file_sentence 033#34
-1	Sin	sin	ADP	rg	ExtPos=ADV	15	advmod	15:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	15:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 5	padre	padre	NOUN	ncms000	Gender=Masc|Number=Sing	15	nsubj	15:nsubj	ArgTem=arg1:tem
@@ -159731,8 +159731,8 @@
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 3	miércoles	miércoles	NOUN	_	_	1	obl	1:obl	Entity=NOCOREF:Spec.date)|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	Sotomayor	Sotomayor	PROPN	np0000p	_	9	nsubj	9:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000091410080c2-person-1-CorefType:ident,gstype:spec)
 9	afirmó	afirmar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -161074,8 +161074,8 @@
 3	socialcristiano	socialcristiano	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	2:amod	Entity=CESSCASTA2000091612406c1)
 4	cree	creer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
-6	sin	sin	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=sin_embargo|MWEPOS=ADV
-7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	fixed	6:fixed	SpaceAfter=No
+6	sin	sin	ADP	rg	_	7	case	7:case	MWE=sin_embargo|MWEPOS=ADV
+7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 9	que	que	SCONJ	cs	_	10	mark	10:mark	_
 10	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	4:ccomp	ArgTem=arg1:pat
@@ -175020,8 +175020,8 @@
 # sent_id = CESS-CAST-A-20001021-17249-s8
 # text = Sin embargo, presentó una queja ante el Ministerio de Relaciones Exteriores alegando que el domicilio del funcionario fue allanado al incumplir convenios internacionales sobre la inviolabilidad de domicilio e inmunidad de los diplomáticos.
 # orig_file_sentence 046#4
-1	Sin	sin	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 3.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000102117249c15-organization-1-CorefType:ident,gstype:spec)
 4	presentó	presentar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -176358,8 +176358,8 @@
 11	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTA2000102217992c3--2-CorefType:dx.token
 12	situación	situación	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	4:obl	SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
-14	sin	sin	ADP	rg	ExtPos=ADV	12	advmod	12:advmod	MWE=sin_embargo|MWEPOS=ADV
-15	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	fixed	14:fixed	SpaceAfter=No
+14	sin	sin	ADP	rg	_	15	case	15:case	MWE=sin_embargo|MWEPOS=ADV
+15	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	nmod	12:nmod	SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
 17	de	de	ADP	sps00	_	19	case	19:case	_
 18	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	19:det	ArgTem=arg3:ori|Entity=(CESSCASTA2000102217992c3--2-CorefType:ident
@@ -179341,8 +179341,8 @@
 29	transatlántica	transatlántico	ADJ	aq0fs0	Gender=Fem|Number=Sing	28	amod	28:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 30	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
 31	"	"	PUNCT	fe	PunctType=Quot	32	punct	32:punct	SpaceAfter=No
-32	sin	sin	ADP	cc	_	0	root	0:root	MWE=sin_embargo|MWEPOS=CCONJ
-33	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	32	fixed	32:fixed	SpaceAfter=No
+32	sin	sin	ADP	cc	_	33	case	33:case	MWE=sin_embargo|MWEPOS=CCONJ
+33	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	0	root	0:root	SpaceAfter=No
 34	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	Entity=(CESSCASTA2000111410209c6--10
 35	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	36:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 36	papel	papel	NOUN	ncms000	Gender=Masc|Number=Sing	43	nsubj	43:nsubj	ArgTem=arg1:tem
@@ -189958,8 +189958,8 @@
 # sent_id = CESS-CAST-A-20001221-15989-s9
 # text = Sin embargo, poco más tarde, el 18 de junio, el lanzador fue colocado en la lista de jugadores lesionados con un fuerte dolor en la espalda provocado por una degeneración en los discos de la columna vertebral.
 # orig_file_sentence 042#79
-1	Sin	sin	ADP	rg	ExtPos=ADV	16	advmod	16:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	16:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	poco	poco	ADV	rg	_	5	advmod	5:advmod	_
 5	más	más	ADV	rg	Degree=Cmp	6	advmod	6:advmod	_
@@ -200159,8 +200159,8 @@
 31	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 32	Balaguer	Balaguer	PROPN	np00000	_	40	nsubj	40:nsubj	ArgTem=arg1:tem|Entity=CESSCASTAA2000012921391c1)|SpaceAfter=No
 33	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	_
-34	sin	sin	ADP	rg	ExtPos=ADV	40	advmod	40:advmod	MWE=sin_embargo|MWEPOS=ADV
-35	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	34	fixed	34:fixed	SpaceAfter=No
+34	sin	sin	ADP	rg	_	35	case	35:case	MWE=sin_embargo|MWEPOS=ADV
+35	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	40	obl	40:obl	SpaceAfter=No
 36	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	_
 37	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	cop	40:cop	_
 38	en	en	ADP	sps00	_	40	case	40:case	_
@@ -202489,8 +202489,8 @@
 # sent_id = CESS-CAST-AA-20000204-3865-s8
 # text = Sin embargo, ex canciller y ex presidente de la CDU afirmó hoy no haber sabido nada de las cuentas en Suiza.
 # orig_file_sentence 063#60
-1	Sin	sin	ADP	rg	ExtPos=ADV	12	advmod	12:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	12:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	Entity=(CESSCASTAA200002043865c19-person-3-CorefType:ident,gstype:spec
 4	ex	ex	ADJ	aq0cn0	_	5	amod	5:amod	_
 5	canciller	canciller	NOUN	nccs000	Number=Sing	12	nsubj	12:nsubj	ArgTem=arg0:agt
@@ -210433,8 +210433,8 @@
 14	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 15	quien	quien	PRON	pr0cs000	Number=Sing|PronType=Rel	21	nsubj	21:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000022420033c1-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
-17	sin	sin	ADP	rg	ExtPos=ADV	21	advmod	21:advmod	MWE=sin_embargo|MWEPOS=ADV
-18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	fixed	17:fixed	SpaceAfter=No
+17	sin	sin	ADP	rg	_	18	case	18:case	MWE=sin_embargo|MWEPOS=ADV
+18	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	21:obl	SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 20	no	no	ADV	rn	Polarity=Neg	21	advmod	21:advmod	_
 21	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	13:acl:relcl	_
@@ -216287,8 +216287,8 @@
 # sent_id = CESS-CAST-AA-20000303-2938-s4
 # text = Sin embargo, se puede decir, según Aparicio, que "ha mejorado distintas prestaciones e incluso ha creado nuevas formas de protección social".
 # orig_file_sentence 061#62
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pass	6:expl:pass	_
 5	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	6:aux	_
@@ -218258,8 +218258,8 @@
 # sent_id = CESS-CAST-AA-20000306-4287-s5
 # text = Sin embargo, Galloway comentó que sospechaba que "cuando la noticia se hizo pública el jueves, alguien, en algún lugar, quizás con mayor agudeza para las relaciones públicas que el Ministerio, sugirió que la acción aliviaría la política de sanciones contra Irak, que provoca la muerte de 7.000 niños al mes".
 # orig_file_sentence 064#62
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Galloway	Galloway	PROPN	np00000	_	5	nsubj	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200003064287c2-person-1-CorefType:ident,gstype:spec)
 5	comentó	comentar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -220122,8 +220122,8 @@
 # sent_id = CESS-CAST-AA-20000307-5522-s10
 # text = Sin embargo, esa intención hasta ahora no ha conseguido calar ni siquiera entre los propios paulistas a los que le gustan el carnaval, que en un gran número continúan optando por Río de Janeiro para disfrutar de la gran fiesta popular carioca.
 # orig_file_sentence 068#1
-1	Sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	esa	ese	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	5	det	5:det	Entity=(CESSCASTAA200003075522c21--2-CorefType:ident,gstype:gen
 5	intención	intención	NOUN	ncfs000	Gender=Fem|Number=Sing	10	nsubj	10:nsubj	ArgTem=arg0:agt|Entity=CESSCASTAA200003075522c21)
@@ -223452,8 +223452,8 @@
 # sent_id = CESS-CAST-AA-20000310-8105-s28
 # text = Sin embargo la originalidad destaca en Canarias, donde el candidato de Coalición Canaria al Congreso por Tenerife, Paulino Rivero, aprovecha los carnavales para hacer declaraciones a favor de su partido ataviado de pirata, pañuelo anudado en la cabeza, pendiente, parche en el ojo y loro al hombro.
 # orig_file_sentence 073#45
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	_
 3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	4:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 4	originalidad	originalidad	NOUN	ncfs000	Gender=Fem|Number=Sing	5	nsubj	5:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 5	destaca	destacar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -224971,8 +224971,8 @@
 # sent_id = CESS-CAST-AA-20000323-19377-s5
 # text = Sin embargo, el Consejo de Seguridad no recogió en su declaración una solicitud de Annan en el sentido de dotar de una "gran capacidad disuasoria" a los "cascos azules".
 # orig_file_sentence 050#20
-1	Sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA2000032319377c5-organization-2-CorefType:ident,gstype:spec
 5	Consejo	Consejo	PROPN	np00000	_	9	nsubj	9:nsubj	ArgTem=arg0:agt|MWE=Consejo_de_Seguridad|MWEPOS=PROPN
@@ -225952,8 +225952,8 @@
 # sent_id = CESS-CAST-AA-20000325-20450-s11
 # text = Sin embargo, Diego Maciá, ex presidente de la gestora, reiteró desde Valencia que su dimisión es "irrevocable".
 # orig_file_sentence 053#36
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Diego	Diego	PROPN	np00000	_	13	nsubj	13:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000032520450c27-person-1-gstype:spec|MWE=Diego_Maciá|MWEPOS=PROPN
 5	Maciá	Maciá	PROPN	_	_	4	flat	4:flat	SpaceAfter=No
@@ -232499,8 +232499,8 @@
 18.1	_	_	PRON	p	_	_	_	19:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200004075786c11-person-1-CorefType:ident,gstype:spec)
 19	aclaró	aclarar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	conj	14:conj	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
-21	sin	sin	ADP	rg	ExtPos=ADV	19	advmod	19:advmod	MWE=sin_embargo|MWEPOS=ADV
-22	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	fixed	21:fixed	SpaceAfter=No
+21	sin	sin	ADP	rg	_	22	case	22:case	MWE=sin_embargo|MWEPOS=ADV
+22	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 24	que	que	SCONJ	cs	_	26	mark	26:mark	_
 24.1	_	_	PRON	p	_	_	_	26:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200004075786c3--1-CorefType:ident,gstype:gen)
@@ -233377,8 +233377,8 @@
 # sent_id = CESS-CAST-AA-20000408-6013-s13
 # text = Sin embargo, el técnico españolista no podrá contar con el central argentino Mauricio Pochettino, quien ha cumplido el ciclo de tarjetas, y su lugar lo ocupará el joven de la cantera Toni Soldevilla.
 # orig_file_sentence 069#49
-1	Sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA200004086013c15-person-2-CorefType:ident,gstype:spec
 5	técnico	técnico	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem
@@ -234720,8 +234720,8 @@
 # sent_id = CESS-CAST-AA-20000411-8725-s8
 # text = Sin embargo, el senador institucional Edgardo Boeninger, ex ministro secretario general de la Presidencia, señaló que el rechazo por parte de Martínez Busch a las reformas constitucionales "corresponde a una posición minoritaria".
 # orig_file_sentence 074#18
-1	Sin	sin	ADP	rg	ExtPos=ADV	18	advmod	18:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	18	obl	18:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA200004118725c18-person-2-gstype:spec
 5	senador	senador	NOUN	ncms000	Gender=Masc|Number=Sing	18	nsubj	18:nsubj	ArgTem=arg0:agt
@@ -239967,8 +239967,8 @@
 # sent_id = CESS-CAST-AA-20000504-2735-s8
 # text = Sin embargo, el pasado abril, el magistrado le restituyó como presidente y le devolvió la gestión del club bajo la vigilancia de dos interventores del Estado.
 # orig_file_sentence 061#28
-1	Sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	Entity=(NOCOREF:Spec.date-time-4-gstype:spec
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
 5	pasado	pasado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	6	amod	6:amod	_
@@ -241054,8 +241054,8 @@
 # text = "Sin embargo, el Deportivo lleva dos puntos de ventaja y es el máximo favorito al título de Liga.
 # orig_file_sentence 062#39
 1	"	"	PUNCT	fe	PunctType=Quot	7	punct	7:punct	SpaceAfter=No
-2	Sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=ADV
-3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	fixed	2:fixed	SpaceAfter=No
+2	Sin	sin	ADP	rg	_	3	case	3:case	MWE=Sin_embargo|MWEPOS=ADV
+3	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTAA200005053286c9-organization-2-gstype:spec
 6	Deportivo	Deportivo	PROPN	np00000	_	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=CESSCASTAA200005053286c9)
@@ -244824,8 +244824,8 @@
 # sent_id = CESS-CAST-AA-20000524-19413-s5
 # text = Sin embargo, el partido de Rodríguez acordó el Martes que el asunto no sea elevado al Congreso para su discusión.
 # orig_file_sentence 050#41
-1	Sin	sin	ADP	rg	ExtPos=ADV	8	advmod	8:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	8:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA2000052419413c5-organization-2-CorefType:ident,gstype:spec
 5	partido	partido	NOUN	ncms000	Gender=Masc|Number=Sing	8	nsubj	8:nsubj	ArgTem=arg0:agt
@@ -248634,8 +248634,8 @@
 # sent_id = CESS-CAST-AA-20000527-22163-s8
 # text = Sin embargo, ocurrió el accidente y sus amigos lo abandonaron varias horas herido en la frontera.
 # orig_file_sentence 056#47
-1	Sin	sin	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	ocurrió	ocurrir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTAA2000052722163c3--2-CorefType:ident,gstype:gen
@@ -250163,8 +250163,8 @@
 3	minuto	minuto	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	10:obl	ArgTem=argM:tmp
 4	18	18	NUM	dn0000	NumForm=Digit|NumType=Card	3	appos	3:appos	Entity=(NOCOREF:Spec.number-number-1-gstype:spec)NOCOREF:Spec.number)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
-6	sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=sin_embargo|MWEPOS=ADV
-7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	fixed	6:fixed	SpaceAfter=No
+6	sin	sin	ADP	rg	_	7	case	7:case	MWE=sin_embargo|MWEPOS=ADV
+7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 9	todo	todo	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Tot	10	nsubj	10:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
 10	cambió	cambiar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	SpaceAfter=No
@@ -253343,8 +253343,8 @@
 # sent_id = CESS-CAST-AA-20000608-5988-s10
 # text = Sin embargo, el precio externo, desde que se anunció el pacto entre productores, en vez de reaccionar al alza ha ido a la baja.
 # orig_file_sentence 069#34
-1	Sin	sin	ADP	rg	ExtPos=ADV	25	advmod	25:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	25	obl	25:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA200006085988c21--2-CorefType:ident,gstype:gen
 5	precio	precio	NOUN	ncms000	Gender=Masc|Number=Sing	25	nsubj	25:nsubj	ArgTem=arg1:tem
@@ -254649,8 +254649,8 @@
 # sent_id = CESS-CAST-AA-20000610-8039-s3
 # text = Sin embargo, en Seúl se exhala optimismo al considerarse todo un éxito que tras 55 años de rencillas militares y amenazas invasoras en la frontera más militarizada del planeta, los países vecinos hayan consentido tener un simple diálogo de hermanos.
 # orig_file_sentence 072#97
-1	Sin	sin	ADP	sps00	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=ADP
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	sps00	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADP
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	en	en	ADP	sps00	_	5	case	5:case	_
 5	Seúl	Seúl	PROPN	np00000	_	7	obl	7:obl	ArgTem=argM:loc|Entity=(CESSCASTAA200006108039c2-place-1-CorefType:ident,gstype:spec)
@@ -255462,8 +255462,8 @@
 # sent_id = CESS-CAST-AA-20000623-19336-s5
 # text = Sin embargo, la reincorporación de Baumann como máxima estrella del mitin del domingo no pone punto final a su lucha contra la sanción, puesto que para ello es necesaria la ratificación de la instancia superior internacional, la IAAF.
 # orig_file_sentence 049#82
-1	Sin	sin	ADP	rg	ExtPos=ADV	18	advmod	18:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	18	obl	18:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA2000062319336c12--2-CorefType:ident,gstype:gen,HomoDD
 5	reincorporación	reincorporación	NOUN	ncfs000	Gender=Fem|Number=Sing	18	nsubj	18:nsubj	ArgTem=arg0:agt
@@ -255746,8 +255746,8 @@
 # sent_id = CESS-CAST-AA-20000623-19336-s12
 # text = Sin embargo, para que se le levante la suspensión por dos años que se le dictaminó hace siete meses debe actuar aún la IAAF y su decisión podría demorarse aún varias semanas.
 # orig_file_sentence 049#89
-1	Sin	sin	ADP	rg	ExtPos=ADV	22	advmod	22:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	22	obl	22:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	para	para	ADP	sps00	_	8	mark	8:mark	_
 5	que	que	SCONJ	cs	_	8	mark	8:mark	_
@@ -261012,8 +261012,8 @@
 # sent_id = CESS-CAST-AA-20000704-2137-s5
 # text = Sin embargo, la aparición reciente de indicadores económicos positivos, como el descenso del desempleo y el aumento de la confianza inversora de las principales empresas, le abren el camino para una nueva etapa con una política monetaria más flexible y tipos de interés más altos.
 # orig_file_sentence 055#2
-1	Sin	sin	ADP	rg	ExtPos=ADV	31	advmod	31:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	31	obl	31:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	aparición	aparición	NOUN	ncfs000	Gender=Fem|Number=Sing	31	nsubj	31:nsubj	ArgTem=arg0:cau
@@ -263787,8 +263787,8 @@
 # sent_id = CESS-CAST-AA-20000706-4398-s5
 # text = Sin embargo, según publica hoy el diario The New York Times, el Gobierno de Bogotá ha aceptado probar la efectividad de ese hongo herbicida bajo la presión de Estados Unidos.
 # orig_file_sentence 064#77
-1	Sin	sin	ADP	rg	ExtPos=ADV	19	advmod	19:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 4	según	según	SCONJ	cs	_	5	mark	5:mark	_
 5	publica	publicar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	advcl	19:advcl	ArgTem=argM:mnr
@@ -266422,8 +266422,8 @@
 # sent_id = CESS-CAST-AA-20000713-9246-s3
 # text = Sin embargo, cuando llegó a Madrid se encontró con una "sorpresa" que no le gustó, indicó el jugador, sin precisar cuál fue la causa del desagrado que le llevó a desistir de su idea de seguir vinculado al Oviedo.
 # orig_file_sentence 074#68
-1	Sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	cuando	cuando	SCONJ	cs	_	5	mark	5:mark	_
 4.1	_	_	PRON	p	_	_	_	5:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200007139246c3-person-1-CorefType:ident,gstype:spec)
@@ -269950,8 +269950,8 @@
 # sent_id = CESS-CAST-AA-20000810-6552-s4
 # text = Sin embargo, Wahid, de 60 años y casi ciego, subrayó que él seguirá siendo el responsable del país y añadió que Megawati tendrá que responder ante él.
 # orig_file_sentence 070#57
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Wahid	Wahid	PROPN	np00000	_	13	nsubj	13:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200008106552c1-person-1-CorefType:ident,gstype:spec|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
@@ -273751,8 +273751,8 @@
 45	España	España	PROPN	np00000	_	43	flat	43:flat	SpaceAfter=No
 46	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	45	punct	45:punct	Entity=NOCOREF:Spec.location)|SpaceAfter=No
 47	,	,	PUNCT	fc	PunctType=Comm	62	punct	62:punct	_
-48	sin	sin	ADP	cc	ExtPos=CCONJ	62	cc	62:cc	MWE=sin_embargo|MWEPOS=CCONJ
-49	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	48	fixed	48:fixed	SpaceAfter=No
+48	sin	sin	ADP	cc	_	49	case	49:case	MWE=sin_embargo|MWEPOS=CCONJ
+49	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	62	obl	62:obl	SpaceAfter=No
 50	,	,	PUNCT	fc	PunctType=Comm	48	punct	48:punct	_
 51	si	si	SCONJ	cs	_	54	mark	54:mark	_
 52	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	53	det	53:det	Entity=(CESSCASTAA200009085244c18--2-gstype:gen,HomoDD
@@ -274137,8 +274137,8 @@
 # sent_id = CESS-CAST-AA-20000908-5244-s17
 # text = Sin embargo, Kennedy indicó que lo más importante es que turistas y locales planifiquen y se informen de los acontecimientos que se presentarán durante las Olimpiadas.
 # orig_file_sentence 066#88
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Kennedy	Kennedy	PROPN	np00000	_	5	nsubj	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200009085244c14-person-1-CorefType:ident,gstype:spec)
 5	indicó	indicar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -279744,8 +279744,8 @@
 # sent_id = CESS-CAST-AA-20000912-8934-s8
 # text = Sin embargo, según The New York Times las conversaciones con el banco alemán habrían finalizado.
 # orig_file_sentence 074#51
-1	Sin	sin	ADP	rg	ExtPos=ADV	16	advmod	16:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	16:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	según	según	ADP	sps00	_	5	case	5:case	_
 5	The	the	DET	np00000	Definite=Def|Foreign=Yes|PronType=Art	8	det	8:det	Entity=(CESSCASTAA200009128934c11-organization-4-CorefType:ident,gstype:spec|Lang=en|MWE=The_New_York_Times|MWEPOS=PROPN
@@ -280158,8 +280158,8 @@
 # sent_id = CESS-CAST-AA-20000924-20072-s6
 # text = Sin embargo la expulsión de Miguel Angel Soria por dos tarjetas amarillas cambió el partido de tal manera que el Numancia se achicó y a partir de entonces se notó mucho más la presión del Valencia que intentó llegar con más peligro.
 # orig_file_sentence 051#99
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	_
 3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	4:det	Entity=(CESSCASTAA2000092420072c11--2-gstype:gen,HomoDD
 4	expulsión	expulsión	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nsubj	13:nsubj	ArgTem=arg0:cau
 5	de	de	ADP	sps00	_	6	case	6:case	_
@@ -280395,8 +280395,8 @@
 # sent_id = CESS-CAST-AA-20000924-20072-s12
 # text = Sin embargo mediada la segunda parte, el argentino Pellegrino envió un balón al poste tras un buen remate de cabeza en lo que fue la mejor ocasión del Valencia, hasta que una jugada individual de Mendieta permitió a Juan Sánchez adelantar a su equipo en el marcador (m.76 y marcar el punto de inflexión del encuentro 76).
 # orig_file_sentence 052#5
-1	Sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	_
 3	mediada	mediar	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	11	advcl	11:advcl	ArgTem=argM:tmp
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTAA2000092420072c14--3-CorefType:ident,gstype:gen,HomoDD
 5	segunda	segundo	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumType=Ord	6	amod	6:amod	_
@@ -283255,8 +283255,8 @@
 19	break	break	NOUN	ncms000	Gender=Masc|Number=Sing	16	conj	16:conj	_
 20	"	"	PUNCT	fe	PunctType=Quot	25	punct	25:punct	SpaceAfter=No
 21	y	y	CCONJ	cc	_	25	cc	25:cc	_
-22	sin	sin	ADP	rg	ExtPos=ADV	25	advmod	25:advmod	MWE=sin_embargo|MWEPOS=ADV
-23	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	22	fixed	22:fixed	_
+22	sin	sin	ADP	rg	_	23	case	23:case	MWE=sin_embargo|MWEPOS=ADV
+23	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	25	obl	25:obl	_
 24	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	25	expl:pass	25:expl:pass	_
 25	mantendrán	mantener	VERB	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	14	conj	14:conj	_
 26	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	27:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -293785,8 +293785,8 @@
 # sent_id = CESS-CAST-AA-20001025-20686-s20
 # text = Sin embargo, el servicio meteorológico de Murmansk advirtió que durante la noche la parte sur del mar de Barents, donde se llevan a cabo los trabajos, será alcanzada por un ciclón con densas nevadas y fuerte marejada que previsiblemente obligará a parar los trabajos.
 # orig_file_sentence 053#97
-1	Sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 5	servicio	servicio	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg0:agt
@@ -305576,8 +305576,8 @@
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
 5	Estado	Estado	PROPN	np00000	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)CESSCASTAA200011096296c1)|SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
-7	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	fixed	7:fixed	SpaceAfter=No
+7	sin	sin	ADP	rg	_	8	case	8:case	MWE=sin_embargo|MWEPOS=ADV
+8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 10	no	no	ADV	rn	Polarity=Neg	11	advmod	11:advmod	_
 11	detalló	detallar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -307624,8 +307624,8 @@
 4	"	"	PUNCT	fe	PunctType=Quot	3	punct	3:punct	Entity=CESSCASTAA2000112520077c11)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 6	puntualizó	puntualizar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	15	parataxis	15:parataxis	_
-7	sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=sin_embargo|MWEPOS=ADV
-8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	fixed	7:fixed	_
+7	sin	sin	ADP	rg	_	8	case	8:case	MWE=sin_embargo|MWEPOS=ADV
+8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	_
 9	Gutiérrez	Gutiérrez	PROPN	np00000	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000112520077c5-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 11	"	"	PUNCT	fe	PunctType=Quot	12	punct	12:punct	SpaceAfter=No
@@ -319840,8 +319840,8 @@
 # sent_id = CESS-CAST-P-19981201-24-s19
 # text = Sin embargo, tras reunirse ayer con el ministro de Defensa, Eduardo Serra, fuentes de este departamento aseguraron que "el acuerdo sobre la venta de dos submarinos a Chile no ha sido el objeto de la conversación".
 # orig_file_sentence 107#86
-1	Sin	sin	ADP	rg	ExtPos=ADV	21	advmod	21:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	21:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	tras	tras	ADP	sps00	_	5	mark	5:mark	_
 5-6	reunirse	_	_	_	_	_	_	_	_
@@ -320068,8 +320068,8 @@
 # sent_id = CESS-CAST-P-19981201-43-s3
 # text = Sin embargo, sólo se llevaron cosas de escaso valor, según fuentes de los Mossos d'Esquadra, que se han hecho cargo de la investigación.
 # orig_file_sentence 120#73
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 3.1	_	_	PRON	p	_	_	_	6:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP1998120143c3--1-CorefType:ident,gstype:gen)
 4	sólo	sólo	ADV	rg	_	6	advmod	6:advmod	_
@@ -327875,8 +327875,8 @@
 9	CSEN	CSEN	PROPN	np00000	_	2	flat	2:flat	SpaceAfter=No
 10	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	9	punct	9:punct	Entity=CESSCASTP1999010278c2)CESSCASTP1999010278c2)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
-12	sin	sin	ADP	rg	ExtPos=ADV	15	advmod	15:advmod	MWE=sin_embargo|MWEPOS=ADV
-13	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	fixed	12:fixed	SpaceAfter=No
+12	sin	sin	ADP	rg	_	13	case	13:case	MWE=sin_embargo|MWEPOS=ADV
+13	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	15:obl	SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
 15	considera	considerar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 16	que	que	SCONJ	cs	_	20	mark	20:mark	_
@@ -337407,8 +337407,8 @@
 # sent_id = CESS-CAST-P-19990301-6-s7
 # text = Sin embargo, puede ser precipitada esta radical intervención judicial suspendiendo derechos de las personas afectadas, ya que en ningún caso constituyen un peligro social.
 # orig_file_sentence 132#20
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	6:aux	_
 5	ser	ser	AUX	vsn0000	VerbForm=Inf	6	cop	6:cop	_
@@ -338542,8 +338542,8 @@
 # sent_id = CESS-CAST-P-19990302-68-s8
 # text = Sin embargo, el hepatólogo consideró que ése no era el único problema y que, en cualquier caso, "no se puede hacer investigación por decreto", lo que obliga a un mayor esfuerzo de la empresa y una mejor adecuación de los recursos.
 # orig_file_sentence 130#49
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP1999030268c1-person-2-CorefType:ident,gstype:spec
 5	hepatólogo	hepatólogo	NOUN	ncms000	Gender=Masc|Number=Sing	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=CESSCASTP1999030268c1)
@@ -351338,8 +351338,8 @@
 # sent_id = CESS-CAST-P-19990601-94-s12
 # text = Sin embargo, la balanza de rentas puso el saldo corriente en números rojos.
 # orig_file_sentence 142#66
-1	Sin	sin	ADP	rg	ExtPos=ADV	8	advmod	8:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	8:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP1999060194c18--2-gstype:gen,HomoDD
 5	balanza	balanza	NOUN	ncfs000	Gender=Fem|Number=Sing	8	nsubj	8:nsubj	ArgTem=arg0:agt
@@ -361134,8 +361134,8 @@
 # sent_id = CESS-CAST-P-19990702-51-s3
 # text = Sin embargo, un comité de enlace compuesto, entre otros, por Pío García Escudero, Javier Arenas, Josep Piqué y Pedro Arriola mantendrá un seguimiento directo.
 # orig_file_sentence 124#65
-1	Sin	sin	ADP	rg	ExtPos=ADV	26	advmod	26:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	26	obl	26:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP1999070251c5--2-gstype:gen
 5	comité	comité	NOUN	ncms000	Gender=Masc|Number=Sing	26	nsubj	26:nsubj	ArgTem=arg0:agt
@@ -365545,8 +365545,8 @@
 # sent_id = CESS-CAST-P-19990902-11-s8
 # text = Sin embargo, tanto en lo concerniente a la URSS como a la supuesta nueva Rusia, se utilizaron unos extremos que no se conforman a la realidad histórica: no podía enfocarse el futuro de aquel país, como de hecho de ningún otro, haciendo tabla rasa de la herencia del pasado y es precisamente esa herencia, más viva de lo que muchos quisieran, lo que ha producido la actual situación de descomposición del Estado ruso.
 # orig_file_sentence 083#95
-1	Sin	sin	ADP	rg	ExtPos=ADV	19	advmod	19:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	tanto	tanto	ADV	rg	_	10	cc	10:cc	_
 5	en	en	ADP	sps00	_	7	case	7:case	MWE=en_lo_concerniente_a|MWEPOS=ADP
@@ -373178,8 +373178,8 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 2	problema	problema	NOUN	ncms000	Gender=Masc|Number=Sing	7	nsubj	7:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	que	que	SCONJ	cs	_	15	mark	15:mark	_
@@ -375167,8 +375167,8 @@
 # sent_id = CESS-CAST-P-19991102-44-s7
 # text = Sin embargo, aun recelando del Papa, recalcan la necesidad de un mayor diálogo - - "que no unidad" - - que ponga fin a la agria disputa doctrinal que ha durado casi cinco siglos.
 # orig_file_sentence 121#30
-1	Sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 4	aun	aun	ADV	rg	_	5	advmod	5:advmod	_
 5	recelando	recelar	VERB	vmg0000	VerbForm=Ger	10	advcl	10:advcl	ArgTem=argM:adv
@@ -375748,8 +375748,8 @@
 18	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	Entity=NOCOREF:Gen)
 19	demuestran	demostrar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
-21	sin	sin	ADP	sps00	ExtPos=ADV	19	advmod	19:advmod	MWE=sin_embargo|MWEPOS=ADP
-22	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	fixed	21:fixed	SpaceAfter=No
+21	sin	sin	ADP	sps00	_	22	case	22:case	MWE=sin_embargo|MWEPOS=ADP
+22	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 24	que	que	SCONJ	cs	_	35	mark	35:mark	_
 25	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	26:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -385719,8 +385719,8 @@
 4	muchos	mucho	PRON	pi0mp000	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
 5	y	y	CCONJ	cc	_	10	cc	10:cc	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
-7	sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=sin_embargo|MWEPOS=ADV
-8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	fixed	7:fixed	SpaceAfter=No
+7	sin	sin	ADP	rg	_	8	case	8:case	MWE=sin_embargo|MWEPOS=ADV
+8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 10	llovía	llover	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	conj	3:conj	SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
@@ -387255,8 +387255,8 @@
 2	que	que	SCONJ	cs	_	3	mark	3:mark	_
 3	reconocer	reconocer	VERB	vmn0000	VerbForm=Inf	1	xcomp	1:xcomp	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	3	advmod	3:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	obl	3:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	que	que	SCONJ	cs	_	17	mark	17:mark	_
 9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -397733,8 +397733,8 @@
 # sent_id = CESS-CAST-P-20000301-17-s4
 # text = Sin embargo, no hay duda que la inmensa mayoría de los presidentes de los equipos considera que el fútbol es una especie de finca particular en la que la única ley que rige es la que impone la voluntad del dueño del predio, es decir, ellos mismos.
 # orig_file_sentence 099#5
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	no	no	ADV	rn	Polarity=Neg	5	advmod	5:advmod	_
 5	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -403148,8 +403148,8 @@
 5	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	6	nummod	6:nummod	_
 6	bandos	bando	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	2:nmod	Entity=CESSCASTP2000030293c30)NOCOREF:Gen)|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
-8	sin	sin	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADV
-9	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	fixed	8:fixed	SpaceAfter=No
+8	sin	sin	ADP	rg	_	9	case	9:case	MWE=sin_embargo|MWEPOS=ADV
+9	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 11	mantuvieron	mantener	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 12	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -403343,8 +403343,8 @@
 # orig_file_sentence 141#89
 1	Mijatovic	Mijatovic	PROPN	np00000	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2000030293c2-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
-3	sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=sin_embargo|MWEPOS=ADV
-4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	fixed	3:fixed	SpaceAfter=No
+3	sin	sin	ADP	rg	_	4	case	4:case	MWE=sin_embargo|MWEPOS=ADV
+4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 6	sacó	sacar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 7	a	a	ADP	sps00	_	8	mark	8:mark	_
@@ -410313,8 +410313,8 @@
 # sent_id = CESS-CAST-P-20000402-48-s14
 # text = Sin embargo, la espera puede ser larga, pues la opinión generalizada entre los exiliados y expertos en temas cubanos es que sólo la muerte de Fidel Castro desbloqueará las relaciones comerciales entre Cuba y Estados Unidos.
 # orig_file_sentence 123#34
-1	Sin	sin	ADP	rg	ExtPos=ADV	8	advmod	8:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	8:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen
 5	espera	espera	NOUN	ncfs000	Gender=Fem|Number=Sing	8	nsubj	8:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
@@ -425512,8 +425512,8 @@
 # sent_id = CESS-CAST-P-20000702-1-s9
 # text = Sin embargo, el volumen de Anaya de la serie Nuestro Mundo, uno de los más usados en las aulas vascas, excede sobradamente el 55% de temario común fijado por Educación para las comunidades con lengua propia.
 # orig_file_sentence 102#59
-1	Sin	sin	ADP	sps00	ExtPos=ADV	24	advmod	24:advmod	MWE=Sin_embargo|MWEPOS=ADP
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	sps00	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADP
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	24	obl	24:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP200007021c14--2-gstype:gen,HomoDD
 5	volumen	volumen	NOUN	ncms000	Gender=Masc|Number=Sing	24	nsubj	24:nsubj	ArgTem=arg1:tem
@@ -430985,8 +430985,8 @@
 32	quien	quien	PRON	pr0cs000	Number=Sing|PronType=Rel	33	nsubj	33:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2000080266c4-person-1-CorefType:ident,gstype:spec)
 33	señaló	señalar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	30	acl:relcl	30:acl:relcl	SpaceAfter=No
 34	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	_
-35	sin	sin	ADP	rg	ExtPos=ADV	33	advmod	33:advmod	MWE=sin_embargo|MWEPOS=ADV
-36	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	35	fixed	35:fixed	SpaceAfter=No
+35	sin	sin	ADP	rg	_	36	case	36:case	MWE=sin_embargo|MWEPOS=ADV
+36	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	33	obl	33:obl	SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	_
 38	que	que	SCONJ	cs	_	45	mark	45:mark	_
 39	"	"	PUNCT	fe	PunctType=Quot	45	punct	45:punct	SpaceAfter=No
@@ -433721,8 +433721,8 @@
 6	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
 7	que	que	PRON	pr0cn000	PronType=Rel	14	nsubj	14:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2000090314c1-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
-9	sin	sin	ADP	sps00	ExtPos=ADV	14	advmod	14:advmod	MWE=sin_embargo|MWEPOS=ADP
-10	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	fixed	9:fixed	SpaceAfter=No
+9	sin	sin	ADP	sps00	_	10	case	10:case	MWE=sin_embargo|MWEPOS=ADP
+10	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 12	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	14:cop	_
 13	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	14:det	Entity=(CESSCASTP2000090314c1-person-2-CorefType:pred.indefinit,gstype:spec
@@ -433863,8 +433863,8 @@
 # sent_id = CESS-CAST-P-20000903-3-s2
 # text = Sin embargo, la beatificación del papa bueno ha tenido que esperar tres décadas.
 # orig_file_sentence 119#17
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP200009033c1--2-CorefType:ident
 5	beatificación	beatificación	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nsubj	13:nsubj	ArgTem=arg0:agt
@@ -434541,8 +434541,8 @@
 # orig_file_sentence 113#29
 1	Ahora	ahora	ADV	rg	_	17	advmod	17:advmod	ArgTem=argM:tmp|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
-3	sin	sin	ADP	rg	ExtPos=ADV	17	advmod	17:advmod	MWE=sin_embargo|MWEPOS=ADV
-4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	fixed	3:fixed	SpaceAfter=No
+3	sin	sin	ADP	rg	_	4	case	4:case	MWE=sin_embargo|MWEPOS=ADV
+4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	obl	17:obl	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	8:det	Entity=(CESSCASTP2000090334c50--3-gstype:gen,HomoDD
 7	mera	mero	ADJ	aq0fs0	Gender=Fem|Number=Sing	8	amod	8:amod	_
@@ -438086,8 +438086,8 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTP2000090355c13--2-CorefType:dx.token
 2	operación	operación	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem|Entity=CESSCASTP2000090355c13)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	9:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
 8	no	no	ADV	rn	Polarity=Neg	9	advmod	9:advmod	_
@@ -440280,8 +440280,8 @@
 # orig_file_sentence 134#90
 1	Flores	Flores	PROPN	np00000	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2000090374c1-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
-3	sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=sin_embargo|MWEPOS=ADV
-4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	3	fixed	3:fixed	SpaceAfter=No
+3	sin	sin	ADP	rg	_	4	case	4:case	MWE=sin_embargo|MWEPOS=ADV
+4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 6	vio	ver	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 7	alterados	alterado	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	6	xcomp	6:xcomp	ArgTem=argM:atr
@@ -442694,8 +442694,8 @@
 1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 2	detractores	detractor	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	advierten	advertir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	de	de	ADP	sps00	_	12	mark	12:mark	_
@@ -444587,8 +444587,8 @@
 # sent_id = CESS-CAST-P-20001201-17-s4
 # text = Sin embargo, este tema - - ya de por sí complejo y sorprendente - - arrastra a otro que representa un problema grave y oneroso para las pequeñas y medianas empresas (pymes).
 # orig_file_sentence 099#47
-1	Sin	sin	ADP	rg	ExtPos=ADV	17	advmod	17:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	obl	17:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	5	det	5:det	Entity=(CESSCASTP2000120117c20--2-CorefType:ident,gstype:gen
 5	tema	tema	NOUN	ncms000	Gender=Masc|Number=Sing	17	nsubj	17:nsubj	ArgTem=arg0:agt
@@ -445971,8 +445971,8 @@
 2	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	3:det	Entity=(CESSCASTP2000120211c4-number-2-CorefType:ident,gstype:spec
 3	indultados	indultado	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	11	obl:arg	11:obl:arg	Entity=CESSCASTP2000120211c4)|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	sps00	ExtPos=ADV	11	advmod	11:advmod	MWE=sin_embargo|MWEPOS=ADP
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	sps00	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADP
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	11:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	sólo	sólo	ADV	rg	_	9	advmod	9:advmod	_
 9	30	30	NUM	dn0000	NumForm=Digit|NumType=Card	11	nsubj	11:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2000120211c5-number-1-gstype:spec)
@@ -448469,8 +448469,8 @@
 2	hace	hacer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	pensar	pensar	VERB	vmn0000	VerbForm=Inf	2	xcomp	2:xcomp	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	2	advmod	2:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	2	obl	2:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	que	que	SCONJ	cs	_	13	mark	13:mark	_
 9	a	a	ADP	sps00	_	11	case	11:case	_
@@ -456804,8 +456804,8 @@
 2	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	3	det	3:det	Entity=(NOCOREF:Gen--2-gstype:gen
 3	ocasión	ocasión	NOUN	ncfs000	Gender=Fem|Number=Sing	13	obl	13:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
-5	sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=sin_embargo|MWEPOS=ADV
-6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	fixed	5:fixed	SpaceAfter=No
+5	sin	sin	ADP	rg	_	6	case	6:case	MWE=sin_embargo|MWEPOS=ADV
+6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 9	causa	causa	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nsubj	13:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
@@ -459462,8 +459462,8 @@
 # sent_id = CESS-CAST-P-20010302-20-s4
 # text = Sin embargo, otro dirigente sindicalista confesó en una conversación privada que el culpable de las dificultades en la negociación no es ni Cuevas, ni Jiménez Aguilar y ni siquiera Rato, sino los chatarreros, como llaman los sindicalistas a los pequeños empresarios ligados a la CEOE.
 # orig_file_sentence 104#21
-1	Sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	otro	otro	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen
 5	dirigente	dirigente	NOUN	nccs000	Number=Sing	7	nsubj	7:nsubj	ArgTem=arg0:agt
@@ -460375,8 +460375,8 @@
 # sent_id = CESS-CAST-P-20010302-5-s5
 # text = Sin embargo, los beneficios aportados, más los generados en el resto de la región, han contribuido notablemente a cumplir sus previsiones.
 # orig_file_sentence 127#99
-1	Sin	sin	ADP	rg	ExtPos=ADV	19	advmod	19:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	19:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	beneficios	beneficio	NOUN	ncmp000	Gender=Masc|Number=Plur	19	nsubj	19:nsubj	ArgTem=arg0:agt
@@ -469130,8 +469130,8 @@
 37	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	_
 38	que	que	PRON	pr0cn000	PronType=Rel	44	nsubj:pass	44:nsubj:pass	ArgTem=arg1:pat|Entity=(CESSCASTP2001050277c8-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 39	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
-40	sin	sin	ADP	rg	ExtPos=ADV	44	advmod	44:advmod	MWE=sin_embargo|MWEPOS=ADV
-41	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	40	fixed	40:fixed	SpaceAfter=No
+40	sin	sin	ADP	rg	_	41	case	41:case	MWE=sin_embargo|MWEPOS=ADV
+41	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	44	obl	44:obl	SpaceAfter=No
 42	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
 43	fue	ser	AUX	vsis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	44	aux:pass	44:aux:pass	_
 44	calificado	calificar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	36	acl:relcl	36:acl:relcl	_
@@ -476840,8 +476840,8 @@
 20	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 21	y	y	CCONJ	cc	_	25	cc	25:cc	_
 21.1	_	_	PRON	p	_	_	_	24:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2001070138c2-organization-1-CorefType:ident,gstype:spec)
-22	sin	sin	ADP	rg	ExtPos=ADV	25	advmod	25:advmod	MWE=sin_embargo|MWEPOS=ADV
-23	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	22	fixed	22:fixed	_
+22	sin	sin	ADP	rg	_	23	case	23:case	MWE=sin_embargo|MWEPOS=ADV
+23	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	25	obl	25:obl	_
 24	somos	ser	AUX	vsip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	25	cop	25:cop	_
 25	número	número	NOUN	ncms000	Gender=Masc|Number=Sing	7	conj	7:conj	ArgTem=arg2:atr
 26	uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	25	appos	25:appos	_
@@ -481624,8 +481624,8 @@
 3	más	más	ADV	rg	Degree=Cmp	4	advmod	4:advmod	ArgTem=argM:adv
 4	vistas	visto	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	2	amod	2:amod	Entity=CESSCASTP2001070271c5)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
-6	sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=sin_embargo|MWEPOS=ADV
-7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	fixed	6:fixed	SpaceAfter=No
+6	sin	sin	ADP	rg	_	7	case	7:case	MWE=sin_embargo|MWEPOS=ADV
+7	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 9	eran	ser	AUX	vsii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	cop	10:cop	_
 10	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	0	root	0:root	Entity=(CESSCASTP2001070271c5--1-CorefType:pred.definit,gstype:gen
@@ -481867,8 +481867,8 @@
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen
 5	campaña	campaña	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	Entity=NOCOREF:Gen)CESSCASTP2001070271c9)|SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
-7	sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=sin_embargo|MWEPOS=ADV
-8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	fixed	7:fixed	SpaceAfter=No
+7	sin	sin	ADP	rg	_	8	case	8:case	MWE=sin_embargo|MWEPOS=ADV
+8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 10	pedían	pedir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 11	que	que	SCONJ	cs	_	18	mark	18:mark	_
@@ -483826,8 +483826,8 @@
 # sent_id = CESS-CAST-P-20010802-46-s9
 # text = Sin embargo, ahí no terminaron los acuerdos entre las empresas.
 # orig_file_sentence 122#62
-1	Sin	sin	ADP	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	ahí	ahí	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:loc
 5	no	no	ADV	rn	Polarity=Neg	6	advmod	6:advmod	_
@@ -484103,8 +484103,8 @@
 # sent_id = CESS-CAST-P-20010802-46-s19
 # text = Sin embargo, los consumidores suecos miran con cierta incredulidad y sorpresa que estos acuerdos de precios existan entre las empresas de su país.
 # orig_file_sentence 122#72
-1	Sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	Entity=(CESSCASTP2001080246c20--2-CorefType:ident,gstype:gen,HomoDD
 5	consumidores	consumidor	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg0:agt
@@ -486953,8 +486953,8 @@
 # sent_id = CESS-CAST-P-20010902-73-s10
 # text = Sin embargo, fue esa actividad la que le permitió convertirse en empresario.
 # orig_file_sentence 134#71
-1	Sin	sin	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	fue	ser	AUX	vsis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 5	esa	ese	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	6	det	6:det	Entity=(CESSCASTP2001090273c7--2-CorefType:dx.token,gstype:gen
@@ -489120,8 +489120,8 @@
 1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 2	restaurantes	restaurante	ADJ	aq0cp0	Number=Plur	7	nsubj	7:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)|SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-4	sin	sin	ADP	rg	ExtPos=ADV	7	advmod	7:advmod	MWE=sin_embargo|MWEPOS=ADV
-5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	fixed	4:fixed	SpaceAfter=No
+4	sin	sin	ADP	rg	_	5	case	5:case	MWE=sin_embargo|MWEPOS=ADV
+5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	7:obl	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 7	tienen	tener	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	pocos	poco	DET	di0mp0	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	9	det	9:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -495999,8 +495999,8 @@
 # sent_id = CESS-CAST-P-20011102-70-s8
 # text = Sin embargo, los pasajeros de Iberia que pretendan volar a Nueva York desde Barcelona, tendrán que pasar primero por el Puente Aéreo y cambiar de avión en Madrid, igual que los viajeros de las compañías estadounidenses Continental y American Airlines.
 # orig_file_sentence 132#73
-1	Sin	sin	ADP	rg	ExtPos=ADV	17	advmod	17:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	obl	17:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	Entity=(CESSCASTP2001110270c6--2-gstype:gen,HomoDD
 5	pasajeros	pasajero	NOUN	ncmp000	Gender=Masc|Number=Plur	17	nsubj	17:nsubj	ArgTem=arg0:agt
@@ -509150,8 +509150,8 @@
 # sent_id = CESS-CAST-P-20020302-113-s2
 # text = Sin embargo, en esa categoría de los personajes mentalmente inestables deberá competir este año con Russell Crowe, que en Una mente maravillosa también da rienda suelta a su vena histriónica interpretando a un esquizofrénico.
 # orig_file_sentence 081#94
-1	Sin	sin	ADP	rg	ExtPos=ADV	13	advmod	13:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	13:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	en	en	ADP	sps00	_	6	case	6:case	_
 5	esa	ese	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen
@@ -509281,8 +509281,8 @@
 4	medio	medio	ADJ	_	_	5	amod	5:amod	_
 5	plazo	plazo	NOUN	_	_	2	nmod	2:nmod	Entity=NOCOREF:Gen)|SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
-7	sin	sin	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	MWE=sin_embargo|MWEPOS=ADV
-8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	fixed	7:fixed	SpaceAfter=No
+7	sin	sin	ADP	rg	_	8	case	8:case	MWE=sin_embargo|MWEPOS=ADV
+8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 10	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 11	contar	contar	VERB	vmn0000	VerbForm=Inf	10	ccomp	10:ccomp	ArgTem=arg2:atr
@@ -521763,8 +521763,8 @@
 # sent_id = CESS-CAST-P-20020502-156-s3
 # text = Sin embargo, mantuvo en ascuas el sexo del bebé y la quiniela de nombres que maneja la pareja.
 # orig_file_sentence 095#55
-1	Sin	sin	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	MWE=Sin_embargo|MWEPOS=ADP
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	sps00	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADP
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	4:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 3.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP20020502156c1-person-1-CorefType:ident,gstype:spec)
 4	mantuvo	mantener	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -523032,8 +523032,8 @@
 # sent_id = CESS-CAST-P-20020601-23-s14
 # text = Sin embargo, ha provocado una inusual unanimidad a la hora de valorar las causas del conflicto.
 # orig_file_sentence 107#55
-1	Sin	sin	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	5:aux	_
 5	provocado	provocar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
@@ -525861,8 +525861,8 @@
 # sent_id = CESS-CAST-P-20020801-27_a-s20
 # text = Sin embargo, como la Generalitat ya ha abierto expediente sancionador, pueden optar por solicitar una mediación o un arbitraje con objeto de pactar daños y perjuicios por los costes de manutención, hotel y cancelaciones que están teniendo que asumir.
 # orig_file_sentence 110#49
-1	Sin	sin	ADP	rg	ExtPos=ADV	14	advmod	14:advmod	MWE=Sin_embargo|MWEPOS=ADV
-2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	fixed	1:fixed	SpaceAfter=No
+1	Sin	sin	ADP	rg	_	2	case	2:case	MWE=Sin_embargo|MWEPOS=ADV
+2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	como	como	SCONJ	cs	_	9	mark	9:mark	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
