@@ -193737,10 +193737,10 @@
 # sent_id = CESS-CAST-AA-20000115-9405-s8
 # text = Los cerca de 48.000 "torcedores" del Vasco da Gama respondieron con vehementes gritos a la osadía de sus rivales e hicieron del Maracaná una verdadera Torre de Babel.
 # orig_file_sentence 074#91
-1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	Entity=(CESSCASTAA200001159405c15--6-gstype:gen,HomoDD
-2	cerca	cerca	ADV	rg	_	6	nummod	6:nummod	MWE=cerca_de|MWEPOS=ADV
-3	de	de	ADP	_	_	4	case	4:case	_
-4	48.000	48000	NUM	dn0000	NumForm=Digit|NumType=Card	2	obl	2:obl	_
+1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	Entity=(CESSCASTAA200001159405c15--6-gstype:gen,HomoDD
+2	cerca	cerca	ADV	rg	ExtPos=ADP	4	case	4:case	MWE=cerca_de|MWEPOS=ADV
+3	de	de	ADP	sps00	_	3	fixed	3:fixed	_
+4	48.000	48000	NUM	dn0000	NumForm=Digit|NumType=Card	6	nummod	6:nummod	_
 5	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
 6	torcedores	torcedor	NOUN	ncmp000	Gender=Masc|Number=Plur	14	nsubj	14:nsubj	ArgTem=arg1:tem|SpaceAfter=No
 7	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	_
