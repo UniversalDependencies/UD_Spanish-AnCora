@@ -63041,10 +63041,10 @@
 7	atómicos	atómico	ADJ	aq0mp0	Gender=Masc|Number=Plur	6	amod	6:amod	_
 8	de	de	ADP	sps00	_	9	case	9:case	_
 9	cesio	cesio	NOUN	ncms000	Gender=Masc|Number=Sing	6	nmod	6:nmod	_
-10	a	a	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-11	bordo	bordo	NOUN	_	_	10	fixed	10:fixed	_
+10	a	a	ADP	rg	_	11	case	11:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+11	bordo	bordo	NOUN	_	_	4	obl	4:obl	_
 12	de	de	ADP	sps00	_	13	case	13:case	_
-13	aviones	avión	NOUN	ncmp000	Gender=Masc|Number=Plur	10	obl	10:obl	_
+13	aviones	avión	NOUN	ncmp000	Gender=Masc|Number=Plur	11	nmod	11:nmod	_
 14	y	y	CCONJ	cc	_	16	cc	16:cc	_
 15	los	él	PRON	pp3mpa00	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	16	obj	16:obj	ArgTem=arg1:pat
 16	enviaron	enviar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	conj	4:conj	_
@@ -63151,9 +63151,9 @@
 25	que	que	SCONJ	cs	_	31	mark	31:mark	_
 26	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	27:det	_
 27	relojes	reloj	NOUN	ncmp000	Gender=Masc|Number=Plur	31	nsubj	31:nsubj	ArgTem=arg1:tem
-28	de	de	ADP	sps00	_	29	case	29:case	_
-29	a	a	ADP	rg	ExtPos=ADV	27	advmod	27:advmod	MWE=a_bordo|MWEPOS=ADV
-30	bordo	bordo	NOUN	_	_	29	fixed	29:fixed	_
+28	de	de	ADP	sps00	_	30	case	30:case	_
+29	a	a	ADP	rg	_	30	case	30:case	MWE=a_bordo|MWEPOS=ADV
+30	bordo	bordo	NOUN	_	_	27	nmod	27:nmod	_
 31	funcionen	funcionar	VERB	vmsp3p0	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	ccomp	23:ccomp	ArgTem=arg1:tem
 32	un	uno	DET	rg	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	35	advmod	35:advmod	MWE=un_poco|MWEPOS=ADV
 33	poco	poco	ADV	_	_	32	fixed	32:fixed	_
@@ -158584,12 +158584,12 @@
 2	marinos	marino	NOUN	ncmp000	Gender=Masc|Number=Plur	11	nsubj	11:nsubj	ArgTem=arg0:agt
 3	que	que	PRON	pr0cn000	PronType=Rel	4	nsubj	4:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTA2000081912873c6--1-CorefType:ident,gstype:gen)
 4	iban	ir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	2	acl:relcl	2:acl:relcl	_
-5	a	a	ADP	rg	ExtPos=ADV	4	advmod	4:advmod	ArgTem=arg2:loc|MWE=a_bordo|MWEPOS=ADV
-6	bordo	bordo	NOUN	_	_	5	fixed	5:fixed	_
+5	a	a	ADP	rg	_	6	case	6:case	ArgTem=arg2:loc|MWE=a_bordo|MWEPOS=ADV
+6	bordo	bordo	NOUN	_	_	4	obl	4:obl	_
 7-8	del	_	_	_	_	_	_	_	_
 7	de	de	ADP	spcms	_	9	case	9:case	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
-9	Chame	Chame	PROPN	np0000a	_	5	obl	5:obl	Entity=(CESSCASTA2000081912873c3-other-1-CorefType:ident,gstype:spec|MWE=Chame_II|MWEPOS=PROPN
+9	Chame	Chame	PROPN	np0000a	_	6	nmod	6:nmod	Entity=(CESSCASTA2000081912873c3-other-1-CorefType:ident,gstype:spec|MWE=Chame_II|MWEPOS=PROPN
 10	II	II	NUM	_	NumForm=Roman|NumType=Card	9	flat	9:flat	Entity=CESSCASTA2000081912873c3)CESSCASTA2000081912873c6)
 11	saltaron	saltar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 12-13	al	_	_	_	_	_	_	_	_
@@ -165954,12 +165954,12 @@
 21	hubo	haber	VERB	vais3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	ccomp	8:ccomp	ArgTem=arg1:pat
 22	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	23	nummod	23:nummod	Entity=(CESSCASTA2000101310127c20--2-gstype:gen
 23	explosiones	explosión	NOUN	ncfp000	Gender=Fem|Number=Plur	21	obj	21:obj	ArgTem=arg1:tem|Entity=CESSCASTA2000101310127c20)
-24	a	a	ADP	rg	ExtPos=ADV	21	advmod	21:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-25	bordo	bordo	NOUN	_	_	24	fixed	24:fixed	_
+24	a	a	ADP	rg	_	25	case	25:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+25	bordo	bordo	NOUN	_	_	21	obl	21:obl	_
 26-27	del	_	_	_	_	_	_	_	_
 26	de	de	ADP	spcms	_	28	case	28:case	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
-28	submarino	submarino	NOUN	ncms000	Gender=Masc|Number=Sing	24	obl	24:obl	Entity=(CESSCASTA2000101310127c4-other-1-CorefType:ident,gstype:spec
+28	submarino	submarino	NOUN	ncms000	Gender=Masc|Number=Sing	25	nmod	25:nmod	Entity=(CESSCASTA2000101310127c4-other-1-CorefType:ident,gstype:spec
 29	nuclear	nuclear	ADJ	aq0cs0	Number=Sing	28	amod	28:amod	_
 30	ruso	ruso	ADJ	aq0ms0	Gender=Masc|Number=Sing	28	amod	28:amod	SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
@@ -165985,13 +165985,13 @@
 11	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	12	nummod	12:nummod	Entity=(CESSCASTA2000101310127c20--2-CorefType:ident,gstype:gen
 12	explosiones	explosión	NOUN	ncfp000	Gender=Fem|Number=Plur	10	obj	10:obj	ArgTem=arg1:tem
 13	consecutivas	consecutivo	ADJ	aq0fp0	Gender=Fem|Number=Plur	12	amod	12:amod	Entity=CESSCASTA2000101310127c20)
-14	a	a	ADP	rg	ExtPos=ADV	10	advmod	10:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-15	bordo	bordo	NOUN	_	_	14	fixed	14:fixed	_
+14	a	a	ADP	rg	_	15	case	15:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+15	bordo	bordo	NOUN	_	_	10	obl	10:obl	_
 16-17	del	_	_	_	_	_	_	_	_
 16	de	de	ADP	spcms	_	19	case	19:case	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	_
 18	"	"	PUNCT	fe	PunctType=Quot	19	punct	19:punct	Entity=(CESSCASTA2000101310127c4-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
-19	Kursk	Kursk	PROPN	np0000a	_	14	obl	14:obl	SpaceAfter=No
+19	Kursk	Kursk	PROPN	np0000a	_	15	nmod	15:nmod	SpaceAfter=No
 20	"	"	PUNCT	fe	PunctType=Quot	19	punct	19:punct	_
 21	que	que	PRON	pr0cn000	PronType=Rel	23	nsubj	23:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000101310127c20--1-CorefType:ident,gstype:gen)
 22	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	23	obj	23:obj	ArgTem=arg1:pat|Entity=(CESSCASTA2000101310127c4-other-1-CorefType:ident,gstype:spec)
@@ -199337,11 +199337,11 @@
 21	estación	estación	NOUN	ncfs000	Gender=Fem|Number=Sing	18	obl	18:obl	ArgTem=arg4:des
 22	de	de	ADP	sps00	_	23	case	23:case	_
 23	esquí	esquí	NOUN	ncms000	Gender=Masc|Number=Sing	21	nmod	21:nmod	Entity=CESSCASTAA2000012921196c5)
-24	a	a	ADP	rg	ExtPos=ADV	18	advmod	18:advmod	ArgTem=argM:mnr|MWE=a_bordo|MWEPOS=ADV
-25	bordo	bordo	NOUN	_	_	24	fixed	24:fixed	_
+24	a	a	ADP	rg	_	25	case	25:case	ArgTem=argM:mnr|MWE=a_bordo|MWEPOS=ADV
+25	bordo	bordo	NOUN	_	_	18	obl	18:obl	_
 26	de	de	ADP	sps00	_	28	case	28:case	_
 27	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Gen--2-gstype:gen
-28	helicóptero	helicóptero	NOUN	ncms000	Gender=Masc|Number=Sing	24	obl	24:obl	Entity=NOCOREF:Gen)
+28	helicóptero	helicóptero	NOUN	ncms000	Gender=Masc|Number=Sing	25	nmod	25:nmod	Entity=NOCOREF:Gen)
 29	para	para	ADP	sps00	_	31	mark	31:mark	_
 30	seguidamente	seguidamente	ADV	rg	_	31	advmod	31:advmod	ArgTem=argM:adv
 31-32	darse	_	_	_	_	_	_	_	_
@@ -292890,8 +292890,8 @@
 27	con	con	ADP	sps00	_	29	case	29:case	_
 28	118	118	NUM	dn0000	NumForm=Digit|NumType=Card	29	nummod	29:nummod	Entity=(CESSCASTAA2000102520686c2--2-gstype:gen
 29	marinos	marino	NOUN	ncmp000	Gender=Masc|Number=Plur	18	obl	18:obl	ArgTem=argM:adv
-30	a	a	ADP	rg	ExtPos=ADV	29	advmod	29:advmod	MWE=a_bordo|MWEPOS=ADV
-31	bordo	bordo	NOUN	_	_	30	fixed	30:fixed	Entity=CESSCASTAA2000102520686c2)CESSCASTAA2000102520686c1)CESSCASTAA2000102520686c31)|SpaceAfter=No
+30	a	a	ADP	rg	_	31	case	31:case	MWE=a_bordo|MWEPOS=ADV
+31	bordo	bordo	NOUN	_	_	29	nmod	29:nmod	Entity=CESSCASTAA2000102520686c2)CESSCASTAA2000102520686c1)CESSCASTAA2000102520686c31)|SpaceAfter=No
 32	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	_
 33	en	en	ADP	sps00	_	34	case	34:case	_
 34	busca	busca	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	4:obl	ArgTem=argM:adv
@@ -293015,8 +293015,8 @@
 41	los	él	PRON	pp3mpa00	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	43	obj	43:obj	ArgTem=arg1:pat|Entity=(CESSCASTAA2000102520686c4--1-CorefType:ident,gstype:gen)
 42	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	43	aux	43:aux	_
 43	localizado	localizar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	37	acl:relcl	37:acl:relcl	_
-44	a	a	ADP	rg	ExtPos=ADV	43	advmod	43:advmod	ArgTem=arg2:loc|MWE=a_bordo|MWEPOS=ADV
-45	bordo	bordo	NOUN	_	_	44	fixed	44:fixed	Entity=CESSCASTAA2000102520686c6)CESSCASTAA2000102520686c41)CESSCASTAA2000102520686c41)|SpaceAfter=No
+44	a	a	ADP	rg	_	45	case	45:case	ArgTem=arg2:loc|MWE=a_bordo|MWEPOS=ADV
+45	bordo	bordo	NOUN	_	_	43	obl	43:obl	Entity=CESSCASTAA2000102520686c6)CESSCASTAA2000102520686c41)CESSCASTAA2000102520686c41)|SpaceAfter=No
 46	.	.	PUNCT	fp	PunctType=Peri	8	punct	8:punct	_
 
 # sent_id = CESS-CAST-AA-20001025-20686-s5
@@ -301630,8 +301630,8 @@
 14.1	_	_	PRON	p	_	_	_	15:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200011074683c28--1-CorefType:ident,gstype:gen)
 15	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	16	cop	16:cop	_
 16	explosiones	explosión	NOUN	ncfp000	Gender=Fem|Number=Plur	8	conj	8:conj	ArgTem=arg2:atr
-17	a	a	ADP	rg	ExtPos=ADV	16	advmod	16:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-18	bordo	bordo	NOUN	_	_	17	fixed	17:fixed	SpaceAfter=No
+17	a	a	ADP	rg	_	18	case	18:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+18	bordo	bordo	NOUN	_	_	16	obl	16:obl	SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 20	como	como	SCONJ	cs	_	21	mark	21:mark	_
 21	alegó	alegar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	16	advcl	16:advcl	_
@@ -301722,8 +301722,8 @@
 26	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Gen--3-gstype:gen
 27	posible	posible	ADJ	aq0cs0	Number=Sing	28	amod	28:amod	_
 28	sabotaje	sabotaje	NOUN	ncms000	Gender=Masc|Number=Sing	25	nsubj	25:nsubj	ArgTem=arg1:pat
-29	a	a	ADP	rg	ExtPos=ADV	28	advmod	28:advmod	MWE=a_bordo|MWEPOS=ADV
-30	bordo	bordo	NOUN	_	_	29	fixed	29:fixed	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
+29	a	a	ADP	rg	_	30	case	30:case	MWE=a_bordo|MWEPOS=ADV
+30	bordo	bordo	NOUN	_	_	28	nmod	28:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 31	.	.	PUNCT	fp	PunctType=Peri	16	punct	16:punct	_
 
 # sent_id = CESS-CAST-AA-20001107-4683-s19
@@ -335904,11 +335904,11 @@
 13	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	10	obl	10:obl	Entity=NOCOREF:Gen)
 14	a	a	ADP	sps00	_	15	case	15:case	_
 15	Kazajstán	Kazajstán	PROPN	np00000	_	9	obl	9:obl	ArgTem=arg4:des|Entity=(NOCOREF:Spec.location-place-1-gstype:spec)
-16	a	a	ADP	rg	ExtPos=ADV	9	advmod	9:advmod	ArgTem=argM:adv|MWE=a_bordo|MWEPOS=ADV
-17	bordo	bordo	NOUN	_	_	16	fixed	16:fixed	_
+16	a	a	ADP	rg	_	17	case	17:case	ArgTem=argM:adv|MWE=a_bordo|MWEPOS=ADV
+17	bordo	bordo	NOUN	_	_	9	obl	9:obl	_
 18	de	de	ADP	sps00	_	20	case	20:case	_
 19	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	20:det	Entity=(CESSCASTP1999030142c1-other-2-gstype:spec
-20	cápsula	cápsula	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	_
+20	cápsula	cápsula	NOUN	ncfs000	Gender=Fem|Number=Sing	17	nmod	17:nmod	_
 21	de	de	ADP	sps00	_	22	case	22:case	_
 22	transporte	transporte	NOUN	ncms000	Gender=Masc|Number=Sing	20	nmod	20:nmod	_
 23	espacial	espacial	ADJ	aq0cs0	Number=Sing	22	amod	22:amod	_
@@ -336468,13 +336468,13 @@
 4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 4.1	_	_	PRON	p	_	_	_	5:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP1999030150c9--1-CorefType:ident,gstype:gen)
 5	subió	subir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
-6	a	a	ADP	rg	ExtPos=ADV	5	advmod	5:advmod	ArgTem=arg4:des|MWE=a_bordo|MWEPOS=ADV
-7	bordo	bordo	NOUN	_	_	6	fixed	6:fixed	_
+6	a	a	ADP	rg	_	7	case	7:case	ArgTem=arg4:des|MWE=a_bordo|MWEPOS=ADV
+7	bordo	bordo	NOUN	_	_	5	obl	5:obl	_
 8-9	del	_	_	_	_	_	_	_	_
 8	de	de	ADP	spcms	_	11	case	11:case	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
 10	primer	primero	ADJ	ao0ms0	Gender=Masc|Number=Sing|NumType=Ord	11	amod	11:amod	Entity=(CESSCASTP1999030150c23--2-gstype:gen,HomoDD
-11	convoy	convoy	NOUN	ncms000	Gender=Masc|Number=Sing	6	obl	6:obl	SpaceAfter=No
+11	convoy	convoy	NOUN	ncms000	Gender=Masc|Number=Sing	7	nmod	7:nmod	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
 13	en	en	ADP	sps00	_	15	case	15:case	_
 14	cuya	cuyo	DET	pr0fs000	Gender=Fem|Number=Sing|Poss=Yes|PronType=Rel	15	nmod	15:nmod	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP1999030150c23--1-CorefType:ident,gstype:gen)
@@ -349940,8 +349940,8 @@
 14	sin	sin	ADP	sps00	_	16	case	16:case	_
 15	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	det	16:det	Entity=(CESSCASTP1999060166c2--1-CorefType:ident,gstype:gen)
 16	conductor	conductor	NOUN	ncms000	Gender=Masc|Number=Sing	12	conj	12:conj	_
-17	a	a	ADP	rg	ExtPos=ADV	16	advmod	16:advmod	MWE=a_bordo|MWEPOS=ADV
-18	bordo	bordo	NOUN	_	_	17	fixed	17:fixed	SpaceAfter=No
+17	a	a	ADP	rg	_	18	case	18:case	MWE=a_bordo|MWEPOS=ADV
+18	bordo	bordo	NOUN	_	_	16	obl	16:obl	SpaceAfter=No
 19	.	.	PUNCT	fp	PunctType=Peri	8	punct	8:punct	_
 
 # sent_id = CESS-CAST-P-19990601-66-s7
@@ -366964,12 +366964,12 @@
 50	en	en	ADP	sps00	_	51	case	51:case	_
 51	alta	alta	NOUN	ncfs000	_	49	obl	49:obl	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen|MWE=alta_mar|MWEPOS=NOUN
 52	mar	mar	NOUN	_	_	51	compound	51:compound	Entity=NOCOREF:Gen)
-53	a	a	ADP	rg	ExtPos=ADV	49	advmod	49:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-54	bordo	bordo	NOUN	_	_	53	fixed	53:fixed	_
+53	a	a	ADP	rg	_	54	case	54:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+54	bordo	bordo	NOUN	_	_	49	obl	49:obl	_
 55-56	del	_	_	_	_	_	_	_	_
 55	de	de	ADP	spcms	_	57	case	57:case	_
 56	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	57	det	57:det	_
-57	Fortuna	Fortuna	PROPN	np00000	_	53	obl	53:obl	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)CESSCASTP1999090243c4)|SpaceAfter=No
+57	Fortuna	Fortuna	PROPN	np00000	_	54	nmod	54:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)CESSCASTP1999090243c4)|SpaceAfter=No
 58	.	.	PUNCT	fp	PunctType=Peri	21	punct	21:punct	_
 
 # sent_id = CESS-CAST-P-19990902-43-s4
@@ -436732,12 +436732,12 @@
 28	toneladas	tonelada	NOUN	ncfp000	Gender=Fem|Number=Plur	23	nsubj	23:nsubj	ArgTem=arg1:pat
 29	de	de	ADP	sps00	_	30	case	30:case	_
 30	cocaína	cocaína	NOUN	ncfs000	Gender=Fem|Number=Sing	28	nmod	28:nmod	Entity=NOCOREF:Spec.number)
-31	a	a	ADP	rg	ExtPos=ADV	23	advmod	23:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-32	bordo	bordo	NOUN	_	_	31	fixed	31:fixed	_
+31	a	a	ADP	rg	_	32	case	32:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+32	bordo	bordo	NOUN	_	_	23	obl	23:obl	_
 33-34	del	_	_	_	_	_	_	_	_
 33	de	de	ADP	spcms	_	35	case	35:case	_
 34	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	35:det	_
-35	buque	buque	NOUN	ncms000	Gender=Masc|Number=Sing	31	obl	31:obl	Entity=(NOCOREF:Spec.other-other-1-gstype:spec
+35	buque	buque	NOUN	ncms000	Gender=Masc|Number=Sing	32	nmod	32:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec
 36	Suerte	Suerte	PROPN	np00000	_	35	appos	35:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)NOCOREF:Spec.other)
 37	y	y	CCONJ	cc	_	39	cc	39:cc	_
 38	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	39	aux:pass	39:aux:pass	_
@@ -456922,8 +456922,8 @@
 11	centenar	centenar	NOUN	ncms000	Gender=Masc|Number=Sing	4	obl:arg	4:obl:arg	ArgTem=argM:atr
 12	de	de	ADP	sps00	_	13	case	13:case	_
 13	pasajeros	pasajero	NOUN	ncmp000	Gender=Masc|Number=Plur	11	nmod	11:nmod	_
-14	a	a	ADP	rg	ExtPos=ADV	11	advmod	11:advmod	MWE=a_bordo|MWEPOS=ADV
-15	bordo	bordo	NOUN	_	_	14	fixed	14:fixed	Entity=NOCOREF:Gen)|SpaceAfter=No
+14	a	a	ADP	rg	_	15	case	15:case	MWE=a_bordo|MWEPOS=ADV
+15	bordo	bordo	NOUN	_	_	11	nmod	11:nmod	Entity=NOCOREF:Gen)|SpaceAfter=No
 16	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # sent_id = CESS-CAST-P-20010301-20-s9
@@ -502578,8 +502578,8 @@
 18	teníamos	tener	VERB	vmii1p0	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	12	ccomp	12:ccomp	ArgTem=arg1:pat
 19	a	a	ADP	sps00	_	20	case	20:case	_
 20	Bowie	Bowie	PROPN	np00000	_	18	obl:arg	18:obl:arg	ArgTem=arg2:atr|Entity=(CESSCASTP20020103122c14--1-CorefType:ident)
-21	a	a	ADP	rg	ExtPos=ADV	18	advmod	18:advmod	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
-22	bordo	bordo	NOUN	_	_	21	fixed	21:fixed	SpaceAfter=No
+21	a	a	ADP	rg	_	22	case	22:case	ArgTem=argM:loc|MWE=a_bordo|MWEPOS=ADV
+22	bordo	bordo	NOUN	_	_	18	obl	18:obl	SpaceAfter=No
 23	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
 # sent_id = CESS-CAST-P-20020103-122-s33
