@@ -2292,7 +2292,7 @@
 13	frente	frente	NOUN	sps00	_	34	obl	34:obl	MWE=frente_a|MWEPOS=ADP
 14	a	a	ADP	_	_	16	case	16:case	_
 15	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
-16	Atlético	Atlético	PROPN	np0000o	_	13	obl	13:obl	ArgTem=argM:adv
+16	Atlético	Atlético	PROPN	np0000o	_	13	nmod	13:nmod	ArgTem=argM:adv
 17	así	así	ADV	rg	_	16	advmod	16:advmod	_
 18	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 19	Madrid	Madrid	PROPN	np0000l	_	34	nsubj	34:nsubj	ArgTem=arg0:agt
@@ -13392,7 +13392,7 @@
 30	frente	frente	NOUN	sps00	_	23	obl	23:obl	MWE=frente_a|MWEPOS=ADP
 31	a	a	ADP	_	_	33	case	33:case	_
 32	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	33	det	33:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-33	plazos	plazo	NOUN	ncmp000	Gender=Masc|Number=Plur	30	obl	30:obl	ArgTem=argM:adv
+33	plazos	plazo	NOUN	ncmp000	Gender=Masc|Number=Plur	30	nmod	30:nmod	ArgTem=argM:adv
 34	de	de	ADP	sps00	_	36	case	36:case	_
 35	varios	varios	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	36	det	36:det	_
 36	meses	mes	NOUN	ncmp000	Gender=Masc|Number=Plur	33	nmod	33:nmod	_
@@ -20074,7 +20074,7 @@
 38	frente	frente	NOUN	sps00	_	28	obl	28:obl	MWE=frente_a|MWEPOS=ADP
 39	a	a	ADP	_	_	41	case	41:case	_
 40	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	41	det	41:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-41	5.757.292	5757292	NUM	dn0000	NumForm=Digit|NumType=Card	38	obl	38:obl	ArgTem=argM:adv
+41	5.757.292	5757292	NUM	dn0000	NumForm=Digit|NumType=Card	38	nmod	38:nmod	ArgTem=argM:adv
 42-43	del	_	_	_	_	_	_	_	_
 42	de	de	ADP	spcms	_	44	case	44:case	_
 43	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	44:det	_
@@ -21500,7 +21500,7 @@
 10-11	al	_	_	_	_	_	_	_	_
 10	a	a	ADP	_	_	12	case	12:case	_
 11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
-12	Mallorca	Mallorca	PROPN	np00000	_	9	obl	9:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)
+12	Mallorca	Mallorca	PROPN	np00000	_	9	nmod	9:nmod	ArgTem=argM:loc|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)
 13	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	14	punct	14:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
 14	2-1	2-1	NUM	dn0000	NumForm=Digit|NumType=Card	4	obl	4:obl	ArgTem=argM:ext|SpaceAfter=No
 15	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	14	punct	14:punct	Entity=NOCOREF:Spec.number)
@@ -26813,7 +26813,7 @@
 37	desventaja	desventaja	NOUN	ncfs000	Gender=Fem|Number=Sing	34	obl	34:obl	ArgTem=argM:adv|Entity=(NOCOREF:Gen--1-gstype:gen)
 38	frente	frente	NOUN	sps00	_	34	obl	34:obl	MWE=frente_a|MWEPOS=ADP
 39	a	a	ADP	_	_	40	case	40:case	_
-40	Balaguer	Balaguer	PROPN	np00000	_	38	obl	38:obl	ArgTem=argM:loc|Entity=(CESSCASTAA200005129580c1-person-1-CorefType:ident,gstype:spec)NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
+40	Balaguer	Balaguer	PROPN	np00000	_	38	nmod	38:nmod	ArgTem=argM:loc|Entity=(CESSCASTAA200005129580c1-person-1-CorefType:ident,gstype:spec)NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 41	.	.	PUNCT	fp	PunctType=Peri	21	punct	21:punct	_
 
 # sent_id = CESS-CAST-AA-20000512-9580-s4
@@ -27027,7 +27027,7 @@
 26-27	al	_	_	_	_	_	_	_	_
 26	a	a	ADP	_	_	28	case	28:case	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
-28	mar	mar	NOUN	nccs000	Number=Sing	25	obl	25:obl	Entity=(NOCOREF:Spec.location-place-1-gstype:spec
+28	mar	mar	NOUN	nccs000	Number=Sing	25	nmod	25:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec
 29	Caribe	Caribe	PROPN	np00000	_	28	appos	28:appos	Entity=(NOCOREF:Spec.location-place-1-gstype:spec)NOCOREF:Spec.location)|SpaceAfter=No
 30	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	_
 31	donde	donde	ADV	pr000000	PronType=Rel	36	advmod	36:advmod	ArgTem=argM:loc|Entity=(CESSCASTAA200005129580c13--1-CorefType:ident,gstype:gen)
@@ -49864,7 +49864,7 @@
 44	frente	frente	NOUN	sps00	_	40	obl	40:obl	MWE=frente_a|MWEPOS=ADP
 45	a	a	ADP	_	_	47	case	47:case	_
 46	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	47:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-47	violencia	violencia	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)CESSCASTP2000080231c13)NOCOREF:Gen)|SpaceAfter=No
+47	violencia	violencia	NOUN	ncfs000	Gender=Fem|Number=Sing	44	nmod	44:nmod	ArgTem=argM:adv|Entity=NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)CESSCASTP2000080231c13)NOCOREF:Gen)|SpaceAfter=No
 48	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAST-P-20000802-31-s9
@@ -50248,7 +50248,7 @@
 27-28	al	_	_	_	_	_	_	_	_
 27	a	a	ADP	_	_	29	case	29:case	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	_
-29	terrorismo	terrorismo	NOUN	ncms000	Gender=Masc|Number=Sing	26	obl	26:obl	ArgTem=argM:adv|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)NOCOREF:Gen)|SpaceAfter=No
+29	terrorismo	terrorismo	NOUN	ncms000	Gender=Masc|Number=Sing	26	nmod	26:nmod	ArgTem=argM:adv|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)NOCOREF:Gen)|SpaceAfter=No
 30	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
 # sent_id = CESS-CAST-P-20000903-30-s10
