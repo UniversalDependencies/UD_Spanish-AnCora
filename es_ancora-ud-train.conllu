@@ -2782,7 +2782,7 @@
 21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	_
 22	PIB	PIB	PROPN	np0000a	_	17	nmod	17:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)NOCOREF:Spec.number)|SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
-24	frente	frente	NOUN	spcms	_	14	advmod	14:advmod	MWE=frente_al|MWEPOS=ADP
+24	frente	frente	NOUN	spcms	_	14	obl	14:obl	MWE=frente_al|MWEPOS=ADP
 25-26	al	_	_	_	_	_	_	_	_
 25	a	a	ADP	_	_	27	case	27:case	_
 26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_
@@ -10964,7 +10964,7 @@
 38	por	por	ADP	_	_	39	case	39:case	_
 39	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	37	nmod	37:nmod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 40	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	_
-41	frente	frente	NOUN	spcms	_	32	advmod	32:advmod	MWE=frente_al|MWEPOS=ADP
+41	frente	frente	NOUN	spcms	_	32	obl	32:obl	MWE=frente_al|MWEPOS=ADP
 42-43	al	_	_	_	_	_	_	_	_
 42	a	a	ADP	_	_	44	case	44:case	_
 43	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	44:det	_
@@ -11026,7 +11026,7 @@
 39	por	por	ADP	_	_	40	case	40:case	_
 40	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	38	nmod	38:nmod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 41	,	,	PUNCT	fc	PunctType=Comm	45	punct	45:punct	_
-42	frente	frente	NOUN	spcms	_	35	advmod	35:advmod	MWE=frente_al|MWEPOS=ADP
+42	frente	frente	NOUN	spcms	_	35	obl	35:obl	MWE=frente_al|MWEPOS=ADP
 43-44	al	_	_	_	_	_	_	_	_
 43	a	a	ADP	_	_	45	case	45:case	_
 44	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	45:det	_
@@ -13808,7 +13808,7 @@
 51	de	de	ADP	sps00	_	52	case	52:case	_
 52	inserción	inserción	NOUN	ncfs000	Gender=Fem|Number=Sing	50	nmod	50:nmod	_
 53	laboral	laboral	ADJ	aq0cs0	Number=Sing	52	amod	52:amod	ArgTem=argM:loc
-54	frente	frente	NOUN	sps00	_	34	advmod	34:advmod	MWE=frente_a|MWEPOS=ADP
+54	frente	frente	NOUN	sps00	_	34	obl	34:obl	MWE=frente_a|MWEPOS=ADP
 55	a	a	ADP	_	_	57	case	57:case	_
 56	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	57	det	57:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 57	28	28	NUM	zp	NumForm=Digit|NumType=Card	54	obl	54:obl	ArgTem=argM:adv|MWE=28_por_ciento|MWEPOS=NUM
@@ -16442,7 +16442,7 @@
 33	por	por	ADP	_	_	34	case	34:case	_
 34	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	32	nmod	32:nmod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 35	,	,	PUNCT	fc	PunctType=Comm	39	punct	39:punct	_
-36	frente	frente	NOUN	spcms	_	27	advmod	27:advmod	MWE=frente_al|MWEPOS=ADP
+36	frente	frente	NOUN	spcms	_	27	obl	27:obl	MWE=frente_al|MWEPOS=ADP
 37-38	al	_	_	_	_	_	_	_	_
 37	a	a	ADP	_	_	39	case	39:case	_
 38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	_
@@ -16499,7 +16499,7 @@
 34	por	por	ADP	_	_	35	case	35:case	_
 35	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	33	nmod	33:nmod	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 36	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
-37	frente	frente	NOUN	spcms	_	30	advmod	30:advmod	MWE=frente_al|MWEPOS=ADP
+37	frente	frente	NOUN	spcms	_	30	obl	30:obl	MWE=frente_al|MWEPOS=ADP
 38-39	al	_	_	_	_	_	_	_	_
 38	a	a	ADP	_	_	40	case	40:case	_
 39	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	40:det	_
@@ -17231,7 +17231,7 @@
 31	0,9452	0.9452	NUM	dn0000	NumForm=Digit|NumType=Card	32	nummod	32:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 32	dólares	dólar	NOUN	zm	Gender=Masc|Number=Plur	22	obl:arg	22:obl:arg	ArgTem=arg2:atr|Currency=Yes|Entity=NOCOREF:Spec.number)|SpaceAfter=No
 33	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
-34	frente	frente	NOUN	sps00	_	22	advmod	22:advmod	MWE=frente_a|MWEPOS=ADP
+34	frente	frente	NOUN	sps00	_	22	obl	22:obl	MWE=frente_a|MWEPOS=ADP
 35	a	a	ADP	_	_	38	case	38:case	_
 36	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	37	det	37:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 37	0,9349	0.9349	NUM	dn0000	NumForm=Digit|NumType=Card	38	nummod	38:nummod	_
@@ -23070,7 +23070,7 @@
 17	por	por	ADP	sps00	_	19	case	19:case	_
 18	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	19:det	_
 19	elite	elite	NOUN	ncfs000	Gender=Fem|Number=Sing	16	nmod	16:nmod	ArgTem=arg1:pat
-20	frente	frente	NOUN	sps00	_	8	advmod	8:advmod	MWE=frente_a|MWEPOS=ADP
+20	frente	frente	NOUN	sps00	_	8	obl	8:obl	MWE=frente_a|MWEPOS=ADP
 21	a	a	ADP	_	_	23	case	23:case	_
 22	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	23:det	_
 23	hombre	hombre	NOUN	ncms000	Gender=Masc|Number=Sing	20	obl	20:obl	ArgTem=argM:loc
@@ -33599,7 +33599,7 @@
 2	rezan	rezar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	_
 4	chicos	chico	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nsubj	2:nsubj	ArgTem=arg0:agt
-5	frente	frente	NOUN	spcms	_	2	advmod	2:advmod	MWE=frente_al|MWEPOS=ADP
+5	frente	frente	NOUN	spcms	_	2	obl	2:obl	MWE=frente_al|MWEPOS=ADP
 6-7	al	_	_	_	_	_	_	_	_
 6	a	a	ADP	_	_	8	case	8:case	_
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
@@ -47508,7 +47508,7 @@
 8	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	cop	9:cop	_
 9	corredores	corredor	NOUN	ncmp000	Gender=Masc|Number=Plur	0	root	0:root	ArgTem=arg2:atr
 10	españoles	español	ADJ	aq0mp0	Gender=Masc|Number=Plur	9	amod	9:amod	_
-11	frente	frente	NOUN	spcms	_	9	advmod	9:advmod	MWE=frente_al|MWEPOS=ADP
+11	frente	frente	NOUN	spcms	_	9	obl	9:obl	MWE=frente_al|MWEPOS=ADP
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	14	case	14:case	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	_
@@ -49652,7 +49652,7 @@
 # sent_id = 3LB-CAST-d2-17-s9
 # text = Frente a otros equipos, querer ha sido poder, y poder ha equivalido a saber.
 # orig_file_sentence 014#72
-1	Frente	frente	NOUN	sps00	_	8	advmod	8:advmod	MWE=Frente_a|MWEPOS=ADP
+1	Frente	frente	NOUN	sps00	_	8	obl	8:obl	MWE=Frente_a|MWEPOS=ADP
 2	a	a	ADP	_	_	4	case	4:case	_
 3	otros	otro	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	4	det	4:det	_
 4	equipos	equipo	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obl	1:obl	ArgTem=argM:adv|SpaceAfter=No
@@ -49686,7 +49686,7 @@
 # sent_id = 3LB-CAST-d2-18-s1
 # text = Frente a este Barcelona que hace unos días se jugaba el paso a la final de la Copa de Europa al mismo tiempo que el Madrid homenajeaba a un recién ascendido, el cálculo de probabilidades no basta para alcanzar la victoria.
 # orig_file_sentence 014#74
-1	Frente	frente	NOUN	sps00	_	39	advmod	39:advmod	MWE=Frente_a|MWEPOS=ADP
+1	Frente	frente	NOUN	sps00	_	39	obl	39:obl	MWE=Frente_a|MWEPOS=ADP
 2	a	a	ADP	_	_	4	case	4:case	_
 3	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	4	det	4:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 4	Barcelona	Barcelona	PROPN	np0000l	_	1	obl	1:obl	ArgTem=argM:adv
@@ -85587,7 +85587,7 @@
 # sent_id = 3LB-CAST-r2-4-s4
 # text = Frente al riesgo que supone para los propios terroristas hacer efectivas sus exigencias, los etarras han realizado secuestros en diferentes puntos de la geografía española que han afectado a apellidos ilustres de las finanzas españolas, entre los que cabe destacar a Diego Prado y Colón de Carvajal, Emiliano Revilla, Luis Súñer, el padre del cantante Julio Iglesias y el industrial catalán José Serra Santamans.
 # orig_file_sentence 025#42
-1	Frente	frente	NOUN	spcms	_	19	advmod	19:advmod	MWE=Frente_al|MWEPOS=ADP
+1	Frente	frente	NOUN	spcms	_	19	obl	19:obl	MWE=Frente_al|MWEPOS=ADP
 2-3	al	_	_	_	_	_	_	_	_
 2	a	a	ADP	_	_	4	case	4:case	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	_
@@ -87056,7 +87056,7 @@
 48	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	49	det	49:det	_
 49	llamados	llamado	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	36	csubj	36:csubj	ArgTem=arg2:atr
 50	de	de	ADP	sps00	_	53	case	53:case	_
-51	fuera	fuera	NOUN	sps00	_	49	advmod	49:advmod	MWE=fuera_de|MWEPOS=ADP
+51	fuera	fuera	NOUN	sps00	_	49	obl	49:obl	MWE=fuera_de|MWEPOS=ADP
 52	de	de	ADP	_	_	53	case	53:case	_
 53	convenio	convenio	NOUN	ncms000	Gender=Masc|Number=Sing	51	obl	51:obl	ArgTem=argM:adv
 54	y	y	CCONJ	cc	_	59	cc	59:cc	_
@@ -88085,7 +88085,7 @@
 26	en	en	ADP	sps00	_	28	case	28:case	_
 27	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	_
 28	mesa	mesa	NOUN	ncfs000	Gender=Fem|Number=Sing	23	obl	23:obl	ArgTem=argM:loc
-29	frente	frente	NOUN	sps00	_	23	advmod	23:advmod	MWE=frente_a|MWEPOS=ADP
+29	frente	frente	NOUN	sps00	_	23	obl	23:obl	MWE=frente_a|MWEPOS=ADP
 30	a	a	ADP	_	_	32	case	32:case	_
 31	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	_
 32	plato	plato	NOUN	ncms000	Gender=Masc|Number=Sing	29	obl	29:obl	ArgTem=argM:loc
@@ -95410,7 +95410,7 @@
 # text = Paso frente a las casas donde vive algún gato y éste sale a saludarme.
 # orig_file_sentence 028#89
 1	Paso	pasar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-2	frente	frente	NOUN	sps00	_	1	advmod	1:advmod	MWE=frente_a|MWEPOS=ADP
+2	frente	frente	NOUN	sps00	_	1	obl	1:obl	MWE=frente_a|MWEPOS=ADP
 3	a	a	ADP	_	_	5	case	5:case	_
 4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
 5	casas	casa	NOUN	ncfp000	Gender=Fem|Number=Plur	2	obl	2:obl	ArgTem=arg2:loc
@@ -95610,7 +95610,7 @@
 9	en	en	ADP	sps00	_	11	case	11:case	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	_
 11	calle	calle	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obl	6:obl	ArgTem=argM:loc
-12	frente	frente	NOUN	sps00	_	6	advmod	6:advmod	MWE=frente_a|MWEPOS=ADP
+12	frente	frente	NOUN	sps00	_	6	obl	6:obl	MWE=frente_a|MWEPOS=ADP
 13	a	a	ADP	_	_	15	case	15:case	_
 14	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	_
 15	espejo	espejo	NOUN	ncms000	Gender=Masc|Number=Sing	12	obl	12:obl	ArgTem=argM:loc|SpaceAfter=No
@@ -100592,7 +100592,7 @@
 39	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	40	det	40:det	Entity=(CESSCASTA2000011912375c8--2-CorefType:ident,gstype:gen,HomoDD
 40	sufragios	sufragio	NOUN	ncmp000	Gender=Masc|Number=Plur	35	nmod	35:nmod	Entity=CESSCASTA2000011912375c8)NOCOREF:Spec.number)|SpaceAfter=No
 41	,	,	PUNCT	fc	PunctType=Comm	45	punct	45:punct	_
-42	frente	frente	NOUN	spcms	_	30	advmod	30:advmod	MWE=frente_al|MWEPOS=ADP
+42	frente	frente	NOUN	spcms	_	30	obl	30:obl	MWE=frente_al|MWEPOS=ADP
 43-44	al	_	_	_	_	_	_	_	_
 43	a	a	ADP	_	_	45	case	45:case	_
 44	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	45:det	_
@@ -104977,7 +104977,7 @@
 14	de	de	ADP	spcms	_	16	case	16:case	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
 16	PP	PP	PROPN	np0000o	_	13	nmod	13:nmod	Entity=(CESSCASTA2000012315839c12-organization-1-gstype:spec)CESSCASTA2000012315839c15)CESSCASTA2000012315839c6)
-17	frente	frente	NOUN	sps00	_	2	advmod	2:advmod	MWE=frente_a|MWEPOS=ADP
+17	frente	frente	NOUN	sps00	_	2	obl	2:obl	MWE=frente_a|MWEPOS=ADP
 18	a	a	ADP	_	_	20	case	20:case	_
 19	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	20:det	Entity=(CESSCASTA2000012315839c3--2-CorefType:ident,HomoDD
 20	política	política	NOUN	ncfs000	Gender=Fem|Number=Sing	17	obl	17:obl	ArgTem=argM:adv
@@ -116921,7 +116921,7 @@
 12	110,57	110.57	NUM	dn0000	NumForm=Digit|NumType=Card	13	nummod	13:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 13	yenes	yen	NOUN	zm	Gender=Masc|Number=Plur	10	obl:arg	10:obl:arg	ArgTem=arg2:atr|Currency=Yes|Entity=NOCOREF:Spec.number)|SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
-15	frente	frente	NOUN	sps00	_	10	advmod	10:advmod	MWE=frente_a|MWEPOS=ADP
+15	frente	frente	NOUN	sps00	_	10	obl	10:obl	MWE=frente_a|MWEPOS=ADP
 16	a	a	ADP	_	_	19	case	19:case	_
 17	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 18	110,68	110.68	NUM	dn0000	NumForm=Digit|NumType=Card	19	nummod	19:nummod	_
@@ -131655,7 +131655,7 @@
 27	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	26	punct	26:punct	Entity=NOCOREF:Spec.number)
 28	lograda	logrado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	24	amod	24:amod	_
 29	ayer	ayer	ADV	rg	_	28	advmod	28:advmod	ArgTem=argM:tmp
-30	frente	frente	NOUN	spcms	_	28	advmod	28:advmod	MWE=frente_al|MWEPOS=ADP
+30	frente	frente	NOUN	spcms	_	28	obl	28:obl	MWE=frente_al|MWEPOS=ADP
 31-32	al	_	_	_	_	_	_	_	_
 31	a	a	ADP	_	_	33	case	33:case	_
 32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	_
@@ -146923,7 +146923,7 @@
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	Londres	Londres	PROPN	np0000l	_	19	nmod	19:nmod	Entity=(CESSCASTA2000062117482c3-place-1-CorefType:ident,gstype:spec)CESSCASTA2000062117482c2)|SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
-23	frente	frente	NOUN	sps00	_	7	advmod	7:advmod	MWE=frente_a|MWEPOS=ADP
+23	frente	frente	NOUN	sps00	_	7	obl	7:obl	MWE=frente_a|MWEPOS=ADP
 24	a	a	ADP	_	_	27	case	27:case	_
 25	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	26	det	26:det	Entity=(CESSCASTA2000062117482c4-number-3-gstype:spec(NOCOREF:Spec.number-number-3-gstype:spec
 26	28,02	28.02	NUM	dn0000	NumForm=Digit|NumType=Card	27	nummod	27:nummod	_
@@ -156442,7 +156442,7 @@
 4	perdió	perder	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	acl:relcl	1:acl:relcl	_
 5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 6	primarias	primario	ADJ	aq0fp0	Gender=Fem|Number=Plur	4	obj	4:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-7	frente	frente	NOUN	sps00	_	4	advmod	4:advmod	MWE=frente_a|MWEPOS=ADP
+7	frente	frente	NOUN	sps00	_	4	obl	4:obl	MWE=frente_a|MWEPOS=ADP
 8	a	a	ADP	_	_	9	case	9:case	_
 9	Gore	Gore	PROPN	np0000p	_	7	obl	7:obl	ArgTem=argM:adv|Entity=(CESSCASTA2000081610242c12-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	Entity=CESSCASTA2000081610242c29)
@@ -167848,7 +167848,7 @@
 10	mí	yo	PRON	pp1cso00	Case=Acc|Number=Sing|Person=1|PrepCase=Pre|PronType=Prs	8	nmod	8:nmod	Entity=(CESSCASTA2000101411084c1-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
 12	pero	pero	CCONJ	cc	_	22	cc	22:cc	_
-13	fuera	fuera	NOUN	sps00	_	22	advmod	22:advmod	MWE=fuera_de|MWEPOS=ADP
+13	fuera	fuera	NOUN	sps00	_	22	obl	22:obl	MWE=fuera_de|MWEPOS=ADP
 14	de	de	ADP	_	_	16	case	16:case	_
 15	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	16:det	Entity=(CESSCASTA2000101411084c18--2-CorefType:ident,gstype:gen,HomoDD
 16	campos	campo	NOUN	ncmp000	Gender=Masc|Number=Plur	13	obl	13:obl	ArgTem=argM:loc
@@ -169028,7 +169028,7 @@
 30	de	de	ADP	sps00	_	31	case	31:case	_
 31	ganado	ganado	NOUN	ncms000	Gender=Masc|Number=Sing	29	nmod	29:nmod	_
 32	vacuno	vacuno	ADJ	aq0ms0	Gender=Masc|Number=Sing	31	amod	31:amod	Entity=CESSCASTA2000101713169c6)
-33	frente	frente	NOUN	spcms	_	23	advmod	23:advmod	MWE=frente_al|MWEPOS=ADP
+33	frente	frente	NOUN	spcms	_	23	obl	23:obl	MWE=frente_al|MWEPOS=ADP
 34-35	al	_	_	_	_	_	_	_	_
 34	a	a	ADP	_	_	36	case	36:case	_
 35	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	36:det	_
@@ -182982,7 +182982,7 @@
 44	cuestiones	cuestión	NOUN	ncfp000	Gender=Fem|Number=Plur	42	nmod	42:nmod	Entity=(CESSCASTA2000112015630c9--1-gstype:gen
 45	accesorias	accesorio	ADJ	aq0fp0	Gender=Fem|Number=Plur	44	amod	44:amod	Entity=CESSCASTA2000112015630c9)|SpaceAfter=No
 46	"	"	PUNCT	fe	PunctType=Quot	42	punct	42:punct	Entity=CESSCASTA2000112015630c8)
-47	frente	frente	NOUN	sps00	_	40	advmod	40:advmod	MWE=frente_a|MWEPOS=ADP
+47	frente	frente	NOUN	sps00	_	40	obl	40:obl	MWE=frente_a|MWEPOS=ADP
 48	a	a	ADP	_	_	50	case	50:case	_
 49	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	50:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 50	necesidad	necesidad	NOUN	ncfs000	Gender=Fem|Number=Sing	47	obl	47:obl	ArgTem=argM:adv
@@ -187896,7 +187896,7 @@
 51	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	52	det	52:det	Entity=(CESSCASTA2000121914713c18-other-2-gstype:spec
 52	petrolero	petrolero	NOUN	ncms000	Gender=Masc|Number=Sing	49	obl:agent	49:obl:agent	ArgTem=arg0:agt
 53	Erika	Erika	PROPN	np0000a	_	52	appos	52:appos	Entity=(NOCOREF:Spec.other-other-1-gstype:spec)CESSCASTA2000121914713c18)
-54	frente	frente	NOUN	sps00	_	49	advmod	49:advmod	MWE=frente_a|MWEPOS=ADP
+54	frente	frente	NOUN	sps00	_	49	obl	49:obl	MWE=frente_a|MWEPOS=ADP
 55	a	a	ADP	_	_	57	case	57:case	_
 56	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	57	det	57:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 57	costas	costa	NOUN	ncfp000	Gender=Fem|Number=Plur	54	obl	54:obl	ArgTem=argM:loc
@@ -188766,7 +188766,7 @@
 # sent_id = CESS-CAST-A-20001220-15392-s3
 # text = Frente a las críticas de una parte de los trabajadores, recordó que la operación, que está sometida a la autorización de las autoridades europeas de la competencia prevista para febrero próximo, se hizo con el beneplácito del presidente de SNET, André Sainjon.
 # orig_file_sentence 041#71
-1	Frente	frente	NOUN	sps00	_	12	advmod	12:advmod	MWE=Frente_a|MWEPOS=ADP
+1	Frente	frente	NOUN	sps00	_	12	obl	12:obl	MWE=Frente_a|MWEPOS=ADP
 2	a	a	ADP	_	_	4	case	4:case	_
 3	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	4:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 4	críticas	crítica	NOUN	ncfp000	Gender=Fem|Number=Plur	1	obl	1:obl	ArgTem=argM:adv
@@ -224713,7 +224713,7 @@
 20	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	21:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 21	condiciones	condición	NOUN	ncfp000	Gender=Fem|Number=Plur	19	obj	19:obj	ArgTem=arg2:atr
 22	óptimas	óptimo	ADJ	aq0fp0	Degree=Sup|Gender=Fem|Number=Plur	21	amod	21:amod	Entity=NOCOREF:Gen)
-23	frente	frente	NOUN	sps00	_	19	advmod	19:advmod	MWE=frente_a|MWEPOS=ADP
+23	frente	frente	NOUN	sps00	_	19	obl	19:obl	MWE=frente_a|MWEPOS=ADP
 24	a	a	ADP	_	_	26	case	26:case	_
 25	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	26:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 26	mayoría	mayoría	NOUN	ncfs000	Gender=Fem|Number=Sing	23	obl	23:obl	ArgTem=argM:adv
@@ -226013,7 +226013,7 @@
 32	Estados	Estados	PROPN	np00000	_	29	nmod	29:nmod	MWE=Estados_Unidos|MWEPOS=PROPN
 33	Unidos	Unidos	PROPN	_	_	32	flat	32:flat	Entity=CESSCASTAA2000032520450c29)NOCOREF:Gen)|SpaceAfter=No
 34	"	"	PUNCT	fe	PunctType=Quot	17	punct	17:punct	Entity=NOCOREF:Gen)
-35	frente	frente	NOUN	sps00	_	9	advmod	9:advmod	MWE=frente_a|MWEPOS=ADP
+35	frente	frente	NOUN	sps00	_	9	obl	9:obl	MWE=frente_a|MWEPOS=ADP
 36	a	a	ADP	_	_	38	case	38:case	_
 37	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	38:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 38	embajada	embajada	NOUN	ncfs000	Gender=Fem|Number=Sing	35	obl	35:obl	ArgTem=argM:loc
@@ -226967,7 +226967,7 @@
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTAA2000032621333_cc16-place-2-CorefType:ident,gstype:spec
 9	Santiago	Santiago	PROPN	np00000	_	4	obl	4:obl	ArgTem=argM:loc|MWE=Santiago_Bernabéu|MWEPOS=PROPN
 10	Bernabéu	Bernabéu	PROPN	_	_	9	flat	9:flat	Entity=CESSCASTAA2000032621333_cc16)
-11	frente	frente	NOUN	spcms	_	4	advmod	4:advmod	MWE=frente_al|MWEPOS=ADP
+11	frente	frente	NOUN	spcms	_	4	obl	4:obl	MWE=frente_al|MWEPOS=ADP
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	14	case	14:case	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	_
@@ -246604,7 +246604,7 @@
 22	casi	casi	ADV	rg	_	24	advmod	24:advmod	_
 23	cinco	cinco	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	24	nummod	24:nummod	Entity=(NOCOREF:Gen--2-gstype:gen
 24	céntimos	céntimo	NOUN	ncmp000	Gender=Masc|Number=Plur	21	obj	21:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-25	frente	frente	NOUN	spcms	_	21	advmod	21:advmod	MWE=frente_al|MWEPOS=ADP
+25	frente	frente	NOUN	spcms	_	21	obl	21:obl	MWE=frente_al|MWEPOS=ADP
 26-27	al	_	_	_	_	_	_	_	_
 26	a	a	ADP	_	_	28	case	28:case	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
@@ -246857,7 +246857,7 @@
 8	recuperar	recuperar	VERB	vmn0000	VerbForm=Inf	4	xcomp	4:xcomp	ArgTem=arg1:pat
 9	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	8	expl:pv	8:expl:pv	_
 10	tímidamente	tímidamente	ADV	rg	_	8	advmod	8:advmod	ArgTem=argM:mnr
-11	frente	frente	NOUN	sps00	_	8	advmod	8:advmod	MWE=frente_a|MWEPOS=ADP
+11	frente	frente	NOUN	sps00	_	8	obl	8:obl	MWE=frente_a|MWEPOS=ADP
 12	a	a	ADP	_	_	14	case	14:case	_
 13	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	14:det	Entity=(CESSCASTAA2000052520120c15-other-2-CorefType:ident,gstype:spec
 14	divisa	divisa	NOUN	ncfs000	Gender=Fem|Number=Sing	11	obl	11:obl	ArgTem=argM:adv
@@ -262745,7 +262745,7 @@
 18	unidades	unidad	NOUN	ncfp000	Gender=Fem|Number=Plur	14	nmod	14:nmod	_
 19	matriculadas	matriculado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	18	amod	18:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	Entity=NOCOREF:Gen)
-21	frente	frente	NOUN	sps00	_	6	advmod	6:advmod	MWE=frente_a|MWEPOS=ADP
+21	frente	frente	NOUN	sps00	_	6	obl	6:obl	MWE=frente_a|MWEPOS=ADP
 22	a	a	ADP	_	_	24	case	24:case	_
 23	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	24:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 24	9.319	9319	NUM	dn0000	NumForm=Digit|NumType=Card	21	obl	21:obl	ArgTem=argM:adv
@@ -266055,7 +266055,7 @@
 5	jugar	jugar	VERB	vmn0000	VerbForm=Inf	4	xcomp	4:xcomp	ArgTem=arg1:pat
 6	se	él	PRON	_	Case=Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	obl:arg	5:obl:arg	_
 7	la	él	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	5	obj	5:obj	_
-8	frente	frente	NOUN	sps00	_	5	advmod	5:advmod	MWE=frente_a|MWEPOS=ADP
+8	frente	frente	NOUN	sps00	_	5	obl	5:obl	MWE=frente_a|MWEPOS=ADP
 9	a	a	ADP	_	_	10	case	10:case	_
 10	Perú	Perú	PROPN	np00000	_	8	obl	8:obl	ArgTem=argM:loc|Entity=(CESSCASTAA200007129155c8-organization-1-CorefType:ident,gstype:spec)
 11	con	con	ADP	sps00	_	13	case	13:case	_
@@ -266821,7 +266821,7 @@
 8	a	a	ADP	sps00	_	10	case	10:case	_
 9	103,08	103.08	NUM	dn0000	NumForm=Digit|NumType=Card	10	nummod	10:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 10	yenes	yen	NOUN	zm	Gender=Masc|Number=Plur	7	obl:arg	7:obl:arg	ArgTem=arg2:atr|Currency=Yes|Entity=NOCOREF:Spec.number)
-11	frente	frente	NOUN	sps00	_	7	advmod	7:advmod	MWE=frente_a|MWEPOS=ADP
+11	frente	frente	NOUN	sps00	_	7	obl	7:obl	MWE=frente_a|MWEPOS=ADP
 12	a	a	ADP	_	_	14	case	14:case	_
 13	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	14:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 14	102,30	102.30	NUM	dn0000	NumForm=Digit|NumType=Card	11	obl	11:obl	ArgTem=argM:adv
@@ -276542,7 +276542,7 @@
 5	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	7:det	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--3-gstype:gen(CESSCASTAA200009096354c1-person-1-CorefType:ident,gstype:spec)
 6	primera	primero	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumType=Ord	7	amod	7:amod	_
 7	victoria	victoria	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	4:obj	ArgTem=arg2:atr|Entity=NOCOREF:Gen)
-8	frente	frente	NOUN	spcms	_	4	advmod	4:advmod	MWE=frente_al|MWEPOS=ADP
+8	frente	frente	NOUN	spcms	_	4	obl	4:obl	MWE=frente_al|MWEPOS=ADP
 9-10	al	_	_	_	_	_	_	_	_
 9	a	a	ADP	_	_	11	case	11:case	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
@@ -286395,7 +286395,7 @@
 14	Pavle	Pavle	PROPN	np00000	_	8	flat	8:flat	Entity=(NOCOREF:Spec.person-person-1-gstype:spec)CESSCASTAA200010053876c21)|SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	Entity=CESSCASTAA200010053876c19)CESSCASTAA200010053876c19)
 16	compareció	comparecer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
-17	frente	frente	NOUN	sps00	_	16	advmod	16:advmod	MWE=frente_a|MWEPOS=ADP
+17	frente	frente	NOUN	sps00	_	16	obl	16:obl	MWE=frente_a|MWEPOS=ADP
 18	a	a	ADP	_	_	20	case	20:case	_
 19	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	20:det	Entity=(CESSCASTAA200010053876c4--2-CorefType:ident,gstype:gen
 20	masa	masa	NOUN	ncfs000	Gender=Fem|Number=Sing	17	obl	17:obl	ArgTem=arg2:loc
@@ -290901,7 +290901,7 @@
 10	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	11:det	Entity=(CESSCASTAA200010118697c18--2-CorefType:ident,gstype:gen(CESSCASTAA200010118697c4-person-1-CorefType:ident,gstype:spec)
 11	conducta	conducta	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obl:arg	8:obl:arg	ArgTem=arg1:tem
 12	antideportiva	antideportivo	ADJ	aq0fs0	Gender=Fem|Number=Sing	11	amod	11:amod	Entity=CESSCASTAA200010118697c18)
-13	frente	frente	NOUN	sps00	_	8	advmod	8:advmod	MWE=frente_a|MWEPOS=ADP
+13	frente	frente	NOUN	sps00	_	8	obl	8:obl	MWE=frente_a|MWEPOS=ADP
 14	a	a	ADP	_	_	15	case	15:case	_
 15	Moya	Moya	PROPN	np00000	_	13	obl	13:obl	ArgTem=argM:adv|Entity=(CESSCASTAA200010118697c6-person-1-CorefType:ident,gstype:spec)CESSCASTAA200010118697c10)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	33	punct	33:punct	_
@@ -291000,7 +291000,7 @@
 59.1	_	_	PRON	p	_	_	_	61:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200010118697c4-person-1-CorefType:ident,gstype:spec)
 60	la	él	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	61	obj	61:obj	ArgTem=arg1:pat|Entity=(CESSCASTAA200010118697c12--1-CorefType:ident,gstype:gen)
 61	realice	realizar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	44	ccomp	44:ccomp	ArgTem=arg1:pat
-62	frente	frente	NOUN	sps00	_	61	advmod	61:advmod	MWE=frente_a|MWEPOS=ADP
+62	frente	frente	NOUN	sps00	_	61	obl	61:obl	MWE=frente_a|MWEPOS=ADP
 63	a	a	ADP	_	_	64	case	64:case	_
 64	Xavi	Xavi	PROPN	np00000	_	62	obl	62:obl	ArgTem=argM:adv|Entity=(CESSCASTAA200010118697c6-person-1-CorefType:ident,gstype:spec|MWE=Xavi_Moya|MWEPOS=PROPN
 65	Moya	Moya	PROPN	_	_	64	flat	64:flat	Entity=CESSCASTAA200010118697c6)|SpaceAfter=No
@@ -319671,7 +319671,7 @@
 43	como	como	SCONJ	cs	_	44	mark	44:mark	_
 44	Estado	Estado	PROPN	np00000	_	41	obl	41:obl	ArgTem=argM:adv|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec
 45	soberano	soberano	ADJ	aq0ms0	Gender=Masc|Number=Sing	44	amod	44:amod	Entity=NOCOREF:Spec.organization)
-46	frente	frente	NOUN	sps00	_	41	advmod	41:advmod	MWE=frente_a|MWEPOS=ADP
+46	frente	frente	NOUN	sps00	_	41	obl	41:obl	MWE=frente_a|MWEPOS=ADP
 47	a	a	ADP	_	_	49	case	49:case	_
 48	otros	otro	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	49	det	49:det	Entity=(NOCOREF:Gen--2-gstype:gen
 49	estados	estado	NOUN	ncmp000	Gender=Masc|Number=Plur	46	obl	46:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)NOCOREF:Gen)CESSCASTP1998120124c13)|SpaceAfter=No
@@ -328379,7 +328379,7 @@
 13	en	en	ADP	sps00	_	15	case	15:case	_
 14	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP19990103109c4-organization-1-CorefType:ident,gstype:spec)
 15	terreno	terreno	NOUN	ncms000	Gender=Masc|Number=Sing	12	obl	12:obl	ArgTem=argM:loc|Entity=NOCOREF:Gen)
-16	frente	frente	NOUN	sps00	_	12	advmod	12:advmod	MWE=frente_al|MWEPOS=ADP
+16	frente	frente	NOUN	sps00	_	12	obl	12:obl	MWE=frente_al|MWEPOS=ADP
 17-18	al	_	_	_	_	_	_	_	_
 17	a	a	ADP	_	_	20	case	20:case	_
 18	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
@@ -341668,7 +341668,7 @@
 10	de	de	ADP	sps00	_	11	mark	11:mark	_
 11	actuar	actuar	VERB	vmn0000	VerbForm=Inf	9	acl	9:acl	SpaceAfter=No
 12	"	"	PUNCT	fe	PunctType=Quot	11	punct	11:punct	_
-13	frente	frente	NOUN	sps00	_	11	advmod	11:advmod	MWE=frente_a|MWEPOS=ADP
+13	frente	frente	NOUN	sps00	_	11	obl	11:obl	MWE=frente_a|MWEPOS=ADP
 14	a	a	ADP	_	_	17	case	17:case	_
 15	"	"	PUNCT	fe	PunctType=Quot	17	punct	17:punct	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD|SpaceAfter=No
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	_
@@ -367956,7 +367956,7 @@
 41	fortalecer	fortalecer	VERB	vmn0000	VerbForm=Inf	39	acl	39:acl	_
 42	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	43	det	43:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP19991001107c2--1-CorefType:ident,gstype:gen)
 43	posición	posición	NOUN	ncfs000	Gender=Fem|Number=Sing	41	obj	41:obj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-44	frente	frente	NOUN	spcms	_	41	advmod	41:advmod	MWE=frente_al|MWEPOS=ADP
+44	frente	frente	NOUN	spcms	_	41	obl	41:obl	MWE=frente_al|MWEPOS=ADP
 45-46	al	_	_	_	_	_	_	_	_
 45	a	a	ADP	_	_	47	case	47:case	_
 46	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	47:det	_
@@ -368165,7 +368165,7 @@
 17	5,1	5,1	NUM	dn0000	NumForm=Digit|NumType=Card	18	nummod	18:nummod	ArgTem=arg2:ext|Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
 18	%	%	SYM	_	_	13	nmod	13:nmod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)|SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
-20	frente	frente	NOUN	spcms	_	8	advmod	8:advmod	MWE=frente_al|MWEPOS=ADP
+20	frente	frente	NOUN	spcms	_	8	obl	8:obl	MWE=frente_al|MWEPOS=ADP
 21-22	al	_	_	_	_	_	_	_	_
 21	a	a	ADP	_	_	24	case	24:case	_
 22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	24:det	_
@@ -374248,7 +374248,7 @@
 9	Sant	Sant	PROPN	np00000	_	7	nmod	7:nmod	Entity=(CESSCASTP199911023c11-person-1-gstype:spec|MWE=Sant_Iu|MWEPOS=PROPN
 10	Iu	Iu	PROPN	_	_	9	flat	9:flat	Entity=CESSCASTP199911023c11)CESSCASTP199911023c10)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
-12	frente	frente	NOUN	sps00	_	4	advmod	4:advmod	MWE=frente_a|MWEPOS=ADP
+12	frente	frente	NOUN	sps00	_	4	obl	4:obl	MWE=frente_a|MWEPOS=ADP
 13	a	a	ADP	_	_	14	case	14:case	_
 14	una	uno	PRON	pi0fs000	Gender=Fem|Number=Sing|PronType=Ind	12	obl	12:obl	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen
 15	de	de	ADP	sps00	_	17	case	17:case	_
@@ -379629,7 +379629,7 @@
 14	euros	euro	NOUN	zm	Gender=Masc|Number=Plur	12	nmod	12:nmod	Currency=Yes|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)|SpaceAfter=No
 15	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	12	punct	12:punct	Entity=NOCOREF:Spec.number)NOCOREF:Gen)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
-17	frente	frente	NOUN	sps00	_	6	advmod	6:advmod	MWE=frente_a|MWEPOS=ADP
+17	frente	frente	NOUN	sps00	_	6	obl	6:obl	MWE=frente_a|MWEPOS=ADP
 18	a	a	ADP	_	_	20	case	20:case	_
 19	1,8	1.8	NUM	dn0000	NumForm=Digit|NumType=Card	20	nummod	20:nummod	Entity=(NOCOREF:Gen--2-gstype:gen
 20	billones	billón	NOUN	ncmp000	Gender=Masc|Number=Plur	17	obl	17:obl	ArgTem=argM:adv
@@ -398033,7 +398033,7 @@
 25	Guus	Guus	PROPN	np00000	_	24	appos	24:appos	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Guus_Hiddink|MWEPOS=PROPN
 26	Hiddink	Hiddink	PROPN	_	_	25	flat	25:flat	Entity=NOCOREF:Spec.person)CESSCASTP2000030117c16)CESSCASTP2000030117c16)NOCOREF:Gen)|SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
-28	frente	frente	NOUN	sps00	_	5	advmod	5:advmod	MWE=frente_a|MWEPOS=ADP
+28	frente	frente	NOUN	sps00	_	5	obl	5:obl	MWE=frente_a|MWEPOS=ADP
 29	a	a	ADP	_	_	31	case	31:case	_
 30	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	31:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 31	exhibición	exhibición	NOUN	ncfs000	Gender=Fem|Number=Sing	28	obl	28:obl	ArgTem=argM:adv
@@ -405268,7 +405268,7 @@
 6	ganado	ganar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	14	ccomp	14:ccomp	ArgTem=arg1:pat
 7	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	8	det	8:det	Entity=(NOCOREF:Gen--2-gstype:gen
 8	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	6	obl	6:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)
-9	fuera	fuera	NOUN	sps00	_	6	advmod	6:advmod	MWE=fuera_de|MWEPOS=ADP
+9	fuera	fuera	NOUN	sps00	_	6	obl	6:obl	MWE=fuera_de|MWEPOS=ADP
 10	de	de	ADP	_	_	11	case	11:case	_
 11	casa	casa	NOUN	ncfs000	Gender=Fem|Number=Sing	9	obl	9:obl	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
 12	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
@@ -435616,7 +435616,7 @@
 24	impulse	impulsar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	13:advcl	_
 25	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 26	pluralismo	pluralismo	NOUN	ncms000	Gender=Masc|Number=Sing	24	obj	24:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-27	frente	frente	NOUN	spcms	_	24	advmod	24:advmod	MWE=frente_al|MWEPOS=ADP
+27	frente	frente	NOUN	spcms	_	24	obl	24:obl	MWE=frente_al|MWEPOS=ADP
 28-29	al	_	_	_	_	_	_	_	_
 28	a	a	ADP	_	_	30	case	30:case	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	30:det	_
@@ -439454,7 +439454,7 @@
 14	de	de	ADP	sps00	_	16	case	16:case	_
 15	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	16:det	Entity=(CESSCASTP2000090372c22-other-2-CorefType:ident,gstype:spec
 16	Liga	Liga	PROPN	np00000	_	13	nmod	13:nmod	ArgTem=arg1:tem|Entity=CESSCASTP2000090372c22)NOCOREF:Gen)
-17	frente	frente	NOUN	spcms	_	4	advmod	4:advmod	MWE=frente_al|MWEPOS=ADP
+17	frente	frente	NOUN	spcms	_	4	obl	4:obl	MWE=frente_al|MWEPOS=ADP
 18-19	al	_	_	_	_	_	_	_	_
 18	a	a	ADP	_	_	20	case	20:case	_
 19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
@@ -443741,7 +443741,7 @@
 # sent_id = CESS-CAST-P-20001002-71_a-s5
 # text = Frente a las 35 pesetas actuales del sello, en Grecia (siguiente país más barato) el mismo envío cuesta 51 pesetas; en Portugal, 66 pesetas, y en Francia, 77.
 # orig_file_sentence 133#26
-1	Frente	frente	NOUN	sps00	_	22	advmod	22:advmod	MWE=Frente_a|MWEPOS=ADP
+1	Frente	frente	NOUN	sps00	_	22	obl	22:obl	MWE=Frente_a|MWEPOS=ADP
 2	a	a	ADP	_	_	5	case	5:case	_
 3	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	4:det	Entity=(CESSCASTP2000100271_ac7-number-3-CorefType:ident,gstype:spec
 4	35	35	NUM	dn0000	NumForm=Digit|NumType=Card	5	nummod	5:nummod	_
@@ -527697,7 +527697,7 @@
 2	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	obj	3:obj	ArgTem=arg2:atr
 3	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 4	crudo	crudo	ADJ	aq0ms0	Gender=Masc|Number=Sing	3	xcomp	3:xcomp	ArgTem=argM:atr
-5	frente	frente	NOUN	sps00	_	3	advmod	3:advmod	MWE=frente_a|MWEPOS=ADP
+5	frente	frente	NOUN	sps00	_	3	obl	3:obl	MWE=frente_a|MWEPOS=ADP
 6	a	a	ADP	_	_	7	case	7:case	_
 7	shows	show	NOUN	ncmp000	Gender=Masc|Number=Plur	5	obl	5:obl	ArgTem=argM:adv|Entity=(NOCOREF:Gen--1-gstype:gen
 8	de	de	ADP	sps00	_	9	case	9:case	_
