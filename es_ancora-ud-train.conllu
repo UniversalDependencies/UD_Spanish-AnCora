@@ -193739,7 +193739,7 @@
 # orig_file_sentence 074#91
 1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	Entity=(CESSCASTAA200001159405c15--6-gstype:gen,HomoDD
 2	cerca	cerca	ADV	rg	ExtPos=ADP	4	case	4:case	MWE=cerca_de|MWEPOS=ADV
-3	de	de	ADP	sps00	_	3	fixed	3:fixed	_
+3	de	de	ADP	sps00	_	2	fixed	2:fixed	_
 4	48.000	48000	NUM	dn0000	NumForm=Digit|NumType=Card	6	nummod	6:nummod	_
 5	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
 6	torcedores	torcedor	NOUN	ncmp000	Gender=Masc|Number=Plur	14	nsubj	14:nsubj	ArgTem=arg1:tem|SpaceAfter=No
@@ -193865,9 +193865,9 @@
 28	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	Entity=(NOCOREF:Gen--2-gstype:gen
 29	trayecto	trayecto	NOUN	ncms000	Gender=Masc|Number=Sing	22	nmod	22:nmod	_
 30	de	de	ADP	sps00	_	35	case	35:case	_
-31	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	35	nmod	35:nmod	Entity=(NOCOREF:Spec.number-number-5-gstype:spec
-32	más	más	ADV	rg	Degree=Cmp	31	fixed	31:fixed	_
-33	de	de	ADP	sps00	_	31	fixed	31:fixed	_
+31	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	32	obl	32:obl	Entity=(NOCOREF:Spec.number-number-5-gstype:spec
+32	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	34	advmod	34:advmod	_
+33	de	de	ADP	sps00	_	32	fixed	32:fixed	_
 34	400	400	NUM	dn0000	NumForm=Digit|NumType=Card	35	nummod	35:nummod	_
 35	kilómetros	kilómetro	NOUN	ncmp000	Gender=Masc|Number=Plur	29	nmod	29:nmod	Entity=NOCOREF:Spec.number)NOCOREF:Gen)NOCOREF:Gen)CESSCASTAA200001159405c20)NOCOREF:Gen)|SpaceAfter=No
 36	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
