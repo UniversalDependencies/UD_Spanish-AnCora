@@ -307264,11 +307264,11 @@
 42	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	Entity=(CESSCASTAA200011149923c31-person-2-CorefType:pred.definit,gstype:spec
 43	Heraldo	Heraldo	PROPN	np00000	_	38	appos	38:appos	MWE=Heraldo_Muñoz|MWEPOS=PROPN
 44	Muñoz	Muñoz	PROPN	_	_	43	flat	43:flat	SpaceAfter=No
-45	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	Entity=CESSCASTAA200011149923c31)CESSCASTAA200011149923c31)
-46	además	además	ADV	sps00	_	27	conj	27:conj	MWE=además_de|MWEPOS=ADP
-47	de	de	ADP	_	_	46	fixed	46:fixed	_
+45	,	,	PUNCT	fc	PunctType=Comm	49	punct	49:punct	Entity=CESSCASTAA200011149923c31)CESSCASTAA200011149923c31)
+46	además	además	ADV	rg	ExtPos=ADP	49	case	49:case	MWE=además_de|MWEPOS=ADP
+47	de	de	ADP	sps00	_	46	fixed	46:fixed	_
 48	otros	otro	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	49	det	49:det	Entity=(NOCOREF:Gen--2-gstype:gen
-49	asesores	asesor	NOUN	ncmp000	Gender=Masc|Number=Plur	46	obj	46:obj	_
+49	asesores	asesor	NOUN	ncmp000	Gender=Masc|Number=Plur	24	obl	24:obl	_
 50	en	en	ADP	sps00	_	51	case	51:case	_
 51	materia	materia	NOUN	ncfs000	Gender=Fem|Number=Sing	49	nmod	49:nmod	Entity=(NOCOREF:Gen--1-gstype:gen
 52	económica	económico	ADJ	aq0fs0	Gender=Fem|Number=Sing	51	amod	51:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No

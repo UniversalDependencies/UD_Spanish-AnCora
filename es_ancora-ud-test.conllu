@@ -15649,21 +15649,21 @@
 # sent_id = CESS-CAST-A-20000828-18213-s7
 # text = "Ahora, más que desanimarse y desilusionarse, Sevilla tiene que dar otro paso para empezar a preparar la candidatura del 2012" dijo Hurtado quien subrayó que "habrá que ver qué aspectos técnicos hay que mejorar y presentarse con la misma ilusión y entusiasmo que para el 2004 y el 2008" además de asegurar que "desde la consejería y desde el ayuntamiento seguiremos apostando por la candidatura".
 # orig_file_sentence 006#11
-1	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	SpaceAfter=No
-2	Ahora	ahora	ADV	rg	_	28	obj	28:obj	ArgTem=argM:tmp|SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
-4	más	más	ADV	cc	Degree=Cmp|ExtPos=CCONJ	6	cc	6:cc	MWE=más_que|MWEPOS=CCONJ
-5	que	que	SCONJ	cs	_	4	fixed	4:fixed	_
+1	"	"	PUNCT	fe	PunctType=Quot	13	punct	13:punct	SpaceAfter=No
+2	Ahora	ahora	ADV	rg	_	13	advmod	13:advmod	ArgTem=argM:tmp|SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
+4	más	más	ADV	rg	Degree=Cmp	13	advmod	13:advmod	MWE=más_que|MWEPOS=CCONJ
+5	que	que	SCONJ	cs	_	6	mark	6:mark	_
 6-7	desanimarse	_	_	_	_	_	_	_	_
-6	desanimar	desanimar	VERB	vmn0000	VerbForm=Inf	2	conj	2:conj	ArgTem=arg1:pat
+6	desanimar	desanimar	VERB	vmn0000	VerbForm=Inf	4	advcl	4:advcl	ArgTem=arg1:pat
 7	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	obj	6:obj	_
 8	y	y	CCONJ	cc	_	9	cc	9:cc	_
 9-10	desilusionarse	_	_	_	_	_	_	_	SpaceAfter=No
-9	desilusionar	desilusionar	VERB	vmn0000	VerbForm=Inf	2	conj	2:conj	_
+9	desilusionar	desilusionar	VERB	vmn0000	VerbForm=Inf	6	conj	6:conj	_
 10	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	9	expl:pv	9:expl:pv	_
-11	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
-12	Sevilla	Sevilla	PROPN	np0000o	_	15	nsubj	15:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000082818213c25-organization-1-gstype:spec)
-13	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	6:advcl	_
+11	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
+12	Sevilla	Sevilla	PROPN	np0000o	_	13	nsubj	13:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000082818213c25-organization-1-gstype:spec)
+13	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	ccomp	28:ccomp	_
 14	que	que	SCONJ	cs	_	15	mark	15:mark	_
 15	dar	dar	VERB	vmn0000	VerbForm=Inf	13	xcomp	13:xcomp	_
 16	otro	otro	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	17	det	17:det	_
@@ -15678,7 +15678,7 @@
 24	de	de	ADP	spcms	_	26	case	26:case	_
 25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
 26	2012	2012	NUM	dn0000	NumForm=Digit|NumType=Card	23	nmod	23:nmod	Entity=(CESSCASTA2000082818213c21-time-1-CorefType:ident,gstype:spec)CESSCASTA2000082818213c23)|SpaceAfter=No
-27	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	_
+27	"	"	PUNCT	fe	PunctType=Quot	13	punct	13:punct	_
 28	dijo	decir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 29	Hurtado	Hurtado	PROPN	np0000p	_	28	nsubj	28:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000082818213c1-person-1-CorefType:ident,gstype:spec
 30	quien	quien	PRON	pr0cs000	Number=Sing|PronType=Rel	31	nsubj	31:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000082818213c1-person-1-CorefType:ident,gstype:spec)
@@ -15686,7 +15686,7 @@
 32	que	que	SCONJ	cs	_	34	mark	34:mark	_
 33	"	"	PUNCT	fe	PunctType=Quot	34	punct	34:punct	SpaceAfter=No
 34	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	31	ccomp	31:ccomp	ArgTem=arg1:pat
-35	que	que	SCONJ	cs	_	36	cc	36:cc	_
+35	que	que	SCONJ	cs	_	36	mark	36:mark	_
 36	ver	ver	VERB	vmn0000	VerbForm=Inf	34	xcomp	34:xcomp	_
 37	qué	qué	DET	dt0cn0	PronType=Int	38	det	38:det	CxnElt=42:Interrogative-WHInfo-Indirect.WHWord|Entity=(NOCOREF:Gen--2-gstype:gen
 38	aspectos	aspecto	NOUN	ncmp000	Gender=Masc|Number=Plur	42	obj	42:obj	ArgTem=arg1:tem
@@ -15694,9 +15694,9 @@
 40	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	ccomp	36:ccomp	ArgTem=arg1:pat
 41	que	que	SCONJ	cs	_	42	mark	42:mark	_
 42	mejorar	mejorar	VERB	vmn0000	VerbForm=Inf	40	xcomp	40:xcomp	Cxn=Interrogative-WHInfo-Indirect|CxnElt=42:Interrogative-WHInfo-Indirect.Clause
-43	y	y	CCONJ	cc	_	60	cc	60:cc	_
+43	y	y	CCONJ	cc	_	44	cc	44:cc	_
 44-45	presentarse	_	_	_	_	_	_	_	_
-44	presentar	presentar	VERB	vmn0000	VerbForm=Inf	60	xcomp	60:xcomp	_
+44	presentar	presentar	VERB	vmn0000	VerbForm=Inf	36	conj	36:conj	_
 45	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	44	obj	44:obj	_
 46	con	con	ADP	sps00	_	49	case	49:case	_
 47	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	49	det	49:det	Entity=(CESSCASTA2000082818213c22--3(NOCOREF:Gen--3-gstype:gen,HomoDD
@@ -15712,9 +15712,9 @@
 57	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	58	det	58:det	Entity=(CESSCASTA2000082818213c17-time-2-CorefType:ident,gstype:spec
 58	2008	2008	NUM	dn0000	NumForm=Digit|NumType=Card	55	conj	55:conj	Entity=CESSCASTA2000082818213c17)|SpaceAfter=No
 59	"	"	PUNCT	fe	PunctType=Quot	44	punct	44:punct	_
-60	además	además	ADV	cc	_	34	conj	34:conj	MWE=además_de|MWEPOS=CCONJ
-61	de	de	ADP	_	_	60	fixed	60:fixed	_
-62	asegurar	asegurar	VERB	vmn0000	VerbForm=Inf	60	xcomp	60:xcomp	_
+60	además	además	ADV	rg	ExtPos=ADP	62	mark	62:mark	MWE=además_de|MWEPOS=CCONJ
+61	de	de	ADP	sps00	_	60	fixed	60:fixed	_
+62	asegurar	asegurar	VERB	vmn0000	VerbForm=Inf	34	advcl	34:advcl	_
 63	que	que	SCONJ	cs	_	72	mark	72:mark	_
 64	"	"	PUNCT	fe	PunctType=Quot	72	punct	72:punct	SpaceAfter=No
 65	desde	desde	ADP	sps00	_	67	case	67:case	_

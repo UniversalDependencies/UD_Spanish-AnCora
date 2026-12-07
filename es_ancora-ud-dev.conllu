@@ -23162,7 +23162,7 @@
 25	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	Entity=NOCOREF:Gen)
 26	EEUU	EEUU	PROPN	np00000	_	28	nsubj	28:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000033024478c7-organization-1-CorefType:ident,gstype:spec)
 27	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	28	aux	28:aux	_
-28	insistido	insistir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	54	parataxis	54:parataxis	_
+28	insistido	insistir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
 29	ante	ante	ADP	sps00	_	32	case	32:case	_
 30	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	32	det	32:det	Entity=(CESSCASTAA2000033024478c8--3(NOCOREF:Gen--3-gstype:gen(CESSCASTAA2000033024478c7-organization-1-CorefType:ident,gstype:spec)
 31	principales	principal	ADJ	aq0cp0	Number=Plur	32	amod	32:amod	_
@@ -23188,10 +23188,10 @@
 50	aumentaran	aumentar	VERB	vmsi3p0	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	28	advcl	28:advcl	ArgTem=argM:fin
 51	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	52	det	52:det	Entity=(CESSCASTAA2000033024478c9--2-CorefType:ident,gstype:gen
 52	exportaciones	exportación	NOUN	ncfp000	Gender=Fem|Number=Plur	50	obj	50:obj	ArgTem=arg1:tem|Entity=CESSCASTAA2000033024478c9)CESSCASTAA2000033024478c11)|SpaceAfter=No
-53	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
-54	además	además	ADV	sps00	_	0	root	0:root	MWE=además_de|MWEPOS=ADP
-55	de	de	ADP	_	_	54	fixed	54:fixed	_
-56	amenazar	amenazar	VERB	vmn0000	VerbForm=Inf	54	parataxis	54:parataxis	_
+53	,	,	PUNCT	fc	PunctType=Comm	56	punct	56:punct	_
+54	además	además	ADV	rg	ExtPos=ADP	56	mark	56:mark	MWE=además_de|MWEPOS=ADP
+55	de	de	ADP	sps00	_	54	fixed	54:fixed	_
+56	amenazar	amenazar	VERB	vmn0000	VerbForm=Inf	28	advcl	28:advcl	_
 57	con	con	ADP	sps00	_	58	case	58:case	_
 58	sanciones	sanción	NOUN	ncfp000	Gender=Fem|Number=Plur	56	obl:arg	56:obl:arg	ArgTem=arg2:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
 59	a	a	ADP	sps00	_	61	case	61:case	_
@@ -23204,7 +23204,7 @@
 66-67	hacerlo	_	_	_	_	_	_	_	SpaceAfter=No
 66	hacer	hacer	VERB	vmn0000	VerbForm=Inf	64	xcomp	64:xcomp	ArgTem=arg1:tem|Entity=(CESSCASTAA2000033024478c11--1-CorefType:dx.type
 67	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	66	obj	66:obj	Entity=CESSCASTAA2000033024478c11)CESSCASTAA2000033024478c10)
-68	.	.	PUNCT	fp	PunctType=Peri	54	punct	54:punct	_
+68	.	.	PUNCT	fp	PunctType=Peri	28	punct	28:punct	_
 
 # sent_id = CESS-CAST-AA-20000330-24478-s5
 # text = Nueve países de la OPEP alcanzaron ayer un acuerdo para incrementar su producción en 1,45 millones de barriles de crudo diarios, con la oposición de Irán e Irak, este último excluido del sistema de cuotas de la organización por las sanciones impuestas por la ONU a Bagdad desde 1990, tras su invasión de Kuwait.
