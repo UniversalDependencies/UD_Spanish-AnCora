@@ -298557,7 +298557,7 @@
 26	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
 27	en	en	ADP	sps00	_	28	case	28:case	_
 28	Canarias	Canarias	PROPN	np00000	_	14	obl	14:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec)
-29	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	31	punct	31:punct	Entity=(NOCOREF:Spec.number-number-2-gstype:spec|SpaceAfter=No
+29	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	31	punct	31:punct	Entity=(NOCOREF:Spec.number-number-3-gstype:spec|SpaceAfter=No
 30	6,3	6,3	NUM	zp	NumForm=Digit|NumType=Card	31	nummod	31:nummod	ArgTem=argM:adv|MWE=6,3_%|MWEPOS=SYM
 31	%	%	SYM	_	NumForm=Digit	28	appos	28:appos	SpaceAfter=No
 32	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	31	punct	31:punct	Entity=NOCOREF:Spec.number)|SpaceAfter=No
@@ -324787,7 +324787,7 @@
 12	distintas	distinto	ADJ	aq0fp0	Gender=Fem|Number=Plur	10	conj	10:conj	_
 13	a	a	ADP	sps00	_	15	case	15:case	_
 14	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen
-15	nuestra	nuestro	PRON	px1fs0p0	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	12	nmod	12:nmod	Entity=(NOCOREF:Gen--1-gstype:gen)NOCOREF:Gen)|SpaceAfter=No
+15	nuestra	nuestro	PRON	px1fs0p0	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	12	nmod	12:nmod	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)NOCOREF:Gen)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 17	como	como	SCONJ	cs	_	19	mark	19:mark	_
 18	pueda	poder	AUX	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
@@ -412082,7 +412082,7 @@
 14	tierra	tierra	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nmod	11:nmod	ArgTem=arg1:pat
 15	que	que	PRON	pr0cn000	PronType=Rel	17	nsubj	17:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2000050121c4--1-CorefType:ident,gstype:gen)
 16	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	17:cop	_
-17	nuestra	nuestro	PRON	px1fs0p0	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	14	acl:relcl	14:acl:relcl	ArgTem=arg2:atr|Entity=(CESSCASTP2000050121c4--1-CorefType:ident,gstype:gen)CESSCASTP2000050121c4)CESSCASTP2000050121c10)CESSCASTP2000050121c15)
+17	nuestra	nuestro	PRON	px1fs0p0	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	14	acl:relcl	14:acl:relcl	ArgTem=arg2:atr|Entity=(CESSCASTP2000050121c4--1-CorefType:pred.definit,gstype:gen)CESSCASTP2000050121c4)CESSCASTP2000050121c10)CESSCASTP2000050121c15)
 18	"	"	PUNCT	fe	PunctType=Quot	4	punct	4:punct	SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 20	sermonea	sermonear	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
