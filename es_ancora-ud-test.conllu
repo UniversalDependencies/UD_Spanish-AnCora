@@ -5971,7 +5971,7 @@
 6	cada	cada	DET	di0cs0	Number=Sing|PronType=Tot	7	det	7:det	_
 7	momento	momento	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	10:obl	ArgTem=argM:tmp
 8	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
-9	que	que	SCONJ	cs	_	10	cc	10:cc	_
+9	que	que	SCONJ	cs	_	10	mark	10:mark	_
 10	aplicar	aplicar	VERB	vmn0000	VerbForm=Inf	8	xcomp	8:xcomp	_
 11	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	_
 12	determinada	determinado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	13	amod	13:amod	_
@@ -18978,7 +18978,7 @@
 29	1975	1975	NUM	dn0000	NumForm=Digit|NumType=Card	33	obl	33:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 30	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 31	había	haber	VERB	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	20	ccomp	20:ccomp	ArgTem=arg1:pat
-32	que	que	SCONJ	cs	_	33	cc	33:cc	_
+32	que	que	SCONJ	cs	_	33	mark	33:mark	_
 33	hacer	hacer	VERB	vmn0000	VerbForm=Inf	31	xcomp	31:xcomp	_
 34	tres	tres	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	35	nummod	35:nummod	Entity=(CESSCASTA2000112217124c10--2-gstype:gen
 35	operaciones	operación	NOUN	ncfp000	Gender=Fem|Number=Plur	33	obj	33:obj	ArgTem=arg1:pat

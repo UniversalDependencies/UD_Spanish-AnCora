@@ -2325,7 +2325,7 @@
 50	que	que	SCONJ	cs	_	52	mark	52:mark	_
 51	"	"	PUNCT	fe	PunctType=Quot	52	punct	52:punct	SpaceAfter=No
 52	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	49	ccomp	49:ccomp	ArgTem=arg1:tem
-53	que	que	SCONJ	cs	_	54	cc	54:cc	_
+53	que	que	SCONJ	cs	_	54	mark	54:mark	_
 54	abrir	abrir	VERB	vmn0000	VerbForm=Inf	52	xcomp	52:xcomp	_
 55	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	56	det	56:det	_
 56	mercado	mercado	NOUN	ncms000	Gender=Masc|Number=Sing	54	obj	54:obj	ArgTem=arg1:tem
@@ -16849,7 +16849,7 @@
 10	dijo	decir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 11	que	que	SCONJ	cs	_	12	mark	12:mark	_
 12	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	10:ccomp	ArgTem=arg1:pat
-13	que	que	SCONJ	cs	_	14	cc	14:cc	_
+13	que	que	SCONJ	cs	_	14	mark	14:mark	_
 14	insistir	insistir	VERB	vmn0000	VerbForm=Inf	12	xcomp	12:xcomp	_
 15	en	en	ADP	sps00	_	17	case	17:case	_
 16	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	17:det	_
@@ -84679,7 +84679,7 @@
 30	evidente	evidente	ADJ	aq0cs0	Number=Sing	4	conj	4:conj	ArgTem=arg2:atr
 31	que	que	SCONJ	cs	_	32	mark	32:mark	_
 32	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	csubj	30:csubj	ArgTem=arg1:tem
-33	que	que	SCONJ	cs	_	34	cc	34:cc	_
+33	que	que	SCONJ	cs	_	34	mark	34:mark	_
 34	llegar	llegar	VERB	vmn0000	VerbForm=Inf	32	xcomp	32:xcomp	_
 35	a	a	ADP	sps00	_	36	case	36:case	_
 36	elecciones	elección	NOUN	ncfp000	Gender=Fem|Number=Plur	34	obl	34:obl	ArgTem=arg4:des
@@ -84870,7 +84870,7 @@
 4	considera	considerar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	que	que	SCONJ	cs	_	6	mark	6:mark	_
 6	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	4:ccomp	ArgTem=arg1:pat
-7	que	que	SCONJ	cs	_	8	cc	8:cc	_
+7	que	que	SCONJ	cs	_	8	mark	8:mark	_
 8	hacer	hacer	VERB	vmn0000	VerbForm=Inf	6	xcomp	6:xcomp	MWE=hacer_hincapié|MWEPOS=VERB
 9	hincapié	hincapié	NOUN	_	Gender=Masc|Number=Sing	8	compound	8:compound	_
 10	en	en	ADP	sps00	_	13	case	13:case	_
@@ -86261,7 +86261,7 @@
 3	creo	creer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	ccomp	14:ccomp	ArgTem=arg1:pat
 4	que	que	SCONJ	cs	_	5	mark	5:mark	_
 5	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
-6	que	que	SCONJ	cs	_	7	cc	7:cc	_
+6	que	que	SCONJ	cs	_	7	mark	7:mark	_
 7	tener	tener	VERB	vmn0000	VerbForm=Inf	5	xcomp	5:xcomp	_
 8	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
 9	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	7	obj	7:obj	ArgTem=arg2:atr
@@ -125938,7 +125938,7 @@
 36	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	24:acl:relcl	_
 37	que	que	SCONJ	cs	_	38	mark	38:mark	_
 38	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	ccomp	36:ccomp	ArgTem=arg2:atr
-39	que	que	SCONJ	cs	_	40	cc	40:cc	_
+39	que	que	SCONJ	cs	_	40	mark	40:mark	_
 40	defender	defender	VERB	vmn0000	VerbForm=Inf	38	xcomp	38:xcomp	_
 41	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	42	det	42:det	Entity=(CESSCASTA2000032015931c21--2-CorefType:ident,gstype:gen,HomoDD
 42	intereses	interés	NOUN	ncmp000	Gender=Masc|Number=Plur	40	obj	40:obj	ArgTem=arg1:pat
@@ -153624,7 +153624,7 @@
 25	señaló	señalar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	22	acl:relcl	22:acl:relcl	_
 26	que	que	SCONJ	cs	_	27	mark	27:mark	_
 27	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	ccomp	25:ccomp	ArgTem=arg1:pat
-28	que	que	SCONJ	cs	_	29	cc	29:cc	_
+28	que	que	SCONJ	cs	_	29	mark	29:mark	_
 29	esperar	esperar	VERB	vmn0000	VerbForm=Inf	27	xcomp	27:xcomp	_
 30	a	a	ADP	sps00	_	33	mark	33:mark	_
 31	que	que	SCONJ	cs	_	33	mark	33:mark	_
@@ -160724,7 +160724,7 @@
 25	que	que	SCONJ	cs	_	27	mark	27:mark	_
 26	antes	antes	ADV	rg	_	29	advmod	29:advmod	ArgTem=argM:tmp
 27	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	20	conj	20:conj	_
-28	que	que	SCONJ	cs	_	29	cc	29:cc	_
+28	que	que	SCONJ	cs	_	29	mark	29:mark	_
 29	asegurar	asegurar	VERB	vmn0000	VerbForm=Inf	27	xcomp	27:xcomp	_
 30	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	31	det	31:det	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTA2000091612406c2-other-1-CorefType:ident,gstype:spec)
 31	financiación	financiación	NOUN	ncfs000	Gender=Fem|Number=Sing	29	obj	29:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -160892,7 +160892,7 @@
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTA2000091612406c7-organization-2-CorefType:ident,gstype:spec
 9	UE	UE	PROPN	np0000o	_	6	nmod	6:nmod	ArgTem=arg0:agt|Entity=CESSCASTA2000091612406c7)CESSCASTA2000091612406c16)
 10	habría	haber	VERB	vaic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
-11	que	que	SCONJ	cs	_	12	cc	12:cc	_
+11	que	que	SCONJ	cs	_	12	mark	12:mark	_
 12	dejar	dejar	VERB	vmn0000	VerbForm=Inf	10	xcomp	10:xcomp	_
 13	de	de	ADP	sps00	_	14	mark	14:mark	_
 14-15	vincularlas	_	_	_	_	_	_	_	_
@@ -161079,7 +161079,7 @@
 8	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 9	que	que	SCONJ	cs	_	10	mark	10:mark	_
 10	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	4:ccomp	ArgTem=arg1:pat
-11	que	que	SCONJ	cs	_	12	cc	12:cc	_
+11	que	que	SCONJ	cs	_	12	mark	12:mark	_
 12	poner	poner	VERB	vmn0000	VerbForm=Inf	10	xcomp	10:xcomp	_
 13	límites	límite	NOUN	ncmp000	Gender=Masc|Number=Plur	12	obj	12:obj	ArgTem=arg1:pat
 14	a	a	ADP	sps00	_	16	case	16:case	_
@@ -173963,7 +173963,7 @@
 7	señalan	señalar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	que	que	SCONJ	cs	_	9	mark	9:mark	_
 9	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	7:ccomp	ArgTem=arg1:pat
-10	que	que	SCONJ	cs	_	12	cc	12:cc	_
+10	que	que	SCONJ	cs	_	12	mark	12:mark	_
 11	"	"	PUNCT	fe	PunctType=Quot	12	punct	12:punct	SpaceAfter=No
 12	entender	entender	VERB	vmn0000	VerbForm=Inf	9	xcomp	9:xcomp	_
 13	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	Entity=(CESSCASTA2000102016532c15--2-gstype:gen,HomoDD
@@ -193383,7 +193383,7 @@
 25	...	...	PUNCT	fs	PunctType=Elip	22	punct	22:punct	SpaceAfter=No
 26	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	22	punct	22:punct	_
 27	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	ccomp	16:ccomp	ArgTem=arg1:pat
-28	que	que	SCONJ	cs	_	29	cc	29:cc	_
+28	que	que	SCONJ	cs	_	29	mark	29:mark	_
 29	hacer	hacer	VERB	vmn0000	VerbForm=Inf	27	xcomp	27:xcomp	_
 30	todo	todo	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Tot	32	det	32:det	Entity=(NOCOREF:Gen--3-gstype:gen
 31	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	32	det	32:det	_
@@ -195702,7 +195702,7 @@
 21	e	e	CCONJ	cc	_	22	cc	22:cc	_
 22	IU	IU	PROPN	np00000	_	20	conj	20:conj	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)CESSCASTAA2000012719771c13)CESSCASTAA2000012719771c2)
 23	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	ccomp	12:ccomp	ArgTem=arg1:pat
-24	que	que	SCONJ	cs	_	25	cc	25:cc	_
+24	que	que	SCONJ	cs	_	25	mark	25:mark	_
 25-26	verlo	_	_	_	_	_	_	_	_
 25	ver	ver	VERB	vmn0000	VerbForm=Inf	23	xcomp	23:xcomp	Entity=(CESSCASTAA2000012719771c2--1-CorefType:ident,gstype:gen
 26	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	25	obj	25:obj	Entity=CESSCASTAA2000012719771c2)
@@ -195897,7 +195897,7 @@
 4	que	que	SCONJ	cs	_	6	mark	6:mark	_
 5	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
 6	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:tem
-7	que	que	SCONJ	cs	_	9	cc	9:cc	_
+7	que	que	SCONJ	cs	_	9	mark	9:mark	_
 8	ser	ser	AUX	vsn0000	VerbForm=Inf	9	cop	9:cop	_
 9	prudente	prudente	ADJ	aq0cs0	Number=Sing	6	xcomp	6:xcomp	ArgTem=arg2:atr
 10	y	y	CCONJ	cc	_	11	cc	11:cc	_
@@ -211419,7 +211419,7 @@
 42	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	_
 43	"	"	PUNCT	fe	PunctType=Quot	44	punct	44:punct	SpaceAfter=No
 44	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	ccomp	36:ccomp	ArgTem=arg1:pat
-45	que	que	SCONJ	cs	_	46	cc	46:cc	_
+45	que	que	SCONJ	cs	_	46	mark	46:mark	_
 46	ganar	ganar	VERB	vmn0000	VerbForm=Inf	44	xcomp	44:xcomp	_
 47	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	48	det	48:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 48	partidos	partido	NOUN	ncmp000	Gender=Masc|Number=Plur	46	obj	46:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -211938,7 +211938,7 @@
 23	matizó	matizar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	advcl	2:advcl	_
 24	que	que	SCONJ	cs	_	25	mark	25:mark	_
 25	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	ccomp	23:ccomp	ArgTem=arg1:pat
-26	que	que	SCONJ	cs	_	27	cc	27:cc	_
+26	que	que	SCONJ	cs	_	27	mark	27:mark	_
 27	introducir	introducir	VERB	vmn0000	VerbForm=Inf	25	xcomp	25:xcomp	_
 28	en	en	ADP	sps00	_	30	case	30:case	_
 29	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	30	det	30:det	Entity=(CESSCASTAA2000022520993c22-organization-2-CorefType:ident,gstype:spec
@@ -214866,7 +214866,7 @@
 40	final	final	NOUN	ncfs000	Gender=Fem|Number=Sing	37	obl:arg	37:obl:arg	ArgTem=arg1:loc|Entity=CESSCASTAA2000022924052c17)
 41	"	"	PUNCT	fe	PunctType=Quot	42	punct	42:punct	SpaceAfter=No
 42	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	34	ccomp	34:ccomp	ArgTem=arg1:pat
-43	que	que	SCONJ	cs	_	44	cc	44:cc	_
+43	que	que	SCONJ	cs	_	44	mark	44:mark	_
 44	hacer	hacer	VERB	vmn0000	VerbForm=Inf	42	xcomp	42:xcomp	_
 45	también	también	ADV	rg	_	44	advmod	44:advmod	_
 46	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	Entity=(NOCOREF:Gen--3-gstype:gen
@@ -215414,7 +215414,7 @@
 33	manifiesto	manifiesto	NOUN	_	Gender=Masc|Number=Sing	31	compound	31:compound	_
 34	que	que	SCONJ	cs	_	35	mark	35:mark	_
 35	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	ccomp	31:ccomp	ArgTem=arg1:pat
-36	que	que	SCONJ	cs	_	37	cc	37:cc	_
+36	que	que	SCONJ	cs	_	37	mark	37:mark	_
 37	continuar	continuar	VERB	vmn0000	VerbForm=Inf	35	xcomp	35:xcomp	_
 38	apostando	apostar	VERB	vmg0000	VerbForm=Ger	37	xcomp	37:xcomp	_
 39	por	por	ADP	sps00	_	41	case	41:case	_
@@ -216453,7 +216453,7 @@
 3	que	que	SCONJ	cs	_	5	mark	5:mark	_
 4	"	"	PUNCT	fe	PunctType=Quot	5	punct	5:punct	SpaceAfter=No
 5	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:pat,arg1:pat
-6	que	que	SCONJ	cs	_	11	cc	11:cc	_
+6	que	que	SCONJ	cs	_	11	mark	11:mark	_
 7	ser	ser	AUX	vsn0000	VerbForm=Inf	11	cop	11:cop	_
 8	cruel	cruel	ADJ	aq0cs0	Number=Sing	11	amod	11:amod	Entity=(NOCOREF:Gen--4-gstype:gen
 9	y	y	CCONJ	cc	_	10	cc	10:cc	_
@@ -238899,7 +238899,7 @@
 8	situación	situación	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nsubj	6:nsubj	ArgTem=arg1:tem|Entity=CESSCASTAA2000042820613c2)
 9	"	"	PUNCT	fe	PunctType=Quot	10	punct	10:punct	SpaceAfter=No
 10	habría	haber	VERB	vaic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:pat
-11	que	que	SCONJ	cs	_	12	cc	12:cc	_
+11	que	que	SCONJ	cs	_	12	mark	12:mark	_
 12	enjuiciar	enjuiciar	VERB	vmn0000	VerbForm=Inf	10	xcomp	10:xcomp	Cxn=Conditional-NeutralEpistemic|CxnElt=12:Conditional-NeutralEpistemic.Apodosis@p
 13	no	no	ADV	rn	ExtPos=CCONJ|Polarity=Neg	16	cc	16:cc	MWE=no_sólo|MWEPOS=ADV
 14	sólo	sólo	ADV	rg	_	13	fixed	13:fixed	_
@@ -243578,7 +243578,7 @@
 43	resaltó	resaltar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	33	conj	33:conj	_
 44	que	que	SCONJ	cs	_	45	mark	45:mark	_
 45	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	ccomp	43:ccomp	ArgTem=arg1:pat
-46	que	que	SCONJ	cs	_	48	cc	48:cc	_
+46	que	que	SCONJ	cs	_	48	mark	48:mark	_
 47	"	"	PUNCT	fe	PunctType=Quot	48	punct	48:punct	SpaceAfter=No
 48	conectar	conectar	VERB	vmn0000	VerbForm=Inf	45	xcomp	45:xcomp	_
 49	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	51	det	51:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
@@ -254815,7 +254815,7 @@
 41	olvida	olvidar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	advcl	24:advcl	_
 42	que	que	SCONJ	cs	_	43	mark	43:mark	_
 43	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	41	ccomp	41:ccomp	ArgTem=arg1:pat
-44	que	que	SCONJ	cs	_	46	cc	46:cc	_
+44	que	que	SCONJ	cs	_	46	mark	46:mark	_
 45	ser	ser	AUX	vsn0000	VerbForm=Inf	46	cop	46:cop	_
 46	prudentes	prudente	ADJ	aq0cp0	Number=Plur	43	xcomp	43:xcomp	ArgTem=arg2:atr|SpaceAfter=No
 47	.	.	PUNCT	fp	PunctType=Peri	24	punct	24:punct	_
@@ -272434,7 +272434,7 @@
 3	"	"	PUNCT	fe	PunctType=Quot	5	punct	5:punct	SpaceAfter=No
 4	ciertamente	ciertamente	ADV	rg	_	7	advmod	7:advmod	ArgTem=argM:adv
 5	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	1	ccomp	1:ccomp	ArgTem=arg1:pat
-6	que	que	SCONJ	cs	_	7	cc	7:cc	_
+6	que	que	SCONJ	cs	_	7	mark	7:mark	_
 7	aumentar	aumentar	VERB	vmn0000	VerbForm=Inf	5	xcomp	5:xcomp	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTAA200009042005c22--2-CorefType:ident,gstype:gen,HomoDD
 9	producción	producción	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obj	7:obj	ArgTem=arg1:tem|SpaceAfter=No
@@ -275944,7 +275944,7 @@
 11	en	en	ADP	sps00	_	12	case	12:case	_
 12	Sydney	Sydney	PROPN	np00000	_	6	obl	6:obl	ArgTem=argM:adv|Entity=(CESSCASTAA200009096304c2-other-1-CorefType:ident,gstype:spec)
 13	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:pat
-14	que	que	SCONJ	cs	_	15	cc	15:cc	_
+14	que	que	SCONJ	cs	_	15	mark	15:mark	_
 15	saltar	saltar	VERB	vmn0000	VerbForm=Inf	13	xcomp	13:xcomp	_
 16	alrededor	alrededor	ADV	rg	_	19	advmod	19:advmod	Entity=(NOCOREF:Spec.number-number-5-gstype:spec
 17	de	de	ADP	sps00	_	19	case	19:case	_
@@ -282797,7 +282797,7 @@
 20	que	que	SCONJ	cs	_	22	mark	22:mark	_
 21	no	no	ADV	rn	Polarity=Neg	22	advmod	22:advmod	_
 22	había	haber	VERB	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	19	ccomp	19:ccomp	ArgTem=arg1:pat
-23	que	que	SCONJ	cs	_	25	cc	25:cc	_
+23	que	que	SCONJ	cs	_	25	mark	25:mark	_
 24	"	"	PUNCT	fe	PunctType=Quot	25	punct	25:punct	SpaceAfter=No
 25	extrapolar	extrapolar	VERB	vmn0000	VerbForm=Inf	22	xcomp	22:xcomp	SpaceAfter=No
 26	"	"	PUNCT	fe	PunctType=Quot	25	punct	25:punct	_
@@ -328163,7 +328163,7 @@
 12	para	para	ADP	sps00	_	13	case	13:case	_
 13	ello	él	PRON	pp3ns000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obl	14:obl	ArgTem=argM:fin|Entity=(CESSCASTP19990103101c9--1-CorefType:dx.token)
 14	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	6:conj	_
-15	que	que	SCONJ	cs	_	16	cc	16:cc	_
+15	que	que	SCONJ	cs	_	16	mark	16:mark	_
 16	vencer	vencer	VERB	vmn0000	VerbForm=Inf	14	xcomp	14:xcomp	_
 17	con	con	ADP	sps00	_	18	case	18:case	_
 18	contundencia	contundencia	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	ArgTem=argM:mnr
@@ -330442,7 +330442,7 @@
 10	que	que	SCONJ	cs	_	12	mark	12:mark	_
 11	no	no	ADV	rn	Polarity=Neg	12	advmod	12:advmod	_
 12	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	5:ccomp	ArgTem=arg2:tem
-13	que	que	SCONJ	cs	_	15	cc	15:cc	_
+13	que	que	SCONJ	cs	_	15	mark	15:mark	_
 14	"	"	PUNCT	fe	PunctType=Quot	15	punct	15:punct	SpaceAfter=No
 15-16	adormecerse	_	_	_	_	_	_	_	_
 15	adormecer	adormecer	VERB	vmn0000	VerbForm=Inf	12	xcomp	12:xcomp	_
@@ -359183,7 +359183,7 @@
 9	aseguró	asegurar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	conj	2:conj	_
 10	que	que	SCONJ	cs	_	11	mark	11:mark	_
 11	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	9	ccomp	9:ccomp	ArgTem=arg1:pat
-12	que	que	SCONJ	cs	_	13	cc	13:cc	_
+12	que	que	SCONJ	cs	_	13	mark	13:mark	_
 13	examinar	examinar	VERB	vmn0000	VerbForm=Inf	11	xcomp	11:xcomp	_
 14	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 15	legalidad	legalidad	NOUN	ncfs000	Gender=Fem|Number=Sing	13	obj	13:obj	ArgTem=arg1:pat
@@ -362462,7 +362462,7 @@
 14	que	que	SCONJ	cs	_	16	mark	16:mark	_
 15	"	"	PUNCT	fe	PunctType=Quot	16	punct	16:punct	SpaceAfter=No
 16	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	12	ccomp	12:ccomp	ArgTem=arg1:pat
-17	que	que	SCONJ	cs	_	18	cc	18:cc	_
+17	que	que	SCONJ	cs	_	18	mark	18:mark	_
 18	luchar	luchar	VERB	vmn0000	VerbForm=Inf	16	xcomp	16:xcomp	_
 19	para	para	ADP	sps00	_	20	mark	20:mark	_
 20	tener	tener	VERB	vmn0000	VerbForm=Inf	18	advcl	18:advcl	ArgTem=argM:fin
@@ -436428,7 +436428,7 @@
 11	creo	creer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	2:conj	_
 12	que	que	SCONJ	cs	_	13	mark	13:mark	_
 13	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	ccomp	11:ccomp	ArgTem=arg1:pat
-14	que	que	SCONJ	cs	_	15	cc	15:cc	_
+14	que	que	SCONJ	cs	_	15	mark	15:mark	_
 15	mirar	mirar	VERB	vmn0000	VerbForm=Inf	13	xcomp	13:xcomp	_
 16-17	al	_	_	_	_	_	_	_	_
 16	a	a	ADP	spcms	_	18	case	18:case	_
@@ -491466,7 +491466,7 @@
 16	jugar	jugar	VERB	vmn0000	VerbForm=Inf	9	conj	9:conj	SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
 18	habrá	haber	VERB	vaif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:pat
-19	que	que	SCONJ	cs	_	20	cc	20:cc	_
+19	que	que	SCONJ	cs	_	20	mark	20:mark	_
 20-21	quitarle	_	_	_	_	_	_	_	_
 20	quitar	quitar	VERB	vmn0000	VerbForm=Inf	18	xcomp	18:xcomp	Entity=(CESSCASTP20011002159c2-person-1-CorefType:ident,gstype:spec
 21	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	20	obl:arg	20:obl:arg	Entity=CESSCASTP20011002159c2)
@@ -501538,7 +501538,7 @@
 13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	14:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 14	estadísticas	estadística	NOUN	ncfp000	Gender=Fem|Number=Plur	11	nmod	11:nmod	ArgTem=arg1:tem|Entity=NOCOREF:Gen)CESSCASTP2002010275c9)
 15	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	8:ccomp	ArgTem=arg1:pat
-16	que	que	SCONJ	cs	_	17	cc	17:cc	_
+16	que	que	SCONJ	cs	_	17	mark	17:mark	_
 17-18	atribuirla	_	_	_	_	_	_	_	_
 17	atribuir	atribuir	VERB	vmn0000	VerbForm=Inf	15	xcomp	15:xcomp	Entity=(CESSCASTP2002010275c9--1-CorefType:ident,gstype:gen
 18	la	él	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	17	obj	17:obj	Entity=CESSCASTP2002010275c9)
