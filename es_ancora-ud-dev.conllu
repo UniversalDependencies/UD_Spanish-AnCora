@@ -38283,8 +38283,8 @@
 11	Javier	Javier	PROPN	np00000	_	7	conj	7:conj	Entity=(CESSCASTP1999070183c15--1|MWE=Javier_Grima|MWEPOS=PROPN
 12	Grima	Grima	PROPN	_	_	11	flat	11:flat	Entity=CESSCASTP1999070183c15)|SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	Entity=NOCOREF:Gen)
-14	además	además	ADV	sps00	_	17	case	17:case	MWE=además_de|MWEPOS=ADP
-15	de	de	ADP	_	_	17	case	17:case	_
+14	además	además	ADV	rg	ExtPos=ADP	17	case	17:case	MWE=además_de|MWEPOS=ADP
+15	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(CESSCASTP1999070183c6-person-2-gstype:spec
 17	antecesora	antecesora	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nmod	3:nmod	_
 18	de	de	ADP	sps00	_	19	case	19:case	_
