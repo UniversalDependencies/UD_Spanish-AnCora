@@ -104961,7 +104961,7 @@
 # text = Rato defiende el sistema de Oferta Pública de Venta utilizado por el Gobierno del PP frente a la política de fomento de "núcleos estables" practicada por el Ejecutivo del PSOE, además de mostrarse muy crítico sobre los ataques de los socialistas hacia el reparto de las opciones sobre acciones aprobado por Telefónica.
 # orig_file_sentence 042#32
 1	Rato	Rato	PROPN	np0000p	_	2	nsubj	2:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000012315839c1-person-1-CorefType:ident,gstype:spec)
-2	defiende	defender	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	parataxis	36:parataxis	_
+2	defiende	defender	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	Entity=(CESSCASTA2000012315839c6--2-CorefType:ident,gstype:gen,HomoDD
 4	sistema	sistema	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	2:obj	ArgTem=arg1:pat
 5	de	de	ADP	sps00	_	6	case	6:case	_
@@ -104996,11 +104996,11 @@
 32	de	de	ADP	spcms	_	34	case	34:case	_
 33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
 34	PSOE	PSOE	PROPN	np0000o	_	31	nmod	31:nmod	Entity=(CESSCASTA2000012315839c7-organization-1-CorefType:ident,gstype:spec)CESSCASTA2000012315839c5)CESSCASTA2000012315839c3)|SpaceAfter=No
-35	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
-36	además	además	ADV	sps00	_	0	root	0:root	MWE=además_de|MWEPOS=ADP
-37	de	de	ADP	_	_	36	fixed	36:fixed	_
+35	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
+36	además	además	ADV	rg	ExtPos=ADP	38	mark	38:mark	MWE=además_de|MWEPOS=ADP
+37	de	de	ADP	sps00	_	36	fixed	36:fixed	_
 38-39	mostrarse	_	_	_	_	_	_	_	_
-38	mostrar	mostrar	VERB	vmn0000	VerbForm=Inf	36	parataxis	36:parataxis	_
+38	mostrar	mostrar	VERB	vmn0000	VerbForm=Inf	2	advcl	2:advcl	_
 39	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	38	expl:pv	38:expl:pv	_
 40	muy	mucho	ADV	rg	_	41	advmod	41:advmod	_
 41	crítico	crítico	ADJ	aq0ms0	Gender=Masc|Number=Sing	38	obj	38:obj	ArgTem=arg2:atr
@@ -105021,7 +105021,7 @@
 56	aprobado	aprobado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	50	amod	50:amod	_
 57	por	por	ADP	sps00	_	58	case	58:case	_
 58	Telefónica	Telefónica	PROPN	np0000o	_	56	obl:agent	56:obl:agent	ArgTem=arg0:agt|Entity=(CESSCASTA2000012315839c9--1-CorefType:ident)CESSCASTA2000012315839c10)CESSCASTA2000012315839c8)|SpaceAfter=No
-59	.	.	PUNCT	fp	PunctType=Peri	36	punct	36:punct	_
+59	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-A-20000123-15839-s4
 # text = El vicepresidente segundo niega que el asunto de las "stock options" de Telefónica perjudique electoralmente al PP al precisar que "todos los sondeos indican que hemos aumentado nuestra diferencia en intención de voto en diciembre, cuando se debatió eso".
@@ -253680,7 +253680,7 @@
 # text = Recordó la dependencia de la región de las lluvias y del trasvase Tajo-Segura, que en este año ha superado los 500 hectómetros cúbicos, y el "agobio" para la agricultura que supone la escasez de agua, así como riesgo de pérdida de masa forestal, además de incidir en que Murcia necesita también agua para el consumo humano, la industria y el turismo.
 # orig_file_sentence 069#71
 0.1	_	_	PRON	p	_	_	_	1:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200006086170c1-person-1-CorefType:ident,gstype:spec)
-1	Recordó	recordar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	51	parataxis	51:parataxis	_
+1	Recordó	recordar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	Entity=(NOCOREF:Gen--2-gstype:gen(NOCOREF:Gen--2-gstype:gen,HomoDD
 3	dependencia	dependencia	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	1:obj	ArgTem=arg1:pat
 4	de	de	ADP	sps00	_	6	case	6:case	_
@@ -253730,10 +253730,10 @@
 47	de	de	ADP	sps00	_	48	case	48:case	_
 48	masa	masa	NOUN	ncfs000	Gender=Fem|Number=Sing	46	nmod	46:nmod	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen
 49	forestal	forestal	ADJ	aq0cs0	Number=Sing	48	amod	48:amod	Entity=NOCOREF:Gen)CESSCASTAA200006086170c12)NOCOREF:Gen)|SpaceAfter=No
-50	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
-51	además	además	ADV	cc	_	0	root	0:root	MWE=además_de|MWEPOS=CCONJ
-52	de	de	ADP	_	_	51	fixed	51:fixed	_
-53	incidir	incidir	VERB	vmn0000	VerbForm=Inf	51	parataxis	51:parataxis	_
+50	,	,	PUNCT	fc	PunctType=Comm	53	punct	53:punct	_
+51	además	además	ADV	rg	ExtPos=ADP	53	mark	53:mark	MWE=además_de|MWEPOS=CCONJ
+52	de	de	ADP	sps00	_	51	fixed	51:fixed	_
+53	incidir	incidir	VERB	vmn0000	VerbForm=Inf	1	advcl	1:advcl	_
 54	en	en	ADP	sps00	_	57	mark	57:mark	_
 55	que	que	SCONJ	cs	_	57	mark	57:mark	_
 56	Murcia	Murcia	PROPN	np00000	_	57	nsubj	57:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200006086170c5-place-1-CorefType:ident,gstype:spec)
@@ -253750,7 +253750,7 @@
 67	y	y	CCONJ	cc	_	69	cc	69:cc	_
 68	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	69	det	69:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 69	turismo	turismo	NOUN	ncms000	Gender=Masc|Number=Sing	62	conj	62:conj	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
-70	.	.	PUNCT	fp	PunctType=Peri	51	punct	51:punct	_
+70	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
 
 # sent_id = CESS-CAST-AA-20000608-6170-s5
 # text = Así, pidió un "planteamiento riguroso y definitivo" en el PHN para solucionar la escasez de agua, por lo que calificó de "gran noticia" el compromiso de Aznar para que el borrador entre el CNA en la primera quincena de julio, después de que la Ley de Aguas de 1985 ya "mandatara" para que se elaborara un plan de este tipo.
@@ -426435,7 +426435,7 @@
 1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 2	multas	multa	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nsubj	4:nsubj	ArgTem=arg1:tem
 3	impuestas	impuesto	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	2	amod	2:amod	Entity=NOCOREF:Gen)
-4	oscilan	oscilar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	parataxis	13:parataxis	_
+4	oscilan	oscilar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	entre	entre	ADP	sps00	_	7	case	7:case	_
 6	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	7:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 7	42.000	42000	NUM	dn0000	NumForm=Digit|NumType=Card	4	obl	4:obl	ArgTem=arg2:loc|Entity=NOCOREF:Spec.number)
@@ -426443,10 +426443,10 @@
 9	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 10	482.000	482000	NUM	dn0000	NumForm=Digit|NumType=Card	11	nummod	11:nummod	_
 11	pesetas	peseta	NOUN	zm	Gender=Fem|Number=Plur	7	conj	7:conj	Currency=Yes|Entity=NOCOREF:Spec.number)|SpaceAfter=No
-12	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-13	además	además	ADV	cc	_	0	root	0:root	MWE=además_de|MWEPOS=CCONJ
-14	de	de	ADP	_	_	13	fixed	13:fixed	_
-15	añadir	añadir	VERB	vmn0000	VerbForm=Inf	13	parataxis	13:parataxis	_
+12	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
+13	además	además	ADV	rg	ExtPos=ADP	15	mark	15:mark	MWE=además_de|MWEPOS=CCONJ
+14	de	de	ADP	sps00	_	13	fixed	13:fixed	_
+15	añadir	añadir	VERB	vmn0000	VerbForm=Inf	4	advcl	4:advcl	_
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 17	prohibición	prohibición	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obj	15:obj	ArgTem=arg1:pat
 18	de	de	ADP	sps00	_	19	mark	19:mark	_
@@ -426470,7 +426470,7 @@
 36	a	a	ADP	sps00	_	38	case	38:case	_
 37	siete	siete	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	38	nummod	38:nummod	_
 38	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	35	nmod	35:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
-39	.	.	PUNCT	fp	PunctType=Peri	13	punct	13:punct	_
+39	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # sent_id = CESS-CAST-P-20000702-57-s4
 # text = La condena más severa le fue impuesta a Emile Yusef Naser, que mandaba una brigada de milicianos en el sur del Líbano.
