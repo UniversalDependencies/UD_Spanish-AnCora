@@ -481696,10 +481696,10 @@
 # orig_file_sentence 133#40
 1	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	SpaceAfter=No
 2	Pegaban	pegar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	33	ccomp	33:ccomp	ArgTem=arg1:pat
-3	a	a	ADP	rg	ExtPos=ADV	2	advmod	2:advmod	ArgTem=argM:adv|MWE=a_diestro_y_siniestro|MWEPOS=ADV
-4	diestro	diestro	NOUN	_	_	3	fixed	3:fixed	_
-5	y	y	CCONJ	_	_	3	fixed	3:fixed	_
-6	siniestro	siniestro	NOUN	_	_	3	fixed	3:fixed	SpaceAfter=No
+3	a	a	ADP	sps00	_	4	case	4:case	ArgTem=argM:adv|MWE=a_diestro_y_siniestro|MWEPOS=ADV
+4	diestro	diestro	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	obl	2:obl	_
+5	y	y	CCONJ	cc	_	6	cc	6:cc	_
+6	siniestro	siniestro	ADJ	aq0ms0	Gender=Masc|Number=Sing	4	conj	4:conj	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 8	recibías	recibir	VERB	vmii2s0	Mood=Ind|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	2	advcl	2:advcl	_
 9	por	por	ADP	sps00	_	10	case	10:case	_
