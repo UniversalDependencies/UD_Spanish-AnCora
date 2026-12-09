@@ -1173,10 +1173,10 @@
 # text = Al final, una víctima.
 # orig_file_sentence 001#30
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_final|MWEPOS=ADV
-1	A	a	ADP	rg	ExtPos=ADP	6	case	6:case	MWE=Al_final|MWEPOS=ADV
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	final	final	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	A	a	ADP	rg	_	3	case	3:case	MWE=Al_final|MWEPOS=ADV
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	final	final	NOUN	_	_	6	obl	6:obl	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	_
 6	víctima	víctima	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	SpaceAfter=No
 7	.	.	PUNCT	fp	PunctType=Peri	6	punct	6:punct	_
@@ -11941,9 +11941,9 @@
 37	,	,	PUNCT	fc	PunctType=Comm	42	punct	42:punct	_
 38	y	y	CCONJ	cc	_	42	cc	42:cc	_
 39-40	al	_	_	_	_	_	_	_	MWE=al_respecto|MWEPOS=ADV
-39	a	a	ADP	rg	ExtPos=ADP	42	case	42:case	MWE=al_respecto|MWEPOS=ADV
-40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	fixed	39:fixed	_
-41	respecto	respecto	NOUN	_	_	39	fixed	39:fixed	_
+39	a	a	ADP	rg	_	41	case	41:case	MWE=al_respecto|MWEPOS=ADV
+40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	_
+41	respecto	respecto	NOUN	_	_	42	obl	42:obl	_
 41.1	_	_	PRON	p	_	_	_	42:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000022116816c1-person-1-CorefType:ident,gstype:spec)
 42	agregó	agregar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	conj	1:conj	_
 43	que	que	SCONJ	cs	_	44	mark	44:mark	_
@@ -14294,9 +14294,9 @@
 37	que	que	SCONJ	cs	_	38	mark	38:mark	_
 38	decidir	decidir	VERB	vmn0000	VerbForm=Inf	36	xcomp	36:xcomp	_
 39-40	al	_	_	_	_	_	_	_	MWE=al_respecto|MWEPOS=ADV
-39	a	a	ADP	rg	ExtPos=ADP	38	case	38:case	ArgTem=argM:adv|MWE=al_respecto|MWEPOS=ADV
-40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	fixed	39:fixed	_
-41	respecto	respecto	NOUN	_	_	39	fixed	39:fixed	SpaceAfter=No
+39	a	a	ADP	rg	_	41	case	41:case	ArgTem=argM:adv|MWE=al_respecto|MWEPOS=ADV
+40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	_
+41	respecto	respecto	NOUN	_	_	38	obl	38:obl	SpaceAfter=No
 42	,	,	PUNCT	fc	PunctType=Comm	70	punct	70:punct	_
 43	ya	ya	ADV	cs	ExtPos=SCONJ	70	mark	70:mark	MWE=ya_que|MWEPOS=SCONJ
 44	que	que	SCONJ	cs	_	43	fixed	43:fixed	SpaceAfter=No
@@ -29098,12 +29098,12 @@
 24	centros	centro	NOUN	ncmp000	Gender=Masc|Number=Plur	22	obl	22:obl	ArgTem=argM:adv|Entity=(CESSCASTAA200004074900c28--1-gstype:gen
 25	que	que	PRON	pr0cn000	PronType=Rel	26	nsubj	26:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200004074900c28--1-CorefType:ident,gstype:gen)
 26	iban	ir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	24	acl:relcl	24:acl:relcl	_
-27	a	a	ADP	rg	ExtPos=ADV	26	advmod	26:advmod	ArgTem=argM:loc|MWE=a_la_cabeza|MWEPOS=ADV
-28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	fixed	27:fixed	_
-29	cabeza	cabeza	NOUN	_	_	27	fixed	27:fixed	_
+27	a	a	ADP	rg	_	29	case	29:case	ArgTem=argM:loc|MWE=a_la_cabeza|MWEPOS=ADV
+28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	29:det	_
+29	cabeza	cabeza	NOUN	_	_	26	obl	26:obl	_
 30	de	de	ADP	sps00	_	32	case	32:case	_
 31	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	32	det	32:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-32	centrales	central	NOUN	ncmp000	Gender=Masc|Number=Plur	27	obl	27:obl	_
+32	centrales	central	NOUN	ncmp000	Gender=Masc|Number=Plur	29	nmod	29:nmod	_
 33	argentinos	argentino	ADJ	aq0mp0	Gender=Masc|Number=Plur	32	amod	32:amod	Entity=NOCOREF:Gen)CESSCASTAA200004074900c28)
 34	o	o	CCONJ	cc	_	36	cc	36:cc	_
 35	en	en	ADP	sps00	_	36	case	36:case	_
@@ -31836,10 +31836,10 @@
 # text = Al final, el ATP Tour reconoció que ellos tienen razón y el club que les tomaría en cuenta para el futuro.
 # orig_file_sentence 009#14
 1-2	Al	_	_	_	_	_	_	_	MWE=Al_final|MWEPOS=ADV
-1	A	a	ADP	rg	ExtPos=ADP	8	case	8:case	MWE=Al_final|MWEPOS=ADV
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	final	final	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	A	a	ADP	rg	_	3	case	3:case	MWE=Al_final|MWEPOS=ADV
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	final	final	NOUN	_	_	8	obl	8:obl	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 6	ATP	ATP	PROPN	np00000	_	8	nsubj	8:nsubj	ArgTem=arg0:agt|MWE=ATP_Tour|MWEPOS=PROPN
 7	Tour	Tour	PROPN	_	_	6	flat	6:flat	Entity=NOCOREF:Spec.organization)
@@ -50770,9 +50770,9 @@
 2	que	que	SCONJ	cs	_	3	mark	3:mark	_
 3	elegir	elegir	VERB	vmn0000	VerbForm=Inf	1	xcomp	1:xcomp	_
 4-5	al	_	_	_	_	_	_	_	MWE=al_azar|MWEPOS=ADV
-4	a	a	ADP	rg	ExtPos=ADP	3	case	3:case	ArgTem=argM:mnr|MWE=al_azar|MWEPOS=ADV
-5	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	fixed	4:fixed	_
-6	azar	azar	NOUN	_	_	4	fixed	4:fixed	_
+4	a	a	ADP	rg	_	6	case	6:case	ArgTem=argM:mnr|MWE=al_azar|MWEPOS=ADV
+5	el	el	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	6:det	_
+6	azar	azar	NOUN	_	_	3	obl	3:obl	_
 7	entre	entre	ADP	sps00	_	9	nmod	9:nmod	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 9	terminal	terminal	NOUN	nccs000	_	3	obj	3:obj	ArgTem=arg1:pat|MWE=terminal_A|MWEPOS=NOUN
@@ -54476,11 +54476,11 @@
 14	furioso	furioso	ADJ	aq0ms0	Gender=Masc|Number=Sing	13	amod	13:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 16	o	o	CCONJ	cc	_	17	cc	17:cc	_
-17	a	a	ADP	rg	_	13	conj	13:conj	MWE=a_lo_sumo|MWEPOS=ADV
-18	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	17	fixed	17:fixed	_
-19	sumo	sumo	NOUN	_	_	17	fixed	17:fixed	_
-20	de	de	ADP	sps00	_	17	case	17:case	_
-21	boxeador	boxeador	NOUN	ncms000	Gender=Masc|Number=Sing	17	nmod	17:nmod	Entity=(NOCOREF:Gen--1-gstype:gen
+17	a	a	ADP	rg	_	19	case	19:case	MWE=a_lo_sumo|MWEPOS=ADV
+18	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	19	det	19:det	_
+19	sumo	sumo	NOUN	_	_	13	conj	13:conj	_
+20	de	de	ADP	sps00	_	19	case	19:case	_
+21	boxeador	boxeador	NOUN	ncms000	Gender=Masc|Number=Sing	19	nmod	19:nmod	Entity=(NOCOREF:Gen--1-gstype:gen
 22	bravo	bravo	ADJ	aq0ms0	Gender=Masc|Number=Sing	21	amod	21:amod	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
 24	como	como	SCONJ	cs	_	26	mark	26:mark	_
