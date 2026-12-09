@@ -11405,7 +11405,7 @@
 # text = Un acuerdo entre la patronal y los sindicatos franceses sobre una profunda reforma del subsidio de paro con sanciones a los parados que rechacen una oferta de trabajo está al alcance de la mano tras romperse la unidad sindical.
 # orig_file_sentence 003#46
 1	Un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	_
-2	acuerdo	acuerdo	NOUN	ncms000	Gender=Masc|Number=Sing	31	nsubj	31:nsubj	ArgTem=arg1:tem
+2	acuerdo	acuerdo	NOUN	ncms000	Gender=Masc|Number=Sing	33	nsubj	33:nsubj	ArgTem=arg1:tem
 3	entre	entre	ADP	sps00	_	5	case	5:case	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	_
 5	patronal	patronal	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	ArgTem=arg0:agt
@@ -11434,22 +11434,22 @@
 27	oferta	oferta	NOUN	ncfs000	Gender=Fem|Number=Sing	25	obj	25:obj	ArgTem=arg1:tem
 28	de	de	ADP	sps00	_	29	case	29:case	_
 29	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	27	nmod	27:nmod	ArgTem=arg1:pat
-30	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	cop	31:cop	_
+30	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	cop	33:cop	_
 31-32	al	_	_	_	_	_	_	_	MWE=al_alcance_de_la_mano|MWEPOS=ADV
-31	a	a	ADP	rg	_	0	root	0:root	ArgTem=arg2:atr|MWE=al_alcance_de_la_mano|MWEPOS=ADV
-32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	fixed	31:fixed	_
-33	alcance	alcance	NOUN	_	_	31	fixed	31:fixed	_
-34	de	de	ADP	_	_	31	fixed	31:fixed	_
-35	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	fixed	31:fixed	_
-36	mano	mano	NOUN	_	_	31	fixed	31:fixed	_
+31	a	a	ADP	sps00	_	33	case	33:case	ArgTem=arg2:atr|MWE=al_alcance_de_la_mano|MWEPOS=ADV
+32	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	_
+33	alcance	alcance	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	_
+34	de	de	ADP	sps00	_	36	case	36:case	_
+35	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	36	det	36:det	_
+36	mano	mano	NOUN	ncfs000	Gender=Fem|Number=Sing	33	nmod	33:nmod	_
 37	tras	tras	ADP	sps00	_	38	mark	38:mark	_
 38-39	romperse	_	_	_	_	_	_	_	_
-38	romper	romper	VERB	vmn0000	VerbForm=Inf	31	advcl	31:advcl	ArgTem=argM:tmp
+38	romper	romper	VERB	vmn0000	VerbForm=Inf	33	advcl	33:advcl	ArgTem=argM:tmp
 39	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	38	expl:pv	38:expl:pv	_
 40	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	41:det	_
 41	unidad	unidad	NOUN	ncfs000	Gender=Fem|Number=Sing	38	nsubj	38:nsubj	ArgTem=arg1:tem
 42	sindical	sindical	ADJ	aq0cs0	Number=Sing	41	amod	41:amod	SpaceAfter=No
-43	.	.	PUNCT	fp	PunctType=Peri	31	punct	31:punct	_
+43	.	.	PUNCT	fp	PunctType=Peri	33	punct	33:punct	_
 
 # sent_id = 3LB-CAST-2000060204_5-3-s2
 # text = A sus 52 años, el actual sistema regulador del seguro de desempleo en Francia tiene los días contados.
