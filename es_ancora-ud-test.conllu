@@ -7688,17 +7688,17 @@
 # text = Su misión era llenarlo pero no lo conseguían nunca.
 # orig_file_sentence 003#28
 1	Su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	2:det	ArgTem=arg2:ben
-2	misión	misión	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	3:nsubj	ArgTem=arg1:tem
-3	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
+2	misión	misión	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg1:tem
+3	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	2	cop	2:cop	_
 4-5	llenarlo	_	_	_	_	_	_	_	_
-4	llenar	llenar	VERB	vmn0000	VerbForm=Inf	3	ccomp	3:ccomp	ArgTem=arg2:atr
+4	llenar	llenar	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 5	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	4	obj	4:obj	_
 6	pero	pero	CCONJ	cc	_	9	cc	9:cc	_
 7	no	no	ADV	rn	Polarity=Neg	9	advmod	9:advmod	_
 8	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	9	obj	9:obj	ArgTem=arg1:pat
-9	conseguían	conseguir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	3	conj	3:conj	_
+9	conseguían	conseguir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	2	conj	2:conj	_
 10	nunca	nunca	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp|SpaceAfter=No
-11	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
+11	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = 3LB-CAST-t4-4-s10
 # text = Cada cual lo comprende eso a su manera y según su caso personal si ha estado enamorado.
@@ -13726,11 +13726,11 @@
 # sent_id = CESS-CAST-A-20000403-1508-s3A
 # text = "La intención es reconocer el gran prestigio que tiene la prueba de maratón y unirlo a la Ceremonia de Apertura con esta gran carrera.
 # orig_file_sentence 004#78
-1	"	"	PUNCT	fe	PunctType=Quot	4	punct	4:punct	SpaceAfter=No
+1	"	"	PUNCT	fe	PunctType=Quot	3	punct	3:punct	SpaceAfter=No
 2	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	Entity=(NOCOREF:Gen--2-gstype:gen
-3	intención	intención	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	ArgTem=arg1:pat
-5	reconocer	reconocer	VERB	vmn0000	VerbForm=Inf	4	ccomp	4:ccomp	ArgTem=arg2:atr
+3	intención	intención	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	3:cop	ArgTem=arg1:pat
+5	reconocer	reconocer	VERB	vmn0000	VerbForm=Inf	3	csubj	3:csubj	ArgTem=arg2:atr
 6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	Entity=(CESSCASTA200004031508c5--3-gstype:gen,HomoDD
 7	gran	gran	ADJ	aq0cs0	Number=Sing	8	amod	8:amod	_
 8	prestigio	prestigio	NOUN	ncms000	Gender=Masc|Number=Sing	5	obj	5:obj	ArgTem=arg1:pat
@@ -13753,7 +13753,7 @@
 24	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	26	det	26:det	Entity=(CESSCASTA200004031508c6--3-CorefType:ident,gstype:gen
 25	gran	gran	ADJ	aq0cs0	Number=Sing	26	amod	26:amod	_
 26	carrera	carrera	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	ArgTem=argM:adv|Entity=CESSCASTA200004031508c6)|SpaceAfter=No
-27	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
+27	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAST-A-20000403-1508-s3B
 # text = Queremos que los atletas salgan beneficiados, no sólo los espectadores y pretendemos que miles de personas apoyen a los corredores por la ruta y con ello el ambiente crezca para los siguientes días de los campeonatos ", afirmó el dirigente canadiense.
@@ -18005,9 +18005,9 @@
 9	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	5	nmod	5:nmod	_
 10	cuya	cuyo	DET	pr0fs000	Gender=Fem|Number=Sing|Poss=Yes|PronType=Rel	12	nmod	12:nmod	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--3-gstype:gen(CESSCASTA2000102318465c18--1-CorefType:ident)
 11	principal	principal	ADJ	aq0cs0	Number=Sing	12	amod	12:amod	_
-12	afición	afición	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nsubj	13:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	5:acl:relcl	_
-14	salir	salir	VERB	vmn0000	VerbForm=Inf	13	ccomp	13:ccomp	ArgTem=arg2:atr
+12	afición	afición	NOUN	ncfs000	Gender=Fem|Number=Sing	5	acl:relcl	5:acl:relcl	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	12:cop	_
+14	salir	salir	VERB	vmn0000	VerbForm=Inf	12	csubj	12:csubj	ArgTem=arg2:atr
 15	con	con	ADP	sps00	_	17	case	17:case	_
 16	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	Entity=(NOCOREF:Gen--2-gstype:gen
 17	amigos	amigo	NOUN	ncmp000	Gender=Masc|Number=Plur	14	obl	14:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -20006,9 +20006,9 @@
 # text = El objetivo es crear un tribunal, que tendrá su sede en La Haya, como instancia judicial independiente, con carácter permanente y alcance potencialmente universal y que será competente para enjuiciar los crímenes de mayor trascendencia para la comunidad internacional en su conjunto.
 # orig_file_sentence 005#66
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-2	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-4	crear	crear	VERB	vmn0000	VerbForm=Inf	3	ccomp	3:ccomp	ArgTem=arg2:atr
+2	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	_
+4	crear	crear	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 5	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTA2000122317821c3-organization-2-CorefType:ident,gstype:spec
 6	tribunal	tribunal	NOUN	ncms000	Gender=Masc|Number=Sing	4	obj	4:obj	ArgTem=arg1:pat|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
@@ -20050,7 +20050,7 @@
 43	en	en	ADP	sps00	_	45	case	45:case	_
 44	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	45	det	45:det	Entity=(CESSCASTA2000122317821c7--1-CorefType:ident,gstype:gen)
 45	conjunto	conjunto	NOUN	ncms000	Gender=Masc|Number=Sing	41	nmod	41:nmod	Entity=CESSCASTA2000122317821c7)NOCOREF:Gen)CESSCASTA2000122317821c3)|SpaceAfter=No
-46	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
+46	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-A-20001223-17821-s4
 # text = Con su suscripción al manifiesto, Manuel Fraga se une a otras figuras de relieve del mundo de las ciencias, de las letras y de la política que también se adhirieron al mismo y entre los que se encuentran Giulio Andreotti, Boutros Ghali, Felipe González, Dalai Lama o Desmond Tutu.
@@ -23377,11 +23377,11 @@
 8.1	_	_	PRON	p	_	_	_	10:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200002108484c1-person-1-CorefType:ident,gstype:spec)
 9	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	10	obl:arg	10:obl:arg	ArgTem=arg2:ben|Entity=(CESSCASTAA200002108484c2-person-1-CorefType:ident,gstype:spec)
 10	expliqué	explicar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	2	conj	2:conj	_
-11	que	que	SCONJ	cs	_	14	mark	14:mark	_
+11	que	que	SCONJ	cs	_	13	mark	13:mark	_
 12	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	13	det	13:det	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA200002108484c1-person-1-CorefType:ident,gstype:spec)
-13	intención	intención	NOUN	ncfs000	Gender=Fem|Number=Sing	14	nsubj	14:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-14	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	10:ccomp	ArgTem=arg1:pat
-15	llevar	llevar	VERB	vmn0000	VerbForm=Inf	14	ccomp	14:ccomp	ArgTem=arg2:atr
+13	intención	intención	NOUN	ncfs000	Gender=Fem|Number=Sing	10	ccomp	10:ccomp	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+14	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	13:cop	ArgTem=arg1:pat
+15	llevar	llevar	VERB	vmn0000	VerbForm=Inf	13	csubj	13:csubj	ArgTem=arg2:atr
 16	a	a	ADP	sps00	_	18	case	18:case	_
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(CESSCASTAA200002108484c4-other-2-CorefType:ident,gstype:spec
 18	Eurocopa	Eurocopa	PROPN	np00000	_	15	obl:arg	15:obl:arg	ArgTem=arg4:des|Entity=CESSCASTAA200002108484c4)
@@ -41378,11 +41378,11 @@
 1	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	SpaceAfter=No
 1.1	_	_	PRON	p	_	_	_	2:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP1999030137c15-person-1-CorefType:ident,gstype:spec)
 2	Pienso	pensar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	21	ccomp	21:ccomp	ArgTem=arg1:pat
-3	que	que	SCONJ	cs	_	4	mark	4:mark	_
-4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	2:ccomp	ArgTem=arg1:pat
+3	que	que	SCONJ	cs	_	6	mark	6:mark	_
+4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	6:cop	ArgTem=arg1:pat
 5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTP1999030137c41--2-CorefType:pred.definit
-6	locura	locura	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg1:tem|Entity=CESSCASTP1999030137c41)
-7	bajar	bajar	VERB	vmn0000	VerbForm=Inf	4	ccomp	4:ccomp	ArgTem=arg2:atr|Entity=(CESSCASTP1999030137c41--1
+6	locura	locura	NOUN	ncfs000	Gender=Fem|Number=Sing	2	ccomp	2:ccomp	ArgTem=arg1:tem|Entity=CESSCASTP1999030137c41)
+7	bajar	bajar	VERB	vmn0000	VerbForm=Inf	6	csubj	6:csubj	ArgTem=arg2:atr|Entity=(CESSCASTP1999030137c41--1
 8	a	a	ADP	sps00	_	10	case	10:case	_
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	Entity=(CESSCASTP1999030137c42--2-CorefType:ident,gstype:gen
 10	playa	playa	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obl	7:obl	ArgTem=arg4:des|Entity=CESSCASTP1999030137c42)
@@ -55444,10 +55444,10 @@
 # text = Su función era dedicarse al perímetro de la plaza e iniciar la limpieza del interior cuando ésta se desalojase.
 # orig_file_sentence 017#38
 1	Su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	2:det	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP2001010385c18--1-CorefType:ident,gstype:gen)
-2	función	función	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-3	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
+2	función	función	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+3	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	2	cop	2:cop	_
 4-5	dedicarse	_	_	_	_	_	_	_	_
-4	dedicar	dedicar	VERB	vmn0000	VerbForm=Inf	3	ccomp	3:ccomp	ArgTem=arg2:atr
+4	dedicar	dedicar	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 5	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	4:expl:pv	_
 6-7	al	_	_	_	_	_	_	_	_
 6	a	a	ADP	spcms	_	8	case	8:case	_
@@ -55467,8 +55467,8 @@
 19	cuando	cuando	SCONJ	cs	_	22	mark	22:mark	_
 20	ésta	este	PRON	pd0fs000	Gender=Fem|Number=Sing|PronType=Dem	22	nsubj	22:nsubj	ArgTem=arg1:pat|Entity=(CESSCASTP2001010385c1-place-1-CorefType:ident,gstype:spec)
 21	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	22	expl:pass	22:expl:pass	_
-22	desalojase	desalojar	VERB	vmsi3s0	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	advcl	3:advcl	ArgTem=argM:tmp|SpaceAfter=No
-23	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
+22	desalojase	desalojar	VERB	vmsi3s0	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	2	advcl	2:advcl	ArgTem=argM:tmp|SpaceAfter=No
+23	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-P-20010103-85-s13
 # text = Ante el pobre despliegue, incluso representantes municipales que seguían en la plaza a las dos mostraron su desaprobación.
@@ -57492,9 +57492,9 @@
 # text = El fin es evitar las barreras comunicacionales a personas con discapacidades auditivas.
 # orig_file_sentence 011#80
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-4	evitar	evitar	VERB	vmn0000	VerbForm=Inf	3	ccomp	3:ccomp	ArgTem=arg2:atr
+2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	_
+4	evitar	evitar	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 6	barreras	barrera	NOUN	ncfp000	Gender=Fem|Number=Plur	4	obj	4:obj	ArgTem=arg1:pat
 7	comunicacionales	comunicacionales	ADJ	aq0cp0	Number=Plur	6	amod	6:amod	Entity=NOCOREF:Gen)
@@ -57503,7 +57503,7 @@
 10	con	con	ADP	sps00	_	11	case	11:case	_
 11	discapacidades	discapacidad	NOUN	ncfp000	Gender=Fem|Number=Plur	9	nmod	9:nmod	Entity=(NOCOREF:Gen--1-gstype:gen
 12	auditivas	auditivo	ADJ	aq0fp0	Gender=Fem|Number=Plur	11	amod	11:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
-13	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
+13	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # global.Entity = eid-etype-head-other
 # newdoc id = CESS-CAST-P-20010501-71
@@ -62802,11 +62802,11 @@
 # text = La idea de RNE es ceder los terrenos al Patrimonio del Estado.
 # orig_file_sentence 014#47
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-2	idea	idea	NOUN	ncfs000	Gender=Fem|Number=Sing	5	nsubj	5:nsubj	ArgTem=arg1:pat,arg1:tem
+2	idea	idea	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg1:pat,arg1:tem
 3	de	de	ADP	sps00	_	4	case	4:case	_
 4	RNE	RNE	PROPN	np00000	_	2	nmod	2:nmod	ArgTem=arg0:agt|Entity=(CESSCASTP2002080130_gc37-organization-1-CorefType:ident,gstype:spec)NOCOREF:Gen)
-5	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-6	ceder	ceder	VERB	vmn0000	VerbForm=Inf	5	ccomp	5:ccomp	ArgTem=arg2:atr
+5	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	_
+6	ceder	ceder	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 7	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	8:det	Entity=(CESSCASTP2002080130_gc42--2-CorefType:ident,gstype:gen,HomoDD
 8	terrenos	terreno	NOUN	ncmp000	Gender=Masc|Number=Plur	6	obj	6:obj	ArgTem=arg1:pat|Entity=CESSCASTP2002080130_gc42)
 9-10	al	_	_	_	_	_	_	_	_
@@ -62817,7 +62817,7 @@
 12	de	de	ADP	_	_	14	case	14:case	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	_
 14	Estado	Estado	PROPN	_	_	11	flat	11:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
-15	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
+15	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-P-20020801-30_g-s7
 # text = Está previsto que las antenas desaparezcan dentro de año y medio.

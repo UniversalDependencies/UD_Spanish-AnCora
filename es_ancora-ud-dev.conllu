@@ -13308,7 +13308,7 @@
 # text = El objetivo de Iber-X, que por ahora se encuentra en pérdidas, es alcanzar al final del año próximo un volumen de negociación superior a los 33.000 millones de pesetas, con una facturación directa cercana a los 1.000 millones de pesetas.
 # orig_file_sentence 004#29
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-2	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	14	nsubj	14:nsubj	ArgTem=arg1:tem
+2	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	ArgTem=arg1:tem
 3	de	de	ADP	sps00	_	4	case	4:case	_
 4	Iber-X	Iber-X	PROPN	np0000o	_	2	nmod	2:nmod	Entity=(CESSCASTA2000041612432c1-organization-1-CorefType:ident,gstype:spec|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
@@ -13320,8 +13320,8 @@
 11	en	en	ADP	sps00	_	12	case	12:case	_
 12	pérdidas	pérdida	NOUN	ncfp000	Gender=Fem|Number=Plur	10	obl:arg	10:obl:arg	ArgTem=arg2:atr|SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	Entity=CESSCASTA2000041612432c1)NOCOREF:Gen)
-14	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-15	alcanzar	alcanzar	VERB	vmn0000	VerbForm=Inf	14	ccomp	14:ccomp	ArgTem=arg2:atr
+14	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	_
+15	alcanzar	alcanzar	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 16-17	al	_	_	_	_	_	_	_	_
 16	a	a	ADP	spcms	_	18	case	18:case	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	_
@@ -13354,7 +13354,7 @@
 43	millones	millón	NOUN	ncmp000	Gender=Masc|Number=Plur	39	nmod	39:nmod	_
 44	de	de	ADP	sps00	_	45	case	45:case	_
 45	pesetas	peseta	NOUN	zm	Gender=Fem|Number=Plur	43	nmod	43:nmod	Currency=Yes|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)NOCOREF:Spec.number)NOCOREF:Gen)|SpaceAfter=No
-46	.	.	PUNCT	fp	PunctType=Peri	14	punct	14:punct	_
+46	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = CESS-CAST-A-20000416-12432-s5
 # text = Además del ahorro económico, las operaciones a través de Iber-X permiten a las compañías vender producto excedente y comprar para atender necesidades coyunturales en tiempo real, frente a los plazos de varios meses del mercado tradicional.
@@ -28069,12 +28069,12 @@
 6	ya	ya	ADV	rg	_	5	advmod	5:advmod	ArgTem=argM:tmp
 7	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	8:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 8	fiabilidad	fiabilidad	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obj	5:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-9	y	y	CCONJ	cc	_	13	cc	13:cc	_
+9	y	y	CCONJ	cc	_	11	cc	11:cc	_
 10	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-11	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	13	nsubj	13:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-12	ahora	ahora	ADV	rg	_	13	advmod	13:advmod	ArgTem=argM:tmp
-13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	3:conj	_
-14	entrar	entrar	VERB	vmn0000	VerbForm=Inf	13	xcomp	13:xcomp	ArgTem=arg2:atr
+11	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	3	conj	3:conj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+12	ahora	ahora	ADV	rg	_	11	advmod	11:advmod	ArgTem=argM:tmp
+13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	_
+14	entrar	entrar	VERB	vmn0000	VerbForm=Inf	11	csubj	11:csubj	ArgTem=arg2:atr
 15	en	en	ADP	sps00	_	17	case	17:case	_
 16	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	Entity=(CESSCASTAA2000062923978c25--2-gstype:gen,HomoDD
 17	puntos	punto	NOUN	ncmp000	Gender=Masc|Number=Plur	14	obl	14:obl	ArgTem=arg2:efi|Entity=CESSCASTAA2000062923978c25)|SpaceAfter=No
@@ -28124,11 +28124,11 @@
 20	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	21:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 21	semana	semana	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl	16:obl	ArgTem=argM:tmp
 22	pasada	pasado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	21	amod	21:amod	Entity=NOCOREF:Gen)CESSCASTAA2000062923978c20)
-23	y	y	CCONJ	cc	_	26	cc	26:cc	_
+23	y	y	CCONJ	cc	_	25	cc	25:cc	_
 24	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	25	det	25:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA2000062923978c20-organization-1-CorefType:ident,gstype:spec)
-25	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	26	nsubj	26:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-26	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	conj	13:conj	_
-27	encontrar	encontrar	VERB	vmn0000	VerbForm=Inf	26	ccomp	26:ccomp	ArgTem=arg2:atr
+25	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	13	conj	13:conj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+26	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	25:cop	_
+27	encontrar	encontrar	VERB	vmn0000	VerbForm=Inf	25	csubj	25:csubj	ArgTem=arg2:atr
 28	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 29	motivo	motivo	NOUN	ncms000	Gender=Masc|Number=Sing	27	obj	27:obj	ArgTem=arg1:pat
 30	de	de	ADP	sps00	_	33	mark	33:mark	_
@@ -32449,14 +32449,14 @@
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	_
 7	Territorio	Territorio	PROPN	_	_	4	flat	4:flat	Entity=CESSCASTAA2000103024822c11)CESSCASTAA2000103024822c5)
 8	explicó	explicar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
-9	que	que	SCONJ	cs	_	15	mark	15:mark	_
+9	que	que	SCONJ	cs	_	11	mark	11:mark	_
 10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-11	objetivos	objetivo	NOUN	ncmp000	Gender=Masc|Number=Plur	15	nsubj	15:nsubj	ArgTem=arg1:tem
+11	objetivos	objetivo	NOUN	ncmp000	Gender=Masc|Number=Plur	8	ccomp	8:ccomp	ArgTem=arg1:tem
 12	de	de	ADP	sps00	_	14	case	14:case	_
 13	dicho	dicho	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	14	amod	14:amod	Entity=(CESSCASTAA2000103024822c3-other-2-CorefType:ident,gstype:spec
 14	plan	plan	NOUN	ncms000	Gender=Masc|Number=Sing	11	nmod	11:nmod	Entity=CESSCASTAA2000103024822c3)NOCOREF:Gen)
-15	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	8:ccomp	ArgTem=arg1:pat
-16	proteger	proteger	VERB	vmn0000	VerbForm=Inf	15	ccomp	15:ccomp	ArgTem=arg2:atr
+15	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	ArgTem=arg1:pat
+16	proteger	proteger	VERB	vmn0000	VerbForm=Inf	11	csubj	11:csubj	ArgTem=arg2:atr
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Gen--2-gstype:gen(NOCOREF:Gen--2-gstype:gen
 18	espacio	espacio	NOUN	ncms000	Gender=Masc|Number=Sing	16	obj	16:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
 19	y	y	CCONJ	cc	_	21	cc	21:cc	_
@@ -41855,11 +41855,11 @@
 1	En	en	ADP	sps00	_	3	case	3:case	_
 2	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	Entity=(CESSCASTP1999100161c5-other-2-CorefType:ident,gstype:spec
 3	congreso	congreso	NOUN	ncms000	Gender=Masc|Number=Sing	21	obl	21:obl	ArgTem=argM:loc|Entity=CESSCASTP1999100161c5)|SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
+4	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 5	cuyo	cuyo	DET	pr0ms000	Gender=Masc|Number=Sing|Poss=Yes|PronType=Rel	6	nmod	6:nmod	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP1999100161c5-other-1-CorefType:ident,gstype:spec)
-6	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	7	nsubj	7:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	3:acl:relcl	_
-8	elaborar	elaborar	VERB	vmn0000	VerbForm=Inf	7	ccomp	7:ccomp	ArgTem=arg2:atr
+6	objetivo	objetivo	NOUN	ncms000	Gender=Masc|Number=Sing	3	acl:relcl	3:acl:relcl	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
+7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	6:cop	_
+8	elaborar	elaborar	VERB	vmn0000	VerbForm=Inf	6	csubj	6:csubj	ArgTem=arg2:atr
 9	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 10	bases	base	NOUN	nccp000	Number=Plur	8	obj	8:obj	ArgTem=arg1:pat
 11	de	de	ADP	sps00	_	13	case	13:case	_
@@ -41870,7 +41870,7 @@
 16	de	de	ADP	sps00	_	18	case	18:case	_
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(CESSCASTP1999100161c13--2-gstype:gen
 18	profesión	profesión	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nmod	13:nmod	Entity=CESSCASTP1999100161c13)CESSCASTP1999100161c12)NOCOREF:Gen)|SpaceAfter=No
-19	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
+19	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 20	están	estar	AUX	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	cop	21:cop	_
 21	inscritos	inscrito	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	0	root	0:root	ArgTem=arg2:atr
 22	unos	uno	PRON	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	23	nmod	23:nmod	Entity=(CESSCASTP1999100161c10--3-gstype:gen
