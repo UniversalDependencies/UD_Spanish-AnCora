@@ -20584,12 +20584,12 @@
 46	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	47	det	47:det	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA200002065003c1-organization-1-CorefType:ident,gstype:spec)
 47	ventaja	ventaja	NOUN	ncfs000	Gender=Fem|Number=Sing	45	obj	45:obj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 48-49	al	_	_	_	_	_	_	_	MWE=al_frente_de|MWEPOS=ADP
-48	a	a	ADP	sps00	ExtPos=ADP	53	case	53:case	MWE=al_frente_de|MWEPOS=ADP
-49	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	fixed	48:fixed	_
-50	frente	frente	NOUN	_	_	48	fixed	48:fixed	_
-51	de	de	ADP	_	_	48	fixed	48:fixed	_
+48	a	a	ADP	sps00	_	50	case	50:case	MWE=al_frente_de|MWEPOS=ADP
+49	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	50	det	50:det	_
+50	frente	frente	NOUN	_	_	45	obl	45:obl	_
+51	de	de	ADP	_	_	53	case	53:case	_
 52	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	53	det	53:det	Entity=(CESSCASTAA200002065003c58--2-gstype:gen,HomoDD
-53	tabla	tabla	NOUN	ncfs000	Gender=Fem|Number=Sing	45	obl	45:obl	ArgTem=argM:loc|Entity=CESSCASTAA200002065003c58)CESSCASTAA200002065003c2)|SpaceAfter=No
+53	tabla	tabla	NOUN	ncfs000	Gender=Fem|Number=Sing	50	nmod	50:nmod	ArgTem=argM:loc|Entity=CESSCASTAA200002065003c58)CESSCASTAA200002065003c2)|SpaceAfter=No
 54	.	.	PUNCT	fp	PunctType=Peri	21	punct	21:punct	_
 
 # sent_id = CESS-CAST-AA-20000206-5003-s2

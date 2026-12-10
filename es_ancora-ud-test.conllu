@@ -49607,12 +49607,12 @@
 14	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	det	15:det	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP2000020235_dc3-person-1-CorefType:ident,gstype:spec)
 15	gestión	gestión	NOUN	ncfs000	Gender=Fem|Number=Sing	13	obj	13:obj	ArgTem=arg1:pat
 16-17	al	_	_	_	_	_	_	_	MWE=al_frente_de|MWEPOS=ADP
-16	a	a	ADP	sps00	ExtPos=ADP	21	case	21:case	MWE=al_frente_de|MWEPOS=ADP
-17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	fixed	16:fixed	_
-18	frente	frente	NOUN	_	_	16	fixed	16:fixed	_
-19	de	de	ADP	_	_	16	fixed	16:fixed	_
+16	a	a	ADP	sps00	_	18	case	18:case	MWE=al_frente_de|MWEPOS=ADP
+17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	_
+18	frente	frente	NOUN	_	_	15	nmod	15:nmod	_
+19	de	de	ADP	_	_	21	case	21:case	_
 20	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	21:det	Entity=(CESSCASTP2000020235_dc6-organization-2-gstype:spec
-21	Fuerzas	Fuerzas	PROPN	np00000	_	15	nmod	15:nmod	ArgTem=arg1:pat|MWE=Fuerzas_Armadas|MWEPOS=PROPN
+21	Fuerzas	Fuerzas	PROPN	np00000	_	18	nmod	18:nmod	ArgTem=arg1:pat|MWE=Fuerzas_Armadas|MWEPOS=PROPN
 22	Armadas	Armadas	PROPN	_	_	21	flat	21:flat	Entity=CESSCASTP2000020235_dc6)NOCOREF:Gen)|SpaceAfter=No
 23	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
