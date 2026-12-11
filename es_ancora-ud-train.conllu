@@ -381027,23 +381027,23 @@
 # sent_id = CESS-CAST-P-19991202-20-s12B
 # text = No se puede estar 53 años al pie del cañón sin el apoyo, la comprensión y el afecto de los tuyos, y sin compartir momentos buenos pero también malos".
 # orig_file_sentence 103#59
-1	No	no	ADV	rn	Polarity=Neg	7	advmod	7:advmod	_
-2	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	7:expl:pv	_
-3	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	7:aux	_
-4	estar	estar	AUX	vmn0000	VerbForm=Inf	7	cop	7:cop	_
+1	No	no	ADV	rn	Polarity=Neg	9	advmod	9:advmod	_
+2	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	9	expl:pv	9:expl:pv	_
+3	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
+4	estar	estar	AUX	vmn0000	VerbForm=Inf	9	cop	9:cop	_
 5	53	53	NUM	dn0000	NumForm=Digit|NumType=Card	6	nummod	6:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-6	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	7	obl	7:obl	ArgTem=argM:adv|Entity=NOCOREF:Spec.number)
+6	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	9	obl	9:obl	ArgTem=argM:adv|Entity=NOCOREF:Spec.number)
 7-8	al	_	_	_	_	_	_	_	MWE=al_pie_del_cañón|MWEPOS=ADV
-7	a	a	ADP	rg	_	0	root	0:root	ArgTem=arg2:atr|MWE=al_pie_del_cañón|MWEPOS=ADV
-8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	fixed	7:fixed	_
-9	pie	pie	NOUN	_	_	7	fixed	7:fixed	_
+7	a	a	ADP	sps00	_	9	case	9:case	ArgTem=arg2:atr|MWE=al_pie_del_cañón|MWEPOS=ADV
+8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
+9	pie	pie	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	_
 10-11	del	_	_	_	_	_	_	_	_
-10	de	de	ADP	_	_	7	case	7:case	_
-11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	_
-12	cañón	cañón	NOUN	_	_	7	fixed	7:fixed	_
+10	de	de	ADP	sps00	_	12	case	12:case	_
+11	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	_
+12	cañón	cañón	NOUN	ncms000	Gender=Masc|Number=Sing	9	nmod	9:nmod	_
 13	sin	sin	ADP	sps00	_	15	case	15:case	_
 14	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-15	apoyo	apoyo	NOUN	ncms000	Gender=Masc|Number=Sing	7	obl	7:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
+15	apoyo	apoyo	NOUN	ncms000	Gender=Masc|Number=Sing	9	obl	9:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 18	comprensión	comprensión	NOUN	ncfs000	Gender=Fem|Number=Sing	15	appos	15:appos	Entity=NOCOREF:Gen)
@@ -381062,8 +381062,8 @@
 31	pero	pero	CCONJ	cc	_	33	cc	33:cc	_
 32	también	también	ADV	rg	_	33	advmod	33:advmod	_
 33	malos	mal	ADJ	aq0mp0	Gender=Masc|Number=Plur	30	conj	30:conj	Entity=NOCOREF:Gen)|SpaceAfter=No
-34	"	"	PUNCT	fe	PunctType=Quot	7	punct	7:punct	SpaceAfter=No
-35	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_
+34	"	"	PUNCT	fe	PunctType=Quot	9	punct	9:punct	SpaceAfter=No
+35	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
 # sent_id = CESS-CAST-P-19991202-20-s13
 # text = Los pretendientes impacientes hacen cola: Artur Mas se encuentra "bien situado", y Josep Antoni Duran Lleida dice modestamente: "No estoy en mala posición".
