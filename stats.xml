@@ -22,10 +22,10 @@
     <tag name="CCONJ">14914</tag><!-- y, pero, o, e, ni, sino, i, u, bien, ó -->
     <tag name="DET">84468</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">178</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
-    <tag name="NOUN">99617</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
+    <tag name="NOUN">99616</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
     <tag name="NUM">10091</tag><!-- dos, ciento, tres, cinco, cuatro, 1999, ambos, seis, 20, 2000 -->
     <tag name="PART">2</tag><!-- nicht, to -->
-    <tag name="PRON">25204</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
+    <tag name="PRON">25205</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
     <tag name="PROPN">41278</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
     <tag name="PUNCT">65624</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
     <tag name="SCONJ">12690</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
@@ -47,20 +47,20 @@
     <feat name="Degree" value="Abs" upos="ADJ,DET,PRON">52</feat><!-- muchísimos, importantísimo, mismísimo, altísimo, dificilísimo, importantísima, muchísimas, rapidísimo, altísima, anticuadísimo -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
     <feat name="Degree" value="Sup" upos="ADJ">174</feat><!-- máximo, máxima, mínimo, máximos, mínimas, mínima, mínimos, pésimo, máximas, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">922</feat><!-- a, junto, respecto, en, pese, por, además, gracias, debido, de -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1580</feat><!-- en, por, de, a, no, sobre, más, un, ni, tal -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">921</feat><!-- a, junto, respecto, en, pese, por, además, gracias, debido, de -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1576</feat><!-- en, por, de, a, no, sobre, más, un, ni, tal -->
     <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">314</feat><!-- así, sino, no, es, además, o, junto, esto, más, Cuanto -->
     <feat name="ExtPos" value="PROPN" upos="VERB">2</feat><!-- Save, Speed -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">728</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">727</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,AUX,CCONJ,DET,INTJ,NOUN,NUM,PART,PROPN,PUNCT,VERB,X">308</feat><!-- the, de, Baix, les, els, Times, a, le, New, York -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">85927</feat><!-- la, las, una, esta, vez, parte, pesetas, primera, política, esa -->
-    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118650</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
+    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118654</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
     <feat name="Mood" value="Cnd" upos="AUX,VERB">841</feat><!-- sería, podría, habría, debería, podrían, deberían, tendría, estaría, haría, habrían -->
     <feat name="Mood" value="Imp" upos="AUX,VERB">87</feat><!-- mira, vea, digamos, esperemos, hagamos, haz, imaginen, He, Supongamos, lea -->
     <feat name="Mood" value="Ind" upos="AUX,VERB">39231</feat><!-- es, ha, han, fue, está, tiene, son, dijo, había, hay -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">3120</feat><!-- sea, pese, haya, hubiera, pueda, fuera, puedan, sean, tenga, esté -->
     <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">72697</feat><!-- los, las, sus, dos, años, han, millones, son, tres, nos -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202906</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">202910</feat><!-- el, la, un, una, su, es, ha, lo, le, este -->
     <feat name="Number[psor]" value="Plur" upos="DET,PRON">263</feat><!-- nuestra, nuestro, nuestros, nuestras, vuestra, vuestras -->
     <feat name="Number[psor]" value="Sing" upos="DET,PRON">249</feat><!-- mi, mis, tu, mío, mía, tus, tuya, tuyo -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM,SYM">6415</feat><!-- 1999, 20, 30, 2000, 10, 15, 12, 1998, 2, 25 -->
@@ -82,7 +82,7 @@
     <feat name="PronType" value="Exc" upos="DET,PRON">13</feat><!-- qué -->
     <feat name="PronType" value="Ind" upos="DET,PRON">3806</feat><!-- otros, uno, otro, algunos, otra, otras, una, muchos, algo, unos -->
     <feat name="PronType" value="Int" upos="ADV,DET,PRON">480</feat><!-- qué, cómo, quién, cuál, dónde, cuándo, cuáles, cuánto, cuántos, quiénes -->
-    <feat name="PronType" value="Neg" upos="DET,PRON">539</feat><!-- nada, nadie, ningún, ninguna, ninguno -->
+    <feat name="PronType" value="Neg" upos="DET,PRON">540</feat><!-- nada, nadie, ningún, ninguna, ninguno -->
     <feat name="PronType" value="Prs" upos="DET,PRON">17775</feat><!-- se, su, lo, sus, le, me, nos, la, les, él -->
     <feat name="PronType" value="Rel" upos="ADV,DET,PRON">9778</feat><!-- que, donde, quien, cuando, quienes, cual, cuanto, cuyo, cuya, cuales -->
     <feat name="PronType" value="Tot" upos="DET,PRON">1564</feat><!-- todo, todos, cada, todas, toda -->
@@ -112,15 +112,15 @@
   </feats>
   <!-- Statistics of universal dependency relations. -->
   <deps unique="43">
-    <dep name="acl">2897</dep>
+    <dep name="acl">2898</dep>
     <dep name="acl:relcl">7875</dep>
     <dep name="advcl">9228</dep>
-    <dep name="advmod">18543</dep>
+    <dep name="advmod">18539</dep>
     <dep name="amod">29610</dep>
     <dep name="appos">7530</dep>
     <dep name="aux">6339</dep>
     <dep name="aux:pass">922</dep>
-    <dep name="case">78577</dep>
+    <dep name="case">78584</dep>
     <dep name="cc">14976</dep>
     <dep name="ccomp">6084</dep>
     <dep name="compound">1442</dep>
@@ -129,24 +129,24 @@
     <dep name="csubj">1165</dep>
     <dep name="csubj:pass">5</dep>
     <dep name="dep">264</dep>
-    <dep name="det">84495</dep>
+    <dep name="det">84498</dep>
     <dep name="discourse">7</dep>
     <dep name="dislocated">103</dep>
     <dep name="expl">300</dep>
     <dep name="expl:impers">365</dep>
     <dep name="expl:pass">2233</dep>
     <dep name="expl:pv">3215</dep>
-    <dep name="fixed">4082</dep>
-    <dep name="flat">14239</dep>
+    <dep name="fixed">4068</dep>
+    <dep name="flat">14238</dep>
     <dep name="list">21</dep>
     <dep name="mark">20069</dep>
-    <dep name="nmod">40796</dep>
+    <dep name="nmod">40799</dep>
     <dep name="nsubj">29238</dep>
     <dep name="nsubj:outer">14</dep>
     <dep name="nsubj:pass">750</dep>
     <dep name="nummod">6045</dep>
     <dep name="obj">23999</dep>
-    <dep name="obl">24801</dep>
+    <dep name="obl">24806</dep>
     <dep name="obl:agent">1287</dep>
     <dep name="obl:arg">7797</dep>
     <dep name="orphan">1</dep>
