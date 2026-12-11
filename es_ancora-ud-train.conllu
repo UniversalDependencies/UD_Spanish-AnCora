@@ -308103,10 +308103,10 @@
 # sent_id = CESS-CAST-AA-20001127-21609-s11B
 # text = Por un lado, la delegación comunitaria en La Haya la semana pasada apoyó abstenerse en emplear instalaciones nucleares para reducir emisiones de dióxido de carbono, mientras que al mismo tiempo se permite a la comisaria Loyola de Palacio que abuse de su poder para promocionar la industria nuclear ", según los parlamentarios verdes.
 # orig_file_sentence 055#73
-1	Por	por	ADP	rg	ExtPos=ADV	14	advmod	14:advmod	ArgTem=argM:adv|MWE=Por_un_lado|MWEPOS=ADV
-2	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	lado	lado	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	Por	por	ADP	sps00	_	3	case	3:case	ArgTem=argM:adv|MWE=Por_un_lado|MWEPOS=ADV
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	3:det	_
+3	lado	lado	NOUN	ncms000	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTAA2000112721609c13-organization-2-CorefType:ident,gstype:spec
 6	delegación	delegación	NOUN	ncfs000	Gender=Fem|Number=Sing	14	nsubj	14:nsubj	ArgTem=arg0:agt
 7	comunitaria	comunitario	ADJ	aq0fs0	Gender=Fem|Number=Sing	6	amod	6:amod	ArgTem=arg0:agt
@@ -528929,15 +528929,15 @@
 38	pensión	pensión	NOUN	ncfs000	Gender=Fem|Number=Sing	31	obl	31:obl	ArgTem=argM:loc
 39	justo	justo	ADV	rg	_	38	advmod	38:advmod	_
 40-41	al	_	_	_	_	_	_	_	MWE=al_lado_del|MWEPOS=ADP
-40	a	a	ADP	spcms	ExtPos=ADP	39	case	39:case	MWE=al_lado_del|MWEPOS=ADP
-41	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	fixed	40:fixed	_
-42	lado	lado	NOUN	_	_	40	fixed	40:fixed	_
+40	a	a	ADP	spcms	_	42	case	42:case	MWE=al_lado_del|MWEPOS=ADP
+41	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	42	det	42:det	_
+42	lado	lado	NOUN	ncms000	_	39	obl	39:obl	_
 43-44	del	_	_	_	_	_	_	_	_
-43	de	de	ADP	_	_	40	fixed	40:fixed	_
-44	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	_
-45	Arc	Arc	PROPN	np00000	_	39	nmod	39:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Arc_de_Triomf|MWEPOS=PROPN
-46	de	de	ADP	_	_	47	case	47:case	_
-47	Triomf	Triomf	PROPN	_	_	45	flat	45:flat	Entity=NOCOREF:Spec.location)NOCOREF:Gen)|SpaceAfter=No
+43	de	de	ADP	sps00	_	45	case	45:case	_
+44	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	45:det	_
+45	Arc	Arc	PROPN	np00000	_	42	nmod	42:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Arc_de_Triomf|MWEPOS=PROPN
+46	de	de	ADP	sps00	_	47	case	47:case	_
+47	Triomf	Triomf	PROPN	np00000	_	45	nmod	45:nmod	Entity=NOCOREF:Spec.location)NOCOREF:Gen)|SpaceAfter=No
 48	"	"	PUNCT	fe	PunctType=Quot	38	punct	38:punct	SpaceAfter=No
 49	,	,	PUNCT	fc	PunctType=Comm	51	punct	51:punct	_
 50	y	y	CCONJ	cc	_	51	cc	51:cc	_
