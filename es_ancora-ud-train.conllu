@@ -310452,7 +310452,7 @@
 8	bienes	bien	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	2:nmod	_
 9	de	de	ADP	sps00	_	10	case	10:case	_
 10	equipo	equipo	NOUN	ncms000	Gender=Masc|Number=Sing	8	nmod	8:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)
-11	subieron	subir	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	26	parataxis	26:parataxis	_
+11	subieron	subir	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 12	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 13	0,1	0,1	NUM	zp	NumForm=Digit|NumType=Card	11	obj	11:obj	ArgTem=arg2:ext|MWE=0,1_por_ciento|MWEPOS=NUM
 14	por	por	ADP	_	_	15	case	15:case	_
@@ -310466,18 +310466,18 @@
 22	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	20	nmod	20:nmod	_
 23	interanual	interanual	ADJ	aq0cs0	Number=Sing	20	amod	20:amod	SpaceAfter=No
 24	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	20	punct	20:punct	Entity=NOCOREF:Spec.number)|SpaceAfter=No
-25	,	,	PUNCT	fc	PunctType=Comm	11	punct	11:punct	_
+25	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 26-27	al	_	_	_	_	_	_	_	MWE=al_igual_que|MWEPOS=CCONJ
-26	a	a	ADP	cc	_	0	root	0:root	MWE=al_igual_que|MWEPOS=CCONJ
-27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	fixed	26:fixed	_
-28	igual	igual	ADJ	_	_	26	fixed	26:fixed	_
+26	a	a	ADP	sps00	ExtPos=ADP	30	case	30:case	MWE=al_igual_que|MWEPOS=CCONJ
+27	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	fixed	26:fixed	_
+28	igual	igual	ADJ	aq0cs0	Number=Sing	26	fixed	26:fixed	_
 29	que	que	SCONJ	cs	_	26	fixed	26:fixed	_
-30	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	26	obl	26:obl	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
-31	de	de	ADP	sps00	_	30	case	30:case	_
+30	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	obl	11:obl	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
+31	de	de	ADP	sps00	_	33	case	33:case	_
 32	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	33:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-33	industria	industria	NOUN	ncfs000	Gender=Fem|Number=Sing	30	parataxis	30:parataxis	_
+33	industria	industria	NOUN	ncfs000	Gender=Fem|Number=Sing	30	nmod	30:nmod	_
 34	automovilística	automovilístico	ADJ	aq0fs0	Gender=Fem|Number=Sing	33	amod	33:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
-35	.	.	PUNCT	fp	PunctType=Peri	26	punct	26:punct	_
+35	.	.	PUNCT	fp	PunctType=Peri	11	punct	11:punct	_
 
 # global.Entity = eid-etype-head-other
 # newdoc id = CESS-CAST-AA-20001205-3800
