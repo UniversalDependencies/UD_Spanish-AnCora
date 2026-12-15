@@ -1442,7 +1442,7 @@
 1	LA	el	DET	np0000a	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	ArgTem=arg2:loc|Entity=(NOCOREF:Spec.other-other-2-gstype:spec|MWE=LA_GACETA_DE_LOS_NEGOCIOS|MWEPOS=PROPN
 2	GACETA	GACETA	PROPN	_	_	6	nsubj	6:nsubj	_
 3	DE	DE	ADP	sps00	_	5	case	5:case	_
-4	LOS	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
+4	LOS	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	NEGOCIOS	NEGOCIOS	PROPN	_	_	1	flat	1:flat	Entity=NOCOREF:Spec.other)
 6	señala	señalar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 7	en	en	ADP	sps00	_	8	case	8:case	_
@@ -2145,7 +2145,7 @@
 44	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	45:det	_
 45	Mercado	Mercado	PROPN	_	_	42	flat	42:flat	_
 46	de	de	ADP	sps00	_	48	case	48:case	_
-47	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	48	det	48:det	_
+47	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	48	det	48:det	_
 48	Telecomunicaciones	Telecomunicaciones	PROPN	_	_	42	flat	42:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 49	,	,	PUNCT	fc	PunctType=Comm	50	punct	50:punct	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 50	José	José	PROPN	np0000p	_	39	appos	39:appos	MWE=José_María_Vázquez_Quintana|MWEPOS=PROPN
@@ -2282,7 +2282,7 @@
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	Mercado	Mercado	PROPN	_	_	5	flat	5:flat	_
 9	de	de	ADP	sps00	_	11	case	11:case	_
-10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	11:det	_
+10	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	11:det	_
 11	Telecomunicaciones	Telecomunicaciones	PROPN	_	_	5	flat	5:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.person)
 12	mostró	mostrar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 13	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	det	14:det	ArgTem=arg0:cau
@@ -6140,7 +6140,7 @@
 15	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
 16	Programa	Programa	PROPN	np0000o	_	12	nmod	12:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Programa_de_las_Naciones_Unidas_para_la_Observación_Electoral|MWEPOS=PROPN
 17	de	de	ADP	sps00	_	19	case	19:case	_
-18	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	_
+18	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	_
 19	Naciones	Naciones	PROPN	_	_	16	flat	16:flat	_
 20	Unidas	Unidas	PROPN	_	_	19	flat	19:flat	_
 21	para	para	ADP	sps00	_	23	case	23:case	_
@@ -31993,7 +31993,7 @@
 32	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	33	det	33:det	_
 33	Palacio	Palacio	PROPN	np0000l	_	25	conj	25:conj	MWE=Palacio_de_las_Dueñas|MWEPOS=PROPN
 34	de	de	ADP	sps00	_	36	case	36:case	_
-35	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	_
+35	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	_
 36	Dueñas	Dueñas	PROPN	_	_	33	flat	33:flat	_
 37	o	o	CCONJ	cc	_	40	cc	40:cc	_
 38	en	en	ADP	sps00	_	40	case	40:case	_
@@ -38600,7 +38600,7 @@
 10	mar	mar	PROPN	_	_	9	flat	9:flat	_
 11	de	de	ADP	sps00	_	12	case	12:case	_
 12	todos	todos	PROPN	_	_	9	flat	9:flat	_
-13	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	14:det	_
+13	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	14:det	_
 14	veranos	veranos	PROPN	_	_	9	flat	9:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 15	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
@@ -66718,7 +66718,7 @@
 37	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	38:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 38	Ciencia	Ciencia	PROPN	np0000a	_	32	conj	32:conj	MWE=Ciencia_de_los_Materiales|MWEPOS=PROPN
 39	de	de	ADP	sps00	_	41	case	41:case	_
-40	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	41	det	41:det	_
+40	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	41	det	41:det	_
 41	Materiales	Materiales	PROPN	_	_	38	flat	38:flat	Entity=NOCOREF:Spec.other)
 42	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	43	punct	43:punct	SpaceAfter=No
 43-44	véase	_	_	_	_	_	_	_	_
@@ -76337,7 +76337,7 @@
 40	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 41	Ensayo	Ensayo	PROPN	np0000a	_	49	nsubj	49:nsubj	ArgTem=arg0:agt|MWE=Ensayo_sobre_las_magnitudes_negativas|MWEPOS=PROPN
 42	sobre	sobre	ADP	sps00	_	44	case	44:case	_
-43	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	44	det	44:det	_
+43	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	44	det	44:det	_
 44	magnitudes	magnitudes	PROPN	_	_	41	flat	41:flat	_
 45	negativas	negativas	PROPN	_	_	44	flat	44:flat	_
 46	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	47	punct	47:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec|SpaceAfter=No
@@ -76641,7 +76641,7 @@
 12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 13	Ensayo	Ensayo	PROPN	np0000a	_	19	nsubj	19:nsubj	ArgTem=arg0:agt|MWE=Ensayo_sobre_las_magnitudes_negativas|MWEPOS=PROPN
 14	sobre	sobre	ADP	sps00	_	16	case	16:case	_
-15	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	16	det	16:det	_
+15	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	16	det	16:det	_
 16	magnitudes	magnitudes	PROPN	_	_	13	flat	13:flat	_
 17	negativas	negativas	PROPN	_	_	16	flat	16:flat	Entity=NOCOREF:Spec.other)
 18	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	19	aux	19:aux	_
@@ -77271,7 +77271,7 @@
 9	El	el	DET	np0000a	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	ArgTem=argM:loc|Entity=(NOCOREF:Spec.other-other-2-gstype:spec|MWE=El_conflicto_de_las_facultades|MWEPOS=PROPN
 10	conflicto	conflicto	PROPN	_	_	6	obl	6:obl	_
 11	de	de	ADP	sps00	_	13	case	13:case	_
-12	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	13:det	_
+12	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	13:det	_
 13	facultades	facultades	PROPN	_	_	9	flat	9:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 15	que	que	SCONJ	cs	_	18	mark	18:mark	_
@@ -79275,7 +79275,7 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 2	Marcha	Marcha	PROPN	np0000a	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|MWE=Marcha_de_los_Supervivientes|MWEPOS=PROPN
 3	de	de	ADP	sps00	_	5	case	5:case	_
-4	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
+4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	Supervivientes	Supervivientes	PROPN	_	_	2	flat	2:flat	Entity=NOCOREF:Spec.other)
 6	volvió	volver	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 7	sobre	sobre	ADP	sps00	_	9	case	9:case	_
@@ -79444,7 +79444,7 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 2	Marcha	Marcha	PROPN	np0000a	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|MWE=Marcha_de_los_Supervivientes|MWEPOS=PROPN
 3	de	de	ADP	sps00	_	5	case	5:case	_
-4	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
+4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	Supervivientes	Supervivientes	PROPN	_	_	2	flat	2:flat	Entity=NOCOREF:Spec.other)
 6	cumple	cumplir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 7	desde	desde	ADP	sps00	_	8	mark	8:mark	_
@@ -83873,7 +83873,7 @@
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	Congreso	Congreso	PROPN	np0000o	_	5	obl	5:obl	ArgTem=arg4:des|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 9	de	de	ADP	sps00	_	11	case	11:case	_
-10	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
+10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
 11	Diputados	Diputados	PROPN	_	_	8	flat	8:flat	Entity=NOCOREF:Spec.organization)
 12	tras	tras	ADP	sps00	_	15	case	15:case	_
 13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
@@ -94267,7 +94267,7 @@
 8	can	can	PROPN	np0000a	_	6	flat	6:flat	MWE=can_Cerbero_de_las_tres_cabezas|MWEPOS=PROPN
 9	Cerbero	Cerbero	PROPN	_	_	8	flat	8:flat	_
 10	de	de	ADP	sps00	_	12	case	12:case	_
-11	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	12:det	_
+11	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	12:det	_
 12	tres	tres	NUM	_	NumForm=Word|NumType=Card	8	nummod	8:nummod	_
 13	cabezas	cabezas	PROPN	_	_	8	flat	8:flat	SpaceAfter=No
 14	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	8	punct	8:punct	Entity=NOCOREF:Spec.other)NOCOREF:Spec.location)
@@ -100297,7 +100297,7 @@
 21	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	Entity=(CESSCASTA2000011710664c9-organization-2-CorefType:ident,gstype:spec
 22	Congreso	Congreso	PROPN	np0000o	_	17	obl	17:obl	ArgTem=argM:loc|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 23	de	de	ADP	sps00	_	25	case	25:case	_
-24	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
+24	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
 25	Diputados	Diputados	PROPN	_	_	22	flat	22:flat	Entity=CESSCASTA2000011710664c9)
 26	por	por	ADP	sps00	_	27	case	27:case	_
 27	Pedro	Pedro	PROPN	np0000p	_	17	obl:agent	17:obl:agent	ArgTem=arg0:agt|Entity=(CESSCASTA2000011710664c1-person-1-CorefType:ident,gstype:spec|MWE=Pedro_Antonio_Ríos|MWEPOS=PROPN
@@ -101953,7 +101953,7 @@
 16	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	17	punct	17:punct	Entity=(CESSCASTA2000011912547c22-organization-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 17	Instituciones	Instituciones	PROPN	np0000o	_	15	flat	15:flat	MWE=Instituciones_por_las_Energías_Renovables_de_Andalucía|MWEPOS=PROPN
 18	por	por	ADP	sps00	_	20	case	20:case	_
-19	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	20:det	_
+19	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	20:det	_
 20	Energías	Energías	PROPN	_	_	17	flat	17:flat	_
 21	Renovables	Renovables	PROPN	_	_	20	flat	20:flat	_
 22	de	de	ADP	sps00	_	23	case	23:case	_
@@ -103281,7 +103281,7 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTA2000012114498c1-organization-2-gstype:spec
 2	Organización	Organización	PROPN	np0000o	_	16	nsubj	16:nsubj	ArgTem=arg0:agt|MWE=Organización_de_las_Naciones_Unidas_para_la_Agricultura_y_la_Alimentación|MWEPOS=PROPN
 3	de	de	ADP	sps00	_	5	case	5:case	_
-4	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
+4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
 5	Naciones	Naciones	PROPN	_	_	2	flat	2:flat	_
 6	Unidas	Unidas	PROPN	_	_	5	flat	5:flat	_
 7	para	para	ADP	sps00	_	9	case	9:case	_
@@ -121511,7 +121511,7 @@
 31	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	32:det	_
 32	Congreso	Congreso	PROPN	np0000o	_	29	nmod	29:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 33	de	de	ADP	sps00	_	35	case	35:case	_
-34	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	35	det	35:det	_
+34	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	35	det	35:det	_
 35	Diputados	Diputados	PROPN	_	_	32	flat	32:flat	Entity=NOCOREF:Spec.organization)
 36	encabezada	encabezado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	29	amod	29:amod	_
 37	por	por	ADP	sps00	_	38	case	38:case	_
@@ -121583,7 +121583,7 @@
 13	San	santo	ADJ	aq0ms0	Gender=Masc|Number=Sing	14	amod	14:amod	Entity=(CESSCASTA2000031310084c17-place-2-gstype:spec|MWE=San_Sebastián_de_los_Reyes|MWEPOS=PROPN
 14	Sebastián	Sebastián	PROPN	_	_	10	nmod	10:nmod	_
 15	de	de	ADP	sps00	_	17	case	17:case	_
-16	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
+16	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
 17	Reyes	Reyes	PROPN	_	_	14	flat	14:flat	_
 18	donde	donde	ADV	pr000000	PronType=Rel	19	advmod	19:advmod	ArgTem=argM:loc|Entity=(CESSCASTA2000031310084c17-place-1-CorefType:ident,gstype:spec)
 18.1	_	_	PRON	p	_	_	_	19:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000031310084c1-organization-1-CorefType:ident,gstype:spec)
@@ -123783,7 +123783,7 @@
 28	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	29:det	Entity=(CESSCASTA2000031814944c2-organization-2-gstype:spec
 29	Asociación	Asociación	PROPN	np0000o	_	26	obl:agent	26:obl:agent	ArgTem=arg0:agt|MWE=Asociación_de_los_Países_Productores_de_Café|MWEPOS=PROPN
 30	de	de	ADP	sps00	_	32	case	32:case	_
-31	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	32	det	32:det	_
+31	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	32	det	32:det	_
 32	Países	Países	PROPN	_	_	29	flat	29:flat	_
 33	Productores	Productores	PROPN	_	_	32	flat	32:flat	_
 34	de	de	ADP	sps00	_	35	case	35:case	_
@@ -124289,7 +124289,7 @@
 26	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_
 27	Consejo	Consejo	PROPN	np0000o	_	24	nmod	24:nmod	Entity=(CESSCASTA2000031814944c21-organization-1-gstype:spec|MWE=Consejo_de_los_Exportadores_de_Café_Verde_de_Brasil|MWEPOS=PROPN
 28	de	de	ADP	sps00	_	30	case	30:case	_
-29	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	30	det	30:det	_
+29	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	30	det	30:det	_
 30	Exportadores	Exportadores	PROPN	_	_	27	flat	27:flat	_
 31	de	de	ADP	sps00	_	32	case	32:case	_
 32	Café	Café	PROPN	_	_	27	flat	27:flat	_
@@ -126462,7 +126462,7 @@
 47	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	Entity=(CESSCASTA2000032016572c16-organization-2-gstype:spec
 48	Programa	Programa	PROPN	np0000o	_	23	conj	23:conj	MWE=Programa_de_las_Naciones_Unidas_para_el_Desarrollo|MWEPOS=PROPN
 49	de	de	ADP	sps00	_	51	case	51:case	_
-50	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	51	det	51:det	_
+50	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	51	det	51:det	_
 51	Naciones	Naciones	PROPN	_	_	48	flat	48:flat	_
 52	Unidas	Unidas	PROPN	_	_	51	flat	51:flat	_
 53	para	para	ADP	sps00	_	55	case	55:case	_
@@ -144232,7 +144232,7 @@
 11	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTA2000061512746c4-organization-2-gstype:spec
 12	Unión	Unión	PROPN	np0000o	_	9	obl	9:obl	ArgTem=arg1:tem|MWE=Unión_Deportiva_Las_Palmas|MWEPOS=PROPN
 13	Deportiva	Deportiva	PROPN	_	_	12	flat	12:flat	_
-14	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
+14	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
 15	Palmas	Palmas	PROPN	_	_	12	flat	12:flat	Entity=CESSCASTA2000061512746c4)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 17	recién	recién	ADV	rg	_	18	advmod	18:advmod	ArgTem=argM:adv
@@ -144422,7 +144422,7 @@
 11	de	de	ADP	sps00	_	13	case	13:case	_
 12	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	Entity=(CESSCASTA2000061512746c4-organization-2-CorefType:ident,gstype:spec
 13	U.D.	U.D.	PROPN	np0000o	_	10	nmod	10:nmod	MWE=U.D._Las_Palmas|MWEPOS=PROPN
-14	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
+14	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
 15	Palmas	Palmas	PROPN	_	_	13	flat	13:flat	Entity=CESSCASTA2000061512746c4)CESSCASTA2000061512746c1)NOCOREF:Gen)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	Entity=CESSCASTA2000061512746c2)
 17	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	18	expl:pv	18:expl:pv	_
@@ -149926,7 +149926,7 @@
 11	de	de	ADP	sps00	_	12	case	12:case	_
 12	Descolonización	Descolonización	PROPN	_	_	10	flat	10:flat	_
 13	de	de	ADP	sps00	_	15	case	15:case	_
-14	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
+14	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
 15	Naciones	Naciones	PROPN	_	_	10	flat	10:flat	_
 16	Unidas	Unidas	PROPN	_	_	15	flat	15:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
@@ -167087,7 +167087,7 @@
 24	Comisión	Comisión	PROPN	np0000o	_	10	conj	10:conj	MWE=Comisión_Económica_de_las_Naciones_Unidas_para_América_Latina_y_el_Caribe|MWEPOS=PROPN
 25	Económica	económico	ADJ	aq0fs0	Gender=Fem|Number=Sing	24	amod	24:amod	_
 26	de	de	ADP	sps00	_	28	case	28:case	_
-27	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	28:det	_
+27	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	28:det	_
 28	Naciones	Naciones	PROPN	_	_	24	flat	24:flat	_
 29	Unidas	Unidas	PROPN	_	_	24	flat	24:flat	_
 30	para	para	ADP	sps00	_	31	case	31:case	_
@@ -175348,7 +175348,7 @@
 8	Comité	Comité	PROPN	np0000o	_	4	nmod	4:nmod	Entity=(CESSCASTA2000102217472c12-organization-1-gstype:spec|MWE=Comité_Organizador_de_los_Juegos_Paralímpicos_de_Sydney|MWEPOS=PROPN
 9	Organizador	Organizador	PROPN	_	_	8	flat	8:flat	_
 10	de	de	ADP	sps00	_	12	case	12:case	_
-11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
+11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
 12	Juegos	Juegos	PROPN	_	_	8	flat	8:flat	_
 13	Paralímpicos	Paralímpicos	PROPN	_	_	8	flat	8:flat	_
 14	de	de	ADP	sps00	_	15	case	15:case	_
@@ -176196,7 +176196,7 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTA2000102217992c10-organization-2-gstype:spec
 2	Unión	Unión	PROPN	np0000o	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|MWE=Unión_Deportiva_Las_Palmas|MWEPOS=PROPN
 3	Deportiva	Deportiva	PROPN	_	_	2	flat	2:flat	_
-4	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
+4	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
 5	Palmas	Palmas	PROPN	_	_	2	flat	2:flat	Entity=CESSCASTA2000102217992c10)
 6	logró	lograr	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 7	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--3-gstype:gen
@@ -178157,7 +178157,7 @@
 9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	_
 10	Desarrollo	Desarrollo	PROPN	_	_	7	flat	7:flat	_
 11	de	de	ADP	sps00	_	13	case	13:case	_
-12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
+12	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
 13	Pueblos	Pueblos	PROPN	_	_	7	nmod	7:nmod	_
 14	Indígenas	Indígenas	PROPN	_	_	13	flat	13:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.other)|SpaceAfter=No
 15	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
@@ -178321,7 +178321,7 @@
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTA2000111410150c22-organization-2-gstype:spec
 9	Grupo	Grupo	PROPN	np0000o	_	6	nmod	6:nmod	ArgTem=arg0:agt|MWE=Grupo_de_los_Tres|MWEPOS=PROPN
 10	de	de	ADP	sps00	_	12	case	12:case	_
-11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
+11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
 12	Tres	Tres	NUM	_	NumForm=Word|NumType=Card	9	nummod	9:nummod	_
 13	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	14	punct	14:punct	Entity=(CESSCASTA2000111410150c22-organization-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 14	G-3	g-3	PROPN	np00000	_	9	appos	9:appos	SpaceAfter=No
@@ -179634,7 +179634,7 @@
 36	de	de	ADP	sps00	_	37	case	37:case	_
 37	Seguimiento	Seguimiento	PROPN	_	_	35	flat	35:flat	_
 38	de	de	ADP	sps00	_	40	case	40:case	_
-39	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
+39	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
 40	Actuaciones	Actuaciones	PROPN	_	_	35	flat	35:flat	_
 41	Relacionadas	Relacionadas	PROPN	_	_	40	flat	40:flat	_
 42	con	con	ADP	sps00	_	44	case	44:case	_
@@ -179651,7 +179651,7 @@
 52	de	de	ADP	sps00	_	53	case	53:case	_
 53	Justicia	Justicia	PROPN	_	_	51	flat	51:flat	_
 54	de	de	ADP	sps00	_	56	case	56:case	_
-55	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	56	det	56:det	_
+55	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	56	det	56:det	_
 56	Comunidades	Comunidades	PROPN	_	_	51	flat	51:flat	_
 57	Europeas	Europeas	PROPN	_	_	56	flat	56:flat	Entity=NOCOREF:Spec.organization)NOCOREF:Spec.organization)CESSCASTA2000111410477c10)
 58	a	a	ADP	sps00	_	60	case	60:case	_
@@ -180439,7 +180439,7 @@
 25	de	de	ADP	sps00	_	26	case	26:case	_
 26	Prohibición	Prohibición	PROPN	_	_	23	flat	23:flat	_
 27	de	de	ADP	sps00	_	29	case	29:case	_
-28	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	29:det	_
+28	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	29:det	_
 29	Minas	Minas	PROPN	_	_	23	flat	23:flat	_
 30	Antipersonas	Antipersonas	PROPN	_	_	23	flat	23:flat	Entity=CESSCASTA2000111612812c11)
 31	y	y	CCONJ	cc	_	32	cc	32:cc	_
@@ -180467,7 +180467,7 @@
 9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	_
 10	Prohibición	Prohibición	PROPN	_	_	6	flat	6:flat	_
 11	de	de	ADP	sps00	_	13	case	13:case	_
-12	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	13:det	_
+12	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	13:det	_
 13	Minas	Minas	PROPN	_	_	6	flat	6:flat	_
 14	Antipersonas	Antipersonas	PROPN	_	_	6	flat	6:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	Entity=CESSCASTA2000111612812c1)
@@ -189664,7 +189664,7 @@
 21	"	"	PUNCT	fe	PunctType=Quot	22	punct	22:punct	Entity=(CESSCASTA2000122115989c8-other-2-gstype:spec|SpaceAfter=No
 22	Partido	Partido	PROPN	np0000a	_	18	nmod	18:nmod	MWE=Partido_de_las_Estrellas|MWEPOS=PROPN
 23	de	de	ADP	sps00	_	25	case	25:case	_
-24	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	25:det	_
+24	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	25:det	_
 25	Estrellas	Estrellas	PROPN	_	_	22	flat	22:flat	SpaceAfter=No
 26	"	"	PUNCT	fe	PunctType=Quot	22	punct	22:punct	Entity=CESSCASTA2000122115989c8)NOCOREF:Spec.other)CESSCASTA2000122115989c2)|SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
@@ -189872,7 +189872,7 @@
 47	"	"	PUNCT	fe	PunctType=Quot	48	punct	48:punct	Entity=(CESSCASTA2000122115989c8-other-2-CorefType:ident,gstype:spec|SpaceAfter=No
 48	Partido	Partido	PROPN	np0000a	_	44	nmod	44:nmod	MWE=Partido_de_las_Estrellas|MWEPOS=PROPN
 49	de	de	ADP	sps00	_	51	case	51:case	_
-50	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	51	det	51:det	_
+50	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	51	det	51:det	_
 51	Estrellas	Estrellas	PROPN	_	_	48	flat	48:flat	SpaceAfter=No
 52	"	"	PUNCT	fe	PunctType=Quot	48	punct	48:punct	Entity=CESSCASTA2000122115989c8)CESSCASTA2000122115989c9)|SpaceAfter=No
 53	.	.	PUNCT	fp	PunctType=Peri	14	punct	14:punct	_
@@ -189928,7 +189928,7 @@
 10	"	"	PUNCT	fe	PunctType=Quot	11	punct	11:punct	SpaceAfter=No
 11	Partido	Partido	PROPN	np0000a	_	7	obl:arg	7:obl:arg	ArgTem=arg1:tem|MWE=Partido_de_las_Estrellas|MWEPOS=PROPN
 12	de	de	ADP	sps00	_	14	case	14:case	_
-13	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	14:det	_
+13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	14:det	_
 14	Estrellas	Estrellas	PROPN	_	_	11	flat	11:flat	SpaceAfter=No
 15	"	"	PUNCT	fe	PunctType=Quot	11	punct	11:punct	Entity=CESSCASTA2000122115989c8)NOCOREF:Gen)
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -191823,7 +191823,7 @@
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA200001094636c1-organization-2-gstype:spec
 5	Asociación	Asociación	PROPN	np00000	_	2	nmod	2:nmod	MWE=Asociación_de_los_Jóvenes_Agricultores_Portugueses|MWEPOS=PROPN
 6	de	de	ADP	sps00	_	8	case	8:case	_
-7	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	8:det	_
+7	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	8:det	_
 8	Jóvenes	Jóvenes	PROPN	_	_	5	flat	5:flat	_
 9	Agricultores	Agricultores	PROPN	_	_	8	flat	8:flat	_
 10	Portugueses	Portugueses	PROPN	_	_	8	flat	8:flat	_
@@ -193123,7 +193123,7 @@
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
 5	Mercado	Mercado	PROPN	_	_	2	flat	2:flat	_
 6	de	de	ADP	sps00	_	8	case	8:case	_
-7	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	8:det	_
+7	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	8:det	_
 8	Telecomunicaciones	Telecomunicaciones	PROPN	_	_	2	flat	2:flat	Entity=CESSCASTAA200001148815c3)
 9	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux	10:aux	_
 10	otorgado	otorgar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	SpaceAfter=No
@@ -193188,7 +193188,7 @@
 19	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
 20	Mercado	Mercado	PROPN	_	_	17	flat	17:flat	_
 21	de	de	ADP	sps00	_	23	case	23:case	_
-22	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	23	det	23:det	_
+22	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	23	det	23:det	_
 23	Telecomunicaciones	Telecomunicaciones	PROPN	_	_	17	flat	17:flat	Entity=CESSCASTAA200001148815c3)
 24	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	26	obl:arg	26:obl:arg	ArgTem=arg2:ben|Entity=(CESSCASTAA200001148815c2-organization-1-CorefType:ident,gstype:spec)
 25	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	26	aux	26:aux	_
@@ -193400,7 +193400,7 @@
 42	Comunidad	Comunidad	PROPN	np00000	_	39	nmod	39:nmod	ArgTem=arg0:agt|MWE=Comunidad_Económica_de_los_Estados_de_Africa_Occidental|MWEPOS=PROPN
 43	Económica	económico	ADJ	aq0fs0	Gender=Fem|Number=Sing	42	amod	42:amod	_
 44	de	de	ADP	sps00	_	46	case	46:case	_
-45	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	46	det	46:det	_
+45	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	46	det	46:det	_
 46	Estados	Estados	PROPN	_	_	42	flat	42:flat	_
 47	de	de	ADP	sps00	_	48	case	48:case	_
 48	Africa	Africa	PROPN	_	_	42	flat	42:flat	_
@@ -194369,7 +194369,7 @@
 2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	Entity=(CESSCASTAA200001159462c12-organization-2-gstype:spec
 3	Misión	Misión	PROPN	np00000	_	20	obl	20:obl	MWE=Misión_de_las_Naciones_Unidas_para_Guatemala|MWEPOS=PROPN
 4	de	de	ADP	sps00	_	6	case	6:case	_
-5	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	6:det	_
+5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	6:det	_
 6	Naciones	Naciones	PROPN	_	_	3	flat	3:flat	_
 7	Unidas	Unidas	PROPN	_	_	6	flat	6:flat	_
 8	para	para	ADP	sps00	_	9	case	9:case	_
@@ -194664,7 +194664,7 @@
 25	Libre	Libre	ADJ	_	_	23	flat	23:flat	_
 26	Comercio	Comercio	PROPN	_	_	25	flat	25:flat	_
 27	de	de	ADP	sps00	_	29	case	29:case	_
-28	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	29:det	_
+28	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	29	det	29:det	_
 29	Américas	Américas	PROPN	_	_	25	flat	25:flat	_
 30	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	31	punct	31:punct	Entity=(CESSCASTAA200001159462c20-organization-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 31	ALCA	ALCA	PROPN	np00000	_	23	flat	23:flat	SpaceAfter=No
@@ -198062,7 +198062,7 @@
 29	a	a	ADP	spcms	_	31	case	31:case	_
 30	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	_
 31	Guaguas	Guaguas	PROPN	np00000	_	28	obj	28:obj	ArgTem=arg1:tem|Entity=(CESSCASTAA2000012820667c17-organization-1-CorefType:ident,gstype:spec|MWE=Guaguas_Las_Palmas|MWEPOS=PROPN
-32	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
+32	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
 33	Palmas	Palmas	PROPN	_	_	31	flat	31:flat	Entity=CESSCASTAA2000012820667c17)|SpaceAfter=No
 34	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	_
 35	Numancia	Numancia	PROPN	np00000	_	31	conj	31:conj	MWE=Numancia_de_Soria|MWEPOS=PROPN
@@ -198127,7 +198127,7 @@
 27	Huelva	Huelva	PROPN	_	_	25	flat	25:flat	_
 28	y	y	CCONJ	cc	_	29	cc	29:cc	_
 29	Guaguas	Guaguas	PROPN	np00000	_	14	conj	14:conj	MWE=Guaguas_Las_Palmas-Sant_Pere_y_Sant_Pau_de_Tarragona|MWEPOS=PROPN
-30	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	31	det	31:det	_
+30	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	31	det	31:det	_
 31	Palmas-Sant	Palmas-Sant	PROPN	_	_	29	flat	29:flat	_
 32	Pere	Pere	PROPN	_	_	31	flat	31:flat	_
 33	y	y	CCONJ	_	_	34	cc	34:cc	_
@@ -201242,7 +201242,7 @@
 28	de	de	ADP	sps00	_	29	case	29:case	_
 29	febrero	febrero	NOUN	_	_	26	compound	26:compound	_
 30	a	a	ADP	sps00	_	33	case	33:case	_
-31	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
+31	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
 32	20.45	20.45	NUM	dn0000	NumForm=Digit|NumType=Card	33	nummod	33:nummod	_
 33	horas	hora	NOUN	ncfp000	Gender=Fem|Number=Plur	26	compound	26:compound	Entity=CESSCASTAA200002032543c2)|SpaceAfter=No
 34	.	.	PUNCT	fp	PunctType=Peri	24	punct	24:punct	_
@@ -203660,7 +203660,7 @@
 36	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	37	det	37:det	Entity=(CESSCASTAA200002065021c35-other-2-gstype:spec
 37	Copa	Copa	PROPN	np00000	_	35	obj	35:obj	ArgTem=arg1:pat|MWE=Copa_de_las_Confederaciones|MWEPOS=PROPN
 38	de	de	ADP	sps00	_	40	case	40:case	_
-39	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
+39	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
 40	Confederaciones	Confederaciones	PROPN	_	_	37	flat	37:flat	Entity=CESSCASTAA200002065021c35)|SpaceAfter=No
 41	.	.	PUNCT	fp	PunctType=Peri	23	punct	23:punct	_
 
@@ -207513,7 +207513,7 @@
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTAA200002097327c9-organization-2-gstype:spec
 2	Partido	Partido	PROPN	np00000	_	21	nsubj	21:nsubj	ArgTem=arg0:agt|MWE=Partido_de_los_Trabajadores|MWEPOS=PROPN
 3	de	de	ADP	sps00	_	5	case	5:case	_
-4	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
+4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	5:det	_
 5	Trabajadores	Trabajadores	PROPN	_	_	2	flat	2:flat	_
 6	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	7	punct	7:punct	Entity=(CESSCASTAA200002097327c9-organization-2-CorefType:pred.definit,gstype:spec|SpaceAfter=No
 7	PT	PT	PROPN	np00000	_	2	flat	2:flat	SpaceAfter=No
@@ -211967,7 +211967,7 @@
 9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	_
 10	Congreso	Congreso	PROPN	np00000	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 11	de	de	ADP	sps00	_	13	case	13:case	_
-12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
+12	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
 13	Diputados	Diputados	PROPN	_	_	10	flat	10:flat	Entity=NOCOREF:Spec.organization)
 14	por	por	ADP	sps00	_	15	case	15:case	_
 15	Cádiz	Cádiz	PROPN	np00000	_	2	nmod	2:nmod	Entity=(CESSCASTAA2000022520993c23-place-1-CorefType:ident,gstype:spec)|SpaceAfter=No
@@ -214068,7 +214068,7 @@
 22	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	_
 23	guerra	guerra	PROPN	_	_	21	flat	21:flat	_
 24	de	de	ADP	sps00	_	26	case	26:case	_
-25	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	26:det	_
+25	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	26:det	_
 26	piedras	piedras	PROPN	_	_	21	flat	21:flat	SpaceAfter=No
 27	"	"	PUNCT	fe	PunctType=Quot	21	punct	21:punct	Entity=NOCOREF:Spec.other)
 28	y	y	CCONJ	cc	_	29	cc	29:cc	_
@@ -228461,7 +228461,7 @@
 21	de	de	ADP	sps00	_	22	case	22:case	_
 22	Justicia	Justicia	PROPN	_	_	20	flat	20:flat	_
 23	de	de	ADP	sps00	_	25	case	25:case	_
-24	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
+24	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
 25	EEUU	EEUU	PROPN	_	_	20	flat	20:flat	Entity=CESSCASTAA2000032823195c25)NOCOREF:Gen)CESSCASTAA2000032823195c36)
 26	y	y	CCONJ	cc	_	28	cc	28:cc	_
 27	"	"	PUNCT	fe	PunctType=Quot	28	punct	28:punct	SpaceAfter=No
@@ -229172,7 +229172,7 @@
 14	de	de	ADP	sps00	_	15	case	15:case	_
 15	Justicia	Justicia	PROPN	_	_	13	flat	13:flat	_
 16	de	de	ADP	sps00	_	18	case	18:case	_
-17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
+17	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
 18	EEUU	EEUU	PROPN	_	_	13	flat	13:flat	Entity=CESSCASTAA2000032823195c25)NOCOREF:Gen)|SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 20	también	también	ADV	rg	_	4	advmod	4:advmod	_
@@ -254613,7 +254613,7 @@
 26	Sur	Sur	PROPN	np00000	_	23	nmod	23:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec)CESSCASTAA200006108039c2)
 27	no	no	ADV	rn	Polarity=Neg	28	advmod	28:advmod	_
 28	lanza	lanzar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	MWE=lanza_las_campanas_al_vuelo|MWEPOS=VERB
-29	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	30	det	30:det	_
+29	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	30	det	30:det	_
 30	campanas	campana	NOUN	ncfp000	Gender=Fem|Number=Plur	28	obj	28:obj	_
 31-32	al	_	_	_	_	_	_	_	_
 31	a	a	ADP	sps00	_	33	case	33:case	_
@@ -273603,7 +273603,7 @@
 14	Comité	Comité	PROPN	np00000	_	25	nsubj	25:nsubj	ArgTem=arg0:cau|MWE=Comité_Organizador_de_los_Juegos_Olímpicos_de_Sydney|MWEPOS=PROPN
 15	Organizador	Organizador	PROPN	_	_	14	flat	14:flat	_
 16	de	de	ADP	sps00	_	18	case	18:case	_
-17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
+17	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
 18	Juegos	Juegos	PROPN	_	_	14	flat	14:flat	_
 19	Olímpicos	olímpico	ADJ	aq0mp0	Gender=Masc|Number=Plur	14	flat	14:flat	_
 20	de	de	ADP	sps00	_	21	case	21:case	_
@@ -275254,7 +275254,7 @@
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTAA200009085694c19--2-gstype:gen(NOCOREF:Spec.other-other-2-gstype:spec
 2	Carta	Carta	PROPN	np00000	_	15	nsubj	15:nsubj	ArgTem=arg1:tem|MWE=Carta_de_las_Naciones_Unidas|MWEPOS=PROPN
 3	de	de	ADP	sps00	_	5	case	5:case	_
-4	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
+4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
 5	Naciones	Naciones	PROPN	_	_	2	flat	2:flat	_
 6	Unidas	Unidas	PROPN	_	_	5	flat	5:flat	Entity=NOCOREF:Spec.other)
 7	y	y	CCONJ	cc	_	9	cc	9:cc	_
@@ -288742,11 +288742,11 @@
 18	de	de	ADP	sps00	_	19	case	19:case	_
 19	Extremadura	Extremadura	PROPN	_	_	16	flat	16:flat	_
 20	de	de	ADP	sps00	_	22	case	22:case	_
-21	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	22	det	22:det	_
+21	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	22	det	22:det	_
 22	Letras	Letras	PROPN	_	_	16	flat	16:flat	_
 23	y	y	CCONJ	_	_	26	cc	26:cc	_
 24	de	de	ADP	sps00	_	26	case	26:case	_
-25	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	26:det	_
+25	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	26:det	_
 26	Artes	Artes	PROPN	_	_	16	conj	16:conj	Entity=CESSCASTAA200010096536c2)CESSCASTAA200010096536c10)|SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	Entity=(CESSCASTAA200010096536c1--3-gstype:gen
 28	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	_
@@ -288922,11 +288922,11 @@
 41	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	42:det	Entity=(CESSCASTAA200010096536c2-organization-2-CorefType:ident,gstype:spec
 42	Academia	Academia	PROPN	np00000	_	51	nsubj	51:nsubj	ArgTem=arg1:tem|MWE=Academia_de_las_Letras_y_de_las_Artes|MWEPOS=PROPN
 43	de	de	ADP	sps00	_	45	case	45:case	_
-44	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	45	det	45:det	_
+44	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	45	det	45:det	_
 45	Letras	Letras	PROPN	_	_	42	nmod	42:nmod	_
 46	y	y	CCONJ	_	_	49	cc	49:cc	_
 47	de	de	ADP	sps00	_	49	case	49:case	_
-48	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	49	det	49:det	_
+48	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	49	det	49:det	_
 49	Artes	Artes	PROPN	_	_	45	conj	45:conj	_
 50	extremeña	extremeño	ADJ	aq0fs0	Gender=Fem|Number=Sing	42	amod	42:amod	Entity=CESSCASTAA200010096536c2)
 51	disponga	disponer	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	acl:relcl	28:acl:relcl	ArgTem=arg1:pat
@@ -294461,7 +294461,7 @@
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTAA2000102621441c23-other-2-gstype:spec
 5	Carta	Carta	PROPN	np00000	_	2	nmod	2:nmod	MWE=Carta_de_los_Derechos_de_la_UE|MWEPOS=PROPN
 6	de	de	ADP	sps00	_	8	case	8:case	_
-7	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	8:det	_
+7	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	8:det	_
 8	Derechos	Derechos	PROPN	_	_	5	flat	5:flat	_
 9	de	de	ADP	sps00	_	11	case	11:case	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	_
@@ -297261,7 +297261,7 @@
 11	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	Entity=(CESSCASTAA200011042418c22-organization-2-CorefType:pred.definit,gstype:spec
 12	Lucha	Lucha	PROPN	np00000	_	9	appos	9:appos	MWE=Lucha_de_las_Masas_Nacionalistas_Filipinas|MWEPOS=PROPN
 13	de	de	ADP	sps00	_	15	case	15:case	_
-14	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
+14	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	15:det	_
 15	Masas	Masas	PROPN	_	_	12	flat	12:flat	_
 16	Nacionalistas	Nacionalistas	PROPN	_	_	15	flat	15:flat	_
 17	Filipinas	Filipinas	PROPN	_	_	15	flat	15:flat	_
@@ -298141,7 +298141,7 @@
 19	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	20:det	Entity=(CESSCASTAA200011042790c3-organization-2-gstype:spec
 20	Lakers	Lakers	PROPN	np00000	_	17	obj	17:obj	ArgTem=arg1:pat|MWE=Lakers_de_Los_Angeles|MWEPOS=PROPN
 21	de	de	ADP	sps00	_	23	case	23:case	_
-22	Los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	23:det	_
+22	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	23:det	_
 23	Angeles	Angeles	PROPN	_	_	20	flat	20:flat	Entity=CESSCASTAA200011042790c3)
 24	a	a	ADP	sps00	_	27	case	27:case	_
 25	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	27:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
@@ -300733,7 +300733,7 @@
 20	de	de	ADP	sps00	_	21	case	21:case	_
 21	Vela	Vela	PROPN	_	_	19	flat	19:flat	_
 22	de	de	ADP	sps00	_	24	case	24:case	_
-23	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	24:det	_
+23	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	24:det	_
 24	Palmas	Palmas	PROPN	_	_	19	flat	19:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 25	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	Entity=(CESSCASTAA200011074412c11-person-2-CorefType:pred.definit,gstype:spec
 26	Enrique	Enrique	PROPN	np00000	_	16	appos	16:appos	MWE=Enrique_Boissier|MWEPOS=PROPN
@@ -302400,7 +302400,7 @@
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	Día	Día	PROPN	np00000	_	5	nmod	5:nmod	Entity=(CESSCASTAA200011074901c2-other-1-gstype:spec|MWE=Día_de_los_Ex_Combatientes_británicos|MWEPOS=PROPN
 9	de	de	ADP	sps00	_	11	case	11:case	_
-10	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
+10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
 11	Ex	Ex	PROPN	_	_	8	flat	8:flat	_
 12	Combatientes	Combatientes	PROPN	_	_	11	flat	11:flat	_
 13	británicos	británicos	PROPN	_	_	11	flat	11:flat	SpaceAfter=No
@@ -302516,7 +302516,7 @@
 6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	7:det	Entity=(CESSCASTAA200011074901c20-organization-2-gstype:spec
 7	Cámara	Cámara	PROPN	np00000	_	4	obl	4:obl	ArgTem=argM:loc|MWE=Cámara_de_los_Comunes|MWEPOS=PROPN
 8	de	de	ADP	sps00	_	10	case	10:case	_
-9	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
+9	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
 10	Comunes	Comunes	PROPN	_	_	7	flat	7:flat	Entity=CESSCASTAA200011074901c20)
 11	y	y	CCONJ	cc	_	14	cc	14:cc	_
 12	posteriormente	posteriormente	ADV	rg	_	14	advmod	14:advmod	ArgTem=argM:tmp
@@ -302721,7 +302721,7 @@
 6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	7:det	Entity=(CESSCASTAA200011074901c20-organization-2-CorefType:ident,gstype:spec
 7	Cámara	Cámara	PROPN	np00000	_	4	obl	4:obl	ArgTem=argM:loc|MWE=Cámara_de_los_Comunes|MWEPOS=PROPN
 8	de	de	ADP	sps00	_	10	case	10:case	_
-9	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
+9	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	10:det	_
 10	Comunes	Comunes	PROPN	_	_	7	flat	7:flat	Entity=CESSCASTAA200011074901c20)
 11	por	por	ADP	sps00	_	13	case	13:case	_
 12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	Entity=(CESSCASTAA200011074901c21-person-2-gstype:spec
@@ -329956,7 +329956,7 @@
 36	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	37:det	_
 37	Secretariado	Secretariado	PROPN	np00000	_	20	conj	20:conj	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Secretariado_de_las_Naciones_Unidas|MWEPOS=PROPN
 38	de	de	ADP	sps00	_	40	case	40:case	_
-39	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
+39	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	40	det	40:det	_
 40	Naciones	Naciones	PROPN	_	_	37	flat	37:flat	_
 41	Unidas	Unidas	PROPN	_	_	40	flat	40:flat	Entity=NOCOREF:Spec.organization)
 42	y	y	CCONJ	cc	_	46	cc	46:cc	_
@@ -362766,7 +362766,7 @@
 15	respire	respire	PROPN	_	_	13	conj	13:conj	_
 16	y	y	CCONJ	_	_	17	cc	17:cc	_
 17	duerma	duerma	PROPN	_	_	13	conj	13:conj	_
-18	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	19:det	_
+18	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	19:det	_
 19	negocios	negocios	PROPN	_	_	13	flat	13:flat	SpaceAfter=No
 20	;	;	PUNCT	fx	PunctType=Semi	21	punct	21:punct	_
 21	Amontone	amontone	PROPN	np0000a	_	13	conj	13:conj	MWE=Amontone_dinero_viendo_la_televisión|MWEPOS=PROPN
@@ -363544,7 +363544,7 @@
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTP1999090152c4-organization-2-gstype:spec
 9	Congreso	Congreso	PROPN	np00000	_	2	nmod	2:nmod	MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 10	de	de	ADP	sps00	_	12	case	12:case	_
-11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
+11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
 12	Diputados	Diputados	PROPN	_	_	9	flat	9:flat	Entity=CESSCASTP1999090152c4)|SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	Entity=(CESSCASTP1999090152c1-person-2-CorefType:pred.definit,gstype:spec
 14	Cristina	Cristina	PROPN	np00000	_	2	appos	2:appos	MWE=Cristina_Narbona|MWEPOS=PROPN
@@ -377490,7 +377490,7 @@
 21	La	el	DET	np00000	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	22:det	MWE=La_guerra_de_las_galaxias_._La_amenaza_fantasma|MWEPOS=PROPN
 22	guerra	guerra	PROPN	_	_	14	conj	14:conj	_
 23	de	de	ADP	sps00	_	25	case	25:case	_
-24	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	25:det	_
+24	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	25	det	25:det	_
 25	galaxias	galaxias	PROPN	_	_	21	flat	21:flat	SpaceAfter=No
 26	.	.	PUNCT	fp	PunctType=Peri	25	punct	25:punct	_
 27	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	_
@@ -378377,7 +378377,7 @@
 24	de	de	ADP	sps00	_	25	case	25:case	_
 25	Política	Política	PROPN	np00000	_	22	nmod	22:nmod	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Política_de_los_Consumidores_y_Salud|MWEPOS=PROPN
 26	de	de	ADP	sps00	_	28	case	28:case	_
-27	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	28:det	_
+27	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	28:det	_
 28	Consumidores	Consumidores	PROPN	_	_	25	flat	25:flat	_
 29	y	y	CCONJ	_	_	30	cc	30:cc	_
 30	Salud	Salud	PROPN	_	_	28	conj	28:conj	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
@@ -378762,7 +378762,7 @@
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 8	Congreso	Congreso	PROPN	np00000	_	5	obl:agent	5:obl:agent	ArgTem=arg0:agt|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 9	de	de	ADP	sps00	_	11	case	11:case	_
-10	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
+10	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	11	det	11:det	_
 11	Diputados	Diputados	PROPN	_	_	8	flat	8:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	Entity=CESSCASTP1999120171_ec4)
 13	consiente	consentir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -387613,7 +387613,7 @@
 13	cual	cual	DET	dd0cs0	Number=Sing|PronType=Rel	14	det	14:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 14	Virgen	Virgen	PROPN	np00000	_	12	obl	12:obl	ArgTem=argM:adv|MWE=Virgen_de_los_Desamparados|MWEPOS=PROPN
 15	de	de	ADP	sps00	_	17	case	17:case	_
-16	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
+16	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
 17	Desamparados	Desamparados	PROPN	_	_	14	flat	14:flat	Entity=NOCOREF:Spec.person)|SpaceAfter=No
 18	.	.	PUNCT	fp	PunctType=Peri	12	punct	12:punct	_
 
@@ -387784,7 +387784,7 @@
 21	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	_
 22	Partido	Partido	PROPN	np00000	_	19	nmod	19:nmod	Entity=(CESSCASTP2000010330c8-organization-1-gstype:spec|MWE=Partido_de_los_Trabajadores_del_Kurdistán|MWEPOS=PROPN
 23	de	de	ADP	sps00	_	25	case	25:case	_
-24	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
+24	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	25:det	_
 25	Trabajadores	Trabajadores	PROPN	_	_	22	flat	22:flat	_
 26-27	del	_	_	_	_	_	_	_	_
 26	de	de	ADP	sps00	_	28	case	28:case	_
@@ -390707,7 +390707,7 @@
 3	en	en	ADP	sps00	_	4	case	4:case	_
 4	Defensa	Defensa	PROPN	_	_	2	flat	2:flat	_
 5	de	de	ADP	sps00	_	7	case	7:case	_
-6	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	7:det	_
+6	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	7:det	_
 7	Derechos	Derechos	PROPN	_	_	2	flat	2:flat	_
 8-9	del	_	_	_	_	_	_	_	_
 8	de	de	ADP	sps00	_	10	case	10:case	_
@@ -421366,7 +421366,7 @@
 44	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	42	obj	42:obj	ArgTem=arg1:pat
 45	fabuloso	fabuloso	ADJ	aq0ms0	Gender=Masc|Number=Sing	44	amod	44:amod	Entity=NOCOREF:Gen)
 46	a	a	ADP	sps00	ExtPos=ADV	40	advmod	40:advmod	ArgTem=argM:tmp|MWE=a_las_primeras_de_cambio|MWEPOS=ADV
-47	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	46	fixed	46:fixed	_
+47	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	46	fixed	46:fixed	_
 48	primeras	primero	ADJ	ao0fp0	Gender=Fem|Number=Plur|NumType=Ord	46	fixed	46:fixed	_
 49	de	de	ADP	sps00	_	46	fixed	46:fixed	_
 50	cambio	cambio	NOUN	_	_	46	fixed	46:fixed	Entity=CESSCASTP20000701107c3)|SpaceAfter=No
@@ -424869,7 +424869,7 @@
 11	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 12	Congreso	Congreso	PROPN	np00000	_	5	obl	5:obl	ArgTem=arg2:loc|MWE=Congreso_de_los_Diputados|MWEPOS=PROPN
 13	de	de	ADP	sps00	_	15	case	15:case	_
-14	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	15	det	15:det	_
+14	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	15	det	15:det	_
 15	Diputados	Diputados	PROPN	_	_	12	flat	12:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 17	con	con	ADP	sps00	_	19	case	19:case	_
@@ -426293,7 +426293,7 @@
 9	La	el	DET	np00000	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	10:det	MWE=La_memoria_y_los_sueños|MWEPOS=PROPN
 10	memoria	memoria	PROPN	_	_	8	obl	8:obl	_
 11	y	y	CCONJ	_	_	13	cc	13:cc	_
-12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
+12	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
 13	sueños	sueños	PROPN	_	_	10	conj	10:conj	SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	Entity=NOCOREF:Spec.other)CESSCASTP20000702175c5)
 15	algunas	alguno	PRON	pi0fp000	Gender=Fem|Number=Plur|PronType=Ind	3	obj	3:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen
@@ -430535,7 +430535,7 @@
 16	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
 17	Roque	Roque	PROPN	np00000	_	14	nmod	14:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Roque_de_los_Muchachos|MWEPOS=PROPN
 18	de	de	ADP	sps00	_	20	case	20:case	_
-19	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	20:det	_
+19	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	20	det	20:det	_
 20	Muchachos	Muchachos	PROPN	_	_	17	flat	17:flat	Entity=NOCOREF:Spec.location)|SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
 22-23	del	_	_	_	_	_	_	_	_
@@ -436848,7 +436848,7 @@
 29	de	de	ADP	sps00	_	30	case	30:case	_
 30	Aduanas	Aduanas	PROPN	_	_	28	flat	28:flat	_
 31	de	de	ADP	sps00	_	33	case	33:case	_
-32	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
+32	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	33	det	33:det	_
 33	Palmas	Palmas	PROPN	_	_	28	flat	28:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 34	.	.	PUNCT	fp	PunctType=Peri	16	punct	16:punct	_
 
@@ -447781,7 +447781,7 @@
 19	El	el	DET	np00000	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	Entity=(CESSCASTP20010102136_bc9-other-2-gstype:spec,Title|MWE=El_tiempo_de_los_gitanos|MWEPOS=PROPN
 20	tiempo	tiempo	PROPN	_	_	16	nmod	16:nmod	_
 21	de	de	ADP	sps00	_	23	case	23:case	_
-22	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	23:det	_
+22	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	23:det	_
 23	gitanos	gitanos	PROPN	_	_	19	flat	19:flat	Entity=CESSCASTP20010102136_bc9)NOCOREF:Gen)
 24	despuntan	despuntar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 25	dentro	dentro	ADV	rg	_	24	advmod	24:advmod	ArgTem=argM:loc
@@ -448023,7 +448023,7 @@
 18	El	el	DET	np00000	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec|MWE=El_tiempo_de_los_gitanos|MWEPOS=PROPN
 19	tiempo	tiempo	PROPN	_	_	17	appos	17:appos	_
 20	de	de	ADP	sps00	_	22	case	22:case	_
-21	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	22:det	_
+21	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	22:det	_
 22	gitanos	gitanos	PROPN	_	_	18	flat	18:flat	Entity=NOCOREF:Spec.other)CESSCASTP20010102136_bc9)|SpaceAfter=No
 23	.	.	PUNCT	fp	PunctType=Peri	6	punct	6:punct	_
 
@@ -468627,7 +468627,7 @@
 57	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	58	det	58:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
 58	Desarrollo	Desarrollo	PROPN	np00000	_	55	nmod	55:nmod	MWE=Desarrollo_de_los_Pueblos_Indígenas|MWEPOS=PROPN
 59	de	de	ADP	sps00	_	61	case	61:case	_
-60	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	61	det	61:det	_
+60	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	61	det	61:det	_
 61	Pueblos	Pueblos	PROPN	_	_	58	flat	58:flat	_
 62	Indígenas	Indígenas	PROPN	_	_	61	flat	61:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 63	,	,	PUNCT	fc	PunctType=Comm	64	punct	64:punct	Entity=(CESSCASTP2001050234c6-person-2-CorefType:pred.definit,gstype:spec
@@ -484850,7 +484850,7 @@
 13	de	de	ADP	sps00	_	14	case	14:case	_
 14	Manzanal	Manzanal	PROPN	np00000	_	12	nmod	12:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Manzanal_de_los_Infantes|MWEPOS=PROPN
 15	de	de	ADP	sps00	_	17	case	17:case	_
-16	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
+16	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	det	17:det	_
 17	Infantes	Infantes	PROPN	_	_	14	flat	14:flat	Entity=NOCOREF:Spec.location)
 18	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	19	punct	19:punct	Entity=(NOCOREF:Spec.location-place-2-gstype:spec|SpaceAfter=No
 19	Zamora	Zamora	PROPN	np00000	_	14	flat	14:flat	SpaceAfter=No
@@ -485476,7 +485476,7 @@
 15	a	a	ADP	sps00	_	16	case	16:case	_
 16	quitar	quitar	NOUN	_	_	12	compound	12:compound	_
 17	de	de	ADP	sps00	_	19	case	19:case	_
-18	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	_
+18	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	_
 19	manos	manos	NOUN	_	_	12	compound	12:compound	SpaceAfter=No
 20	'	'	PUNCT	fz	PunctType=Quot	12	punct	12:punct	_
 21	o	o	CCONJ	cc	_	23	cc	23:cc	_
@@ -496072,7 +496072,7 @@
 20	Puente	puente	NOUN	ncms000	Gender=Masc|Number=Sing	17	nmod	17:nmod	ArgTem=arg1:tem|Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Puente_de_Todos_los_Santos|MWEPOS=PROPN
 21	de	de	ADP	sps00	_	24	case	24:case	_
 22	Todos	todo	DET	_	Gender=Masc|Number=Plur|PronType=Tot	24	det	24:det	_
-23	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	24:det	_
+23	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	24:det	_
 24	Santos	santo	ADJ	aq0mp0	Gender=Masc|Number=Plur	20	nmod	20:nmod	Entity=NOCOREF:Spec.other)NOCOREF:Gen)|SpaceAfter=No
 25	.	.	PUNCT	fp	PunctType=Peri	6	punct	6:punct	_
 
@@ -505575,7 +505575,7 @@
 14	El	el	DET	np00000	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	Entity=(CESSCASTP20020202121c5-other-2-gstype:spec|MWE=El_amor_en_los_tiempos_del_cólera|MWEPOS=PROPN
 15	amor	amor	PROPN	_	_	12	nmod	12:nmod	_
 16	en	en	ADP	sps00	_	18	case	18:case	_
-17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
+17	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	_
 18	tiempos	tiempos	PROPN	_	_	14	flat	14:flat	_
 19-20	del	_	_	_	_	_	_	_	_
 19	de	de	ADP	sps00	_	21	case	21:case	_
@@ -512130,7 +512130,7 @@
 6	El	el	DET	np00000	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	ArgTem=argM:adv|Entity=(NOCOREF:Spec.other-other-2-gstype:spec|MWE=El_sí_de_las_niñas|MWEPOS=PROPN
 7	sí	él	PRON	_	Case=Acc|Person=3|PrepCase=Pre|PronType=Prs|Reflex=Yes	4	obl	4:obl	_
 8	de	de	ADP	sps00	_	10	case	10:case	_
-9	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	_
+9	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	_
 10	niñas	niñas	PROPN	_	_	6	flat	6:flat	SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 12	de	de	ADP	sps00	_	13	case	13:case	_
@@ -524150,7 +524150,7 @@
 8	de	de	ADP	sps00	_	9	case	9:case	_
 9	Apoyo	Apoyo	PROPN	_	_	7	flat	7:flat	_
 10	a	a	ADP	sps00	_	12	case	12:case	_
-11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
+11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	12:det	_
 12	Presos	Presos	PROPN	_	_	7	flat	7:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	Entity=CESSCASTP2002060237c2)
 14	partió	partir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -528859,7 +528859,7 @@
 15	se	él	PRON	p0300000	Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	16	expl:pv	16:expl:pv	_
 16	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 17	por	por	ADP	sps00	ExtPos=ADV	16	advmod	16:advmod	ArgTem=argL:|MWE=por_los_cerros_de_Úbeda|MWEPOS=ADV
-18	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	fixed	17:fixed	_
+18	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	17	fixed	17:fixed	_
 19	cerros	cerros	NOUN	_	_	17	fixed	17:fixed	_
 20	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 21	Úbeda	Úbeda	NOUN	_	_	17	fixed	17:fixed	SpaceAfter=No
