@@ -2281,8 +2281,8 @@
 # sent_id = 3LB-CAST-d2-11-s12
 # text = A veces sorprendido en su buena fe (la saga / fuga lamentable de Ricardo Peral), a veces defraudado por hombres cuya permanencia en el equipo estaba más que cuestionada y que él ha defendido por un concepto muy clásicamente madridista de fidelidad a los veteranos y los colores, Mariano ha ido aprendiendo las lecciones tanto de los triunfos como de los reveses.
 # orig_file_sentence 001#64
-1	A	a	ADP	sps00	ExtPos=ADV	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=A_veces|MWEPOS=ADV
-2	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	ArgTem=argM:tmp|MWE=A_veces|MWEPOS=ADV
+2	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	3	obl	3:obl	_
 3	sorprendido	sorprendido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	53	amod	53:amod	_
 4	en	en	ADP	sps00	_	7	case	7:case	_
 5	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	7:det	_
@@ -2299,8 +2299,8 @@
 16	Peral	Peral	PROPN	_	_	15	flat	15:flat	Entity=NOCOREF:Spec.person)|SpaceAfter=No
 17	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	10	punct	10:punct	SpaceAfter=No
 18	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
-19	a	a	ADP	sps00	ExtPos=ADV	21	advmod	21:advmod	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
-20	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	19	fixed	19:fixed	_
+19	a	a	ADP	sps00	_	20	case	20:case	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
+20	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	21	obl	21:obl	_
 21	defraudado	defraudado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	3	advmod	3:advmod	_
 22	por	por	ADP	sps00	_	23	case	23:case	_
 23	hombres	hombre	NOUN	ncmp000	Gender=Masc|Number=Plur	21	obl:agent	21:obl:agent	ArgTem=arg0:agt
@@ -12030,8 +12030,8 @@
 48	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	49	nummod	49:nummod	Entity=(CESSCASTA2000022116816c12--2-gstype:gen
 49	comunidades	comunidad	NOUN	ncfp000	Gender=Fem|Number=Plur	46	nmod	46:nmod	_
 50	que	que	PRON	pr0cn000	PronType=Rel	61	nsubj	61:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000022116816c12--1-CorefType:ident,gstype:gen)
-51	a	a	ADP	sps00	ExtPos=ADV	61	advmod	61:advmod	ArgTem=argM:adv|MWE=a_veces|MWEPOS=ADV
-52	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	51	fixed	51:fixed	SpaceAfter=No
+51	a	a	ADP	sps00	_	52	case	52:case	ArgTem=argM:adv|MWE=a_veces|MWEPOS=ADV
+52	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	61	obl	61:obl	SpaceAfter=No
 53	,	,	PUNCT	fc	PunctType=Comm	56	punct	56:punct	Entity=(NOCOREF:Gen--4-gstype:gen
 54	sobre	sobre	ADP	sps00	ExtPos=ADV	56	advmod	56:advmod	MWE=sobre_todo|MWEPOS=ADV
 55	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	54	fixed	54:fixed	_
@@ -51202,8 +51202,8 @@
 7	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	Entity=CESSCASTP2000050123c22)
 8	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	9	aux:pass	9:aux:pass	_
 9	sacadas	sacar	VERB	vmp00pf	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	0	root	0:root	_
-10	en	en	ADP	sps00	ExtPos=ADV	9	advmod	9:advmod	ArgTem=argM:mnr|MWE=en_volandas|MWEPOS=ADV
-11	volandas	volandas	NOUN	_	_	10	fixed	10:fixed	_
+10	en	en	ADP	sps00	_	11	case	11:case	ArgTem=argM:mnr|MWE=en_volandas|MWEPOS=ADV
+11	volandas	volandas	NOUN	_	_	9	obl	9:obl	_
 12	por	por	ADP	sps00	_	13	case	13:case	_
 13	soldados	soldado	NOUN	ncmp000	Gender=Masc|Number=Plur	9	obl:agent	9:obl:agent	ArgTem=arg0:agt
 14	y	y	CCONJ	cc	_	15	cc	15:cc	_
@@ -52437,8 +52437,8 @@
 1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	2:det	Entity=(CESSCASTP2000070127c3--3(CESSCASTP2000070127c2--2-gstype:gen,HomoDD
 2	cárceles	cárcel	NOUN	ncfp000	Gender=Fem|Number=Plur	3	nsubj	3:nsubj	ArgTem=arg0:agt|Entity=CESSCASTP2000070127c2)
 3	crean	crear	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-4	a	a	ADP	sps00	ExtPos=ADV	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
-5	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	4	fixed	4:fixed	_
+4	a	a	ADP	sps00	_	5	case	5:case	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
+5	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	3	obl	3:obl	_
 6	más	más	ADV	rg	Degree=Cmp	7	advmod	7:advmod	Entity=(CESSCASTP2000070127c1--2-gstype:gen
 7	problemas	problema	NOUN	ncmp000	Gender=Masc|Number=Plur	3	obj	3:obj	ArgTem=arg1:pat
 8	de	de	ADP	sps00	_	11	mark	11:mark	_

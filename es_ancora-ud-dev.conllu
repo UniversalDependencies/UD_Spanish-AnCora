@@ -5256,8 +5256,8 @@
 # sent_id = 3LB-CAST-dc10-5-s6
 # text = A veces los lances se cerraban con un saldo fatal, pero el ofendido se veía forzado a elegir entre una muerte digna o una posición de escarnio en la sociedad.
 # orig_file_sentence 002#54
-1	A	a	ADP	sps00	ExtPos=ADV	6	advmod	6:advmod	ArgTem=argM:adv|MWE=A_veces|MWEPOS=ADV
-2	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=A_veces|MWEPOS=ADV
+2	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	6	obl	6:obl	_
 3	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	4:det	_
 4	lances	lance	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nsubj	6:nsubj	ArgTem=arg1:pat
 5	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pass	6:expl:pass	_
@@ -11376,9 +11376,9 @@
 # sent_id = CESS-CAST-A-20000317-13968-s6
 # text = En total, el Ejecutivo de coalición de izquierdas rebajará los impuestos en el 2000 por un total de cerca 12.195 millones de euros.
 # orig_file_sentence 004#82
-1	En	en	ADP	sps00	ExtPos=ADV	10	advmod	10:advmod	ArgTem=argM:adv|MWE=En_total|MWEPOS=ADV
-2	total	total	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	En	en	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=En_total|MWEPOS=ADV
+2	total	total	NOUN	_	_	10	obl	10:obl	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTA2000031713968c16-organization-2-CorefType:ident,gstype:spec
 5	Ejecutivo	Ejecutivo	PROPN	np0000o	_	10	nsubj	10:nsubj	ArgTem=arg0:cau
 6	de	de	ADP	sps00	_	7	case	7:case	_
@@ -27594,8 +27594,8 @@
 41	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	42	det	42:det	Entity=(CESSCASTAA2000053125451c7--2-gstype:gen,HomoDD
 42	mercados	mercado	NOUN	ncmp000	Gender=Masc|Number=Plur	39	nmod	39:nmod	ArgTem=arg1:loc|Entity=CESSCASTAA2000053125451c7)NOCOREF:Gen)
 43	resulta	resultar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	ccomp	35:ccomp	ArgTem=arg1:pat
-44	a	a	ADP	sps00	ExtPos=ADV	43	advmod	43:advmod	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
-45	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	44	fixed	44:fixed	_
+44	a	a	ADP	sps00	_	45	case	45:case	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
+45	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	43	obl	43:obl	_
 46	efectiva	efectivo	ADJ	aq0fs0	Gender=Fem|Number=Sing	43	obj	43:obj	ArgTem=arg2:atr|SpaceAfter=No
 47	"	"	PUNCT	fe	PunctType=Quot	43	punct	43:punct	SpaceAfter=No
 48	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
@@ -46259,8 +46259,8 @@
 5	avanzo	avanzar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat|Entity=(CESSCASTP20000202135c18--1)|SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 7	aunque	aunque	SCONJ	cs	_	13	mark	13:mark	_
-8	a	a	ADP	sps00	ExtPos=ADV	13	advmod	13:advmod	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
-9	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	8	fixed	8:fixed	_
+8	a	a	ADP	sps00	_	9	case	9:case	ArgTem=argM:tmp|MWE=a_veces|MWEPOS=ADV
+9	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	13	obl	13:obl	_
 9.1	_	_	PRON	p	_	_	_	11:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP20000202135c18--1-CorefType:dx.type)
 10	no	no	ADV	rn	Polarity=Neg	13	advmod	13:advmod	_
 11	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	13:cop	_
@@ -48252,8 +48252,8 @@
 # sent_id = CESS-CAST-P-20000602-17_b-s2
 # text = De nada sirven las medallas olímpicas, los primeros puestos en campeonatos del mundo y europeos (torneo de París, etcétera).
 # orig_file_sentence 012#98
-1	De	de	ADP	sps00	_	3	obj	3:obj	ArgTem=arg3:fin|MWE=De_nada|MWEPOS=ADV
-2	nada	nada	NOUN	_	_	1	fixed	1:fixed	_
+1	De	de	ADP	sps00	_	2	case	2:case	ArgTem=arg3:fin|MWE=De_nada|MWEPOS=ADV
+2	nada	nada	NOUN	_	_	3	obj	3:obj	_
 3	sirven	servir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	medallas	medalla	NOUN	ncfp000	Gender=Fem|Number=Plur	3	nsubj	3:nsubj	ArgTem=arg1:tem
@@ -48611,9 +48611,9 @@
 # sent_id = CESS-CAST-P-20000701-80-s5
 # text = En total, este gran eje comercial sumará unas 430 tiendas.
 # orig_file_sentence 017#16
-1	En	en	ADP	sps00	ExtPos=ADV	8	advmod	8:advmod	ArgTem=argM:adv|MWE=En_total|MWEPOS=ADV
-2	total	total	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	En	en	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=En_total|MWEPOS=ADV
+2	total	total	NOUN	_	_	8	obl	8:obl	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	6	det	6:det	Entity=(CESSCASTP2000070180c7-place-3-CorefType:ident,gstype:spec
 5	gran	gran	ADJ	aq0cs0	Number=Sing	6	amod	6:amod	_
 6	eje	eje	NOUN	ncms000	Gender=Masc|Number=Sing	8	nsubj	8:nsubj	ArgTem=arg1:tem
