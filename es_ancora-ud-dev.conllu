@@ -19380,7 +19380,7 @@
 45	a	a	ADP	sps00	ExtPos=ADP	50	case	50:case	MWE=al_menos|MWEPOS=ADV
 46	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	fixed	45:fixed	_
 47	menos	menos	ADV	_	Degree=Cmp	45	fixed	45:fixed	_
-48	durante	durante	ADP	sps00	_	45	fixed	45:fixed	_
+48	durante	durante	ADP	sps00	_	50	case	50:case	_
 49	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	50	det	50:det	_
 50	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	30	nmod	30:nmod	ArgTem=argM:tmp|SpaceAfter=No
 51	"	"	PUNCT	fe	PunctType=Quot	50	punct	50:punct	SpaceAfter=No
@@ -27011,7 +27011,7 @@
 10	a	a	ADP	sps00	ExtPos=ADP	15	case	15:case	MWE=al_menos|MWEPOS=ADV
 11	el	el	DET	da0ms0	Gender=Masc|Number=Sing|PronType=Dem	10	fixed	10:fixed	_
 12	menos	menos	ADV	_	Degree=Cmp	10	fixed	10:fixed	_
-13	a	a	ADP	sps00	_	10	fixed	10:fixed	_
+13	a	a	ADP	sps00	_	15	case	15:case	_
 14	300.000	300000	NUM	dn0000	NumForm=Digit|NumType=Card	15	nummod	15:nummod	Entity=(NOCOREF:Gen--2-gstype:gen
 15	seguidores	seguidor	NOUN	ncmp000	Gender=Masc|Number=Plur	9	nmod	9:nmod	ArgTem=arg1:pat
 16	de	de	ADP	sps00	_	17	case	17:case	_
