@@ -24153,12 +24153,12 @@
 # sent_id = CESS-CAST-AA-20000406-4800-s6
 # text = A jucio del NYSE no es conveniente la creación de una gran base de datos que informara sobre las órdenes pendientes de compra y venta a precios previamente determinados, pues a su juicio ninguno de los modelos de estas bases de datos (conocidas en inglés como CLOB) permitía satisfacer las necesidades de todos los agentes del mercado, institucionales e individuales.
 # orig_file_sentence 007#100
-1	A	a	ADP	spcms	ExtPos=ADP	5	case	5:case	MWE=A_jucio_del|MWEPOS=ADP
-2	jucio	jucio	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	spcms	_	2	case	2:case	MWE=A_jucio_del|MWEPOS=ADP
+2	jucio	jucio	NOUN	_	_	8	obl	8:obl	_
 3-4	del	_	_	_	_	_	_	_	_
-3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
+3	de	de	ADP	sps00	_	5	case	5:case	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
-5	NYSE	NYSE	PROPN	np00000	_	8	obl	8:obl	Entity=(CESSCASTAA200004064800c1-organization-1-CorefType:ident,gstype:spec)
+5	NYSE	NYSE	PROPN	np00000	_	2	nmod	2:nmod	Entity=(CESSCASTAA200004064800c1-organization-1-CorefType:ident,gstype:spec)
 6	no	no	ADV	rn	Polarity=Neg	8	advmod	8:advmod	_
 7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	8:cop	_
 8	conveniente	conveniente	ADJ	aq0cs0	Number=Sing	0	root	0:root	ArgTem=arg2:atr
