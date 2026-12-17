@@ -3841,11 +3841,11 @@
 # sent_id = 3LB-CAST-d2-12-s7
 # text = A largo de las etapas anteriores el asfalto ha estado profusamente herido con letreros alusivos a los últimos conflictos laborales del Estado (Santa Bárbara, Santana Motor, Gillette).
 # orig_file_sentence 002#10
-1	A	a	ADP	sps00	ExtPos=ADP	5	case	5:case	MWE=A_largo_de|MWEPOS=ADP
-2	largo	largo	NOUN	_	_	1	fixed	1:fixed	_
-3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	MWE=A_largo_de|MWEPOS=ADP
+2	largo	largo	NOUN	_	_	12	obl	12:obl	_
+3	de	de	ADP	sps00	_	5	case	5:case	_
 4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	_
-5	etapas	etapa	NOUN	ncfp000	Gender=Fem|Number=Plur	12	obl	12:obl	ArgTem=argM:tmp
+5	etapas	etapa	NOUN	ncfp000	Gender=Fem|Number=Plur	2	nmod	2:nmod	ArgTem=argM:tmp
 6	anteriores	anterior	ADJ	aq0cp0	Number=Plur	5	amod	5:amod	_
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
 8	asfalto	asfalto	NOUN	ncms000	Gender=Masc|Number=Sing	12	nsubj	12:nsubj	ArgTem=arg1:tem
@@ -8606,8 +8606,8 @@
 # sent_id = 3LB-CAST-t6-2-s12
 # text = A ratos estaba seguro de que lo sabía todo, porque su impasibidad, tan pura, no podía ser natural.
 # orig_file_sentence 003#81
-1	A	a	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	ArgTem=argM:adv|MWE=A_ratos|MWEPOS=ADV
-2	ratos	ratos	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=A_ratos|MWEPOS=ADV
+2	ratos	ratos	NOUN	_	_	4	obl	4:obl	_
 3	estaba	estar	AUX	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	4:cop	_
 4	seguro	seguro	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	0:root	ArgTem=arg2:atr
 5	de	de	ADP	sps00	_	8	mark	8:mark	_
@@ -54434,9 +54434,9 @@
 6	deberán	deber	AUX	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	8	aux	8:aux	_
 7	ser	ser	AUX	vsn0000	VerbForm=Inf	8	aux:pass	8:aux:pass	_
 8	refrendadas	refrendar	VERB	vmp00pf	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	0	root	0:root	_
-9	a	a	ADP	sps00	ExtPos=ADV	8	advmod	8:advmod	ArgTem=argM:adv|MWE=a_su_vez|MWEPOS=ADV
-10	su	su	PRON	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	fixed	9:fixed	_
-11	vez	vez	NOUN	ncfs000	Gender=Fem|Number=Sing	9	fixed	9:fixed	_
+9	a	a	ADP	sps00	_	11	case	11:case	ArgTem=argM:adv|MWE=a_su_vez|MWEPOS=ADV
+10	su	su	PRON	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	11:det	_
+11	vez	vez	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obl	8:obl	_
 12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
 13	lunes	lunes	NOUN	_	_	8	obl	8:obl	ArgTem=argM:tmp|MWE=lunes_día_5|MWEPOS=NOUN
 14	día	día	NOUN	_	_	13	compound	13:compound	_

@@ -5192,10 +5192,10 @@
 35	reconocer	reconocer	VERB	vmn0000	VerbForm=Inf	21	conj	21:conj	_
 36	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	37	det	37:det	_
 37	materialidad	materialidad	NOUN	ncfs000	Gender=Fem|Number=Sing	35	obj	35:obj	ArgTem=arg1:pat
-38	en	en	ADP	sps00	_	40	case	40:case	_
-39	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	40	det	40:det	_
-40	a	a	ADP	sps00	ExtPos=ADV	37	advmod	37:advmod	MWE=a_priori|MWEPOS=ADV
-41	priori	priori	NOUN	_	_	40	fixed	40:fixed	SpaceAfter=No
+38	en	en	ADP	sps00	_	41	case	41:case	_
+39	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	41	det	41:det	_
+40	a	a	ADP	sps00	_	41	case	41:case	MWE=a_priori|MWEPOS=ADV
+41	priori	priori	NOUN	_	_	37	nmod	37:nmod	SpaceAfter=No
 42	,	,	PUNCT	fc	PunctType=Comm	46	punct	46:punct	_
 43	y	y	CCONJ	cc	_	46	cc	46:cc	_
 44	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	46	cop	46:cop	_
