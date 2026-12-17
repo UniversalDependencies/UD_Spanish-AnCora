@@ -3774,9 +3774,9 @@
 5	hombría	hombría	NOUN	ncfs000	Gender=Fem|Number=Sing	2	conj	2:conj	_
 6	deberían	deber	AUX	vmic3p0	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	11	aux	11:aux	SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
-8	desde	desde	NOUN	rg	ExtPos=ADV	11	advmod	11:advmod	ArgTem=argM:adv|MWE=desde_luego|MWEPOS=ADV
-9	luego	luego	ADV	_	_	8	fixed	8:fixed	SpaceAfter=No
-10	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
+8	desde	desde	NOUN	rg	_	9	case	9:case	ArgTem=argM:adv|MWE=desde_luego|MWEPOS=ADV
+9	luego	luego	ADV	_	_	11	obl	11:obl	SpaceAfter=No
+10	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 11	inspirar	inspirar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
 12	a	a	ADP	sps00	_	13	case	13:case	_
 13	muchos	mucho	PRON	pi0mp000	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	11	obj	11:obj	ArgTem=arg1:tem|SpaceAfter=No
@@ -4759,9 +4759,9 @@
 21	y	y	CCONJ	cc	_	22	cc	22:cc	_
 22	deja	dejar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	4:conj	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
-24	por	por	ADP	sps00	ExtPos=ADV	22	advmod	22:advmod	ArgTem=argM:adv|MWE=por_tanto|MWEPOS=ADV
-25	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	24	fixed	24:fixed	SpaceAfter=No
-26	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
+24	por	por	ADP	sps00	_	25	case	25:case	ArgTem=argM:adv|MWE=por_tanto|MWEPOS=ADV
+25	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	22	obl	22:obl	SpaceAfter=No
+26	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
 27	libre	libre	ADJ	aq0cs0	Number=Sing	22	xcomp	22:xcomp	ArgTem=argM:atr
 28	a	a	ADP	sps00	_	30	case	30:case	_
 29	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	det	30:det	_
@@ -4772,8 +4772,8 @@
 34	nido	nido	NOUN	ncms000	Gender=Masc|Number=Sing	32	obj	32:obj	ArgTem=arg1:pat
 35	y	y	CCONJ	cc	_	36	cc	36:cc	_
 36	engordar	engordar	VERB	vmn0000	VerbForm=Inf	32	conj	32:conj	_
-37	de	de	ADP	sps00	ExtPos=ADV	36	advmod	36:advmod	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
-38	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	37	fixed	37:fixed	SpaceAfter=No
+37	de	de	ADP	sps00	_	38	case	38:case	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
+38	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	36	obl	36:obl	SpaceAfter=No
 39	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # sent_id = 3LB-CAST-dc1-3-s3
@@ -4846,8 +4846,8 @@
 31-32	aparearse	_	_	_	_	_	_	_	_
 31	aparear	aparear	VERB	vmn0000	VerbForm=Inf	19	conj	19:conj	_
 32	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	31	expl:pv	31:expl:pv	_
-33	de	de	ADP	sps00	ExtPos=ADV	31	advmod	31:advmod	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
-34	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	33	fixed	33:fixed	_
+33	de	de	ADP	sps00	_	34	case	34:case	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
+34	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	31	obl	31:obl	_
 35	con	con	ADP	sps00	_	36	case	36:case	_
 36	ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	31	obl	31:obl	ArgTem=argM:adv|SpaceAfter=No
 37	.	.	PUNCT	fp	PunctType=Peri	19	punct	19:punct	_
@@ -7841,8 +7841,8 @@
 10	a	a	ADP	sps00	_	11	mark	11:mark	_
 11	contraer	contraer	VERB	vmn0000	VerbForm=Inf	9	xcomp	9:xcomp	_
 12	matrimonio	matrimonio	NOUN	ncms000	Gender=Masc|Number=Sing	11	obj	11:obj	ArgTem=arg1:pat
-13	en	en	ADP	sps00	ExtPos=ADV	12	advmod	12:advmod	MWE=en_breve|MWEPOS=ADV
-14	breve	breve	NOUN	_	_	13	fixed	13:fixed	_
+13	en	en	ADP	sps00	_	14	case	14:case	MWE=en_breve|MWEPOS=ADV
+14	breve	breve	NOUN	_	_	12	nmod	12:nmod	_
 15	con	con	ADP	sps00	_	20	case	20:case	_
 16	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	20:det	_
 17	bella	bello	ADJ	aq0fs0	Gender=Fem|Number=Sing	20	amod	20:amod	_
@@ -8530,9 +8530,9 @@
 # sent_id = 3LB-CAST-t6-2-s9
 # text = Desde luego, vale mucho más que tú, le había susurrado al oído su padre cuando la conoció, dándole un par de palmadas en la espalda.
 # orig_file_sentence 003#78
-1	Desde	desde	NOUN	rg	ExtPos=ADV	4	advmod	4:advmod	MWE=Desde_luego|MWEPOS=ADV
-2	luego	luego	ADV	_	_	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	Desde	desde	NOUN	rg	_	2	case	2:case	MWE=Desde_luego|MWEPOS=ADV
+2	luego	luego	ADV	_	_	4	obl	4:obl	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	vale	valer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	ccomp	12:ccomp	ArgTem=arg1:pat
 5	mucho	mucho	ADV	rg	_	6	advmod	6:advmod	_
 6	más	más	ADV	rg	Degree=Cmp	4	advmod	4:advmod	ArgTem=argM:adv
@@ -11481,11 +11481,11 @@
 2	alivio	alivio	NOUN	ncms000	Gender=Masc|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg0:agt
 3	fiscal	fiscal	ADJ	aq0cs0	Number=Sing	2	amod	2:amod	ArgTem=arg1:tem|Entity=CESSCASTA2000031713968c4)
 4	beneficiará	beneficiar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
-5	sobre	sobre	ADP	sps00	_	4	obl:arg	4:obl:arg	MWE=sobre_todo|MWEPOS=ADV
-6	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	5	fixed	5:fixed	_
-7	a	a	ADP	sps00	_	5	case	5:case	_
+5	sobre	sobre	ADP	sps00	_	6	case	6:case	MWE=sobre_todo|MWEPOS=ADV
+6	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	4	obl:arg	4:obl:arg	_
+7	a	a	ADP	sps00	_	6	case	6:case	_
 8	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-9	hogares	hogar	NOUN	ncmp000	Gender=Masc|Number=Plur	5	nmod	5:nmod	ArgTem=arg1:pat
+9	hogares	hogar	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	6:nmod	ArgTem=arg1:pat
 10	más	más	ADV	rg	Degree=Cmp	11	advmod	11:advmod	_
 11	modestos	modesto	ADJ	aq0mp0	Gender=Masc|Number=Plur	9	amod	9:amod	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
@@ -12553,8 +12553,8 @@
 34	algo	algo	PRON	pi0cs000	Number=Sing|PronType=Ind	33	obj	33:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen)CESSCASTA2000032217638c15)|SpaceAfter=No
 35	,	,	PUNCT	fc	PunctType=Comm	39	punct	39:punct	_
 36	y	y	CCONJ	cc	_	39	cc	39:cc	_
-37	sobre	sobre	ADP	sps00	ExtPos=ADV	39	advmod	39:advmod	ArgTem=argM:adv|MWE=sobre_todo|MWEPOS=ADV
-38	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	37	fixed	37:fixed	_
+37	sobre	sobre	ADP	sps00	_	38	case	38:case	ArgTem=argM:adv|MWE=sobre_todo|MWEPOS=ADV
+38	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	39	obl	39:obl	_
 39	ilusionado	ilusionado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	29	conj	29:conj	ArgTem=argM:adv
 40	con	con	ADP	sps00	_	41	case	41:case	MWE=con_vistas_a|MWEPOS=ADP
 41	vistas	vistas	NOUN	_	_	29	conj	29:conj	_
@@ -13313,8 +13313,8 @@
 4	Iber-X	Iber-X	PROPN	np0000o	_	2	nmod	2:nmod	Entity=(CESSCASTA2000041612432c1-organization-1-CorefType:ident,gstype:spec|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 6	que	que	PRON	pr0cn000	PronType=Rel	10	nsubj	10:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTA2000041612432c1-organization-1-CorefType:ident,gstype:spec)
-7	por	por	ADP	sps00	ExtPos=ADV	10	advmod	10:advmod	ArgTem=argM:tmp|MWE=por_ahora|MWEPOS=ADV
-8	ahora	ahora	ADV	_	_	7	fixed	7:fixed	_
+7	por	por	ADP	sps00	_	8	case	8:case	ArgTem=argM:tmp|MWE=por_ahora|MWEPOS=ADV
+8	ahora	ahora	ADV	_	_	10	obl	10:obl	_
 9	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	10	expl:pv	10:expl:pv	_
 10	encuentra	encontrar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	4:acl:relcl	_
 11	en	en	ADP	sps00	_	12	case	12:case	_
@@ -24833,13 +24833,13 @@
 41	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	42	det	42:det	Entity=(CESSCASTAA200004096498c8--2-CorefType:ident,gstype:gen,HomoDD
 42	empresas	empresa	NOUN	ncfp000	Gender=Fem|Number=Plur	37	obl	37:obl	ArgTem=argM:loc|Entity=CESSCASTAA200004096498c8)|SpaceAfter=No
 43	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	_
-44	sobre	sobre	ADP	sps00	_	42	conj	42:conj	MWE=sobre_todo|MWEPOS=ADP
-45	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	44	fixed	44:fixed	_
-46	en	en	ADP	sps00	_	44	case	44:case	_
+44	sobre	sobre	ADP	sps00	_	45	case	45:case	MWE=sobre_todo|MWEPOS=ADP
+45	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	42	conj	42:conj	_
+46	en	en	ADP	sps00	_	45	case	45:case	_
 47	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	50	det	50:det	Entity=(NOCOREF:Gen--4-gstype:gen
 48	que	que	PRON	pr0cn000	PronType=Rel	50	nsubj	50:nsubj	ArgTem=arg1:tem
 49	ya	ya	ADV	rg	_	50	advmod	50:advmod	ArgTem=argM:tmp
-50	pertenecían	pertenecer	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	44	acl:relcl	44:acl:relcl	_
+50	pertenecían	pertenecer	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	45	acl:relcl	45:acl:relcl	_
 51-52	al	_	_	_	_	_	_	_	_
 51	a	a	ADP	spcms	_	53	case	53:case	_
 52	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	53	det	53:det	_
@@ -27707,8 +27707,8 @@
 22	Fórmula	Fórmula	PROPN	np00000	_	17	nmod	17:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Fórmula_Uno|MWEPOS=PROPN
 23	Uno	Uno	PROPN	_	_	22	flat	22:flat	Entity=NOCOREF:Spec.other)CESSCASTAA2000062923978c9)|SpaceAfter=No
 24	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
-25	sobre	sobre	ADP	sps00	ExtPos=ADV	28	advmod	28:advmod	MWE=sobre_todo|MWEPOS=ADV
-26	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	25	fixed	25:fixed	_
+25	sobre	sobre	ADP	sps00	_	26	case	26:case	MWE=sobre_todo|MWEPOS=ADV
+26	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	28	obl	28:obl	_
 26.1	_	_	PRON	p	_	_	_	28:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000062923978c1-person-1-CorefType:ident,gstype:spec)
 27	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	28	expl:pv	28:expl:pv	_
 28	impone	imponer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	6:advcl	_
@@ -32800,9 +32800,9 @@
 27	para	para	ADP	sps00	_	28	mark	28:mark	_
 28	decidir	decidir	VERB	vmn0000	VerbForm=Inf	22	advcl	22:advcl	ArgTem=argM:fin|SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
-30	sobre	sobre	ADP	sps00	ExtPos=ADV	28	advmod	28:advmod	MWE=sobre_todo|MWEPOS=ADP
-31	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	30	fixed	30:fixed	SpaceAfter=No
-32	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
+30	sobre	sobre	ADP	sps00	_	31	case	31:case	MWE=sobre_todo|MWEPOS=ADP
+31	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	28	obl	28:obl	SpaceAfter=No
+32	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	_
 33	esas	ese	DET	dd0fp0	Gender=Fem|Number=Plur|PronType=Dem	35	det	35:det	Entity=(CESSCASTAA200011107848c5_PLUS_CESSCASTAA200011107848c6--3-CorefType:ident,gstype:gen|SplitAnte=CESSCASTAA200011107848c5<CESSCASTAA200011107848c5_PLUS_CESSCASTAA200011107848c6,CESSCASTAA200011107848c6<CESSCASTAA200011107848c5_PLUS_CESSCASTAA200011107848c6
 34	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	35	nummod	35:nummod	_
 35	medallas	medalla	NOUN	ncfp000	Gender=Fem|Number=Plur	28	obj	28:obj	ArgTem=arg1:pat|Entity=CESSCASTAA200011107848c5_PLUS_CESSCASTAA200011107848c6)|SpaceAfter=No
@@ -38986,10 +38986,10 @@
 25	crecimiento	crecimiento	NOUN	ncms000	Gender=Masc|Number=Sing	23	obj	23:obj	ArgTem=arg2:atr
 26	exponencial	exponencial	ADJ	aq0cs0	Number=Sing	25	amod	25:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
-28	sobre	sobre	ADP	sps00	ExtPos=ADV	23	advmod	23:advmod	MWE=sobre_todo|MWEPOS=ADV
-29	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	28	fixed	28:fixed	_
-30	en	en	ADP	sps00	_	28	case	28:case	_
-31	España	España	PROPN	np00000	_	28	nmod	28:nmod	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec)|SpaceAfter=No
+28	sobre	sobre	ADP	sps00	_	29	case	29:case	MWE=sobre_todo|MWEPOS=ADV
+29	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	23	obl	23:obl	_
+30	en	en	ADP	sps00	_	29	case	29:case	_
+31	España	España	PROPN	np00000	_	29	nmod	29:nmod	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec)|SpaceAfter=No
 32	.	.	PUNCT	fp	PunctType=Peri	23	punct	23:punct	_
 
 # sent_id = CESS-CAST-P-19990802-48-s7
@@ -43449,8 +43449,8 @@
 19	como	como	SCONJ	cs	_	21	mark	21:mark	_
 20	para	para	ADP	sps00	_	21	mark	21:mark	_
 21	imaginar	imaginar	VERB	vmn0000	VerbForm=Inf	18	acl	18:acl	_
-22	por	por	ADP	sps00	ExtPos=ADV	21	advmod	21:advmod	ArgTem=argM:tmp|MWE=por_ahora|MWEPOS=ADV
-23	ahora	ahora	ADV	_	_	22	fixed	22:fixed	_
+22	por	por	ADP	sps00	_	23	case	23:case	ArgTem=argM:tmp|MWE=por_ahora|MWEPOS=ADV
+23	ahora	ahora	ADV	_	_	21	obl	21:obl	_
 24	otra	otra	NOUN	rg	ExtPos=ADV	28	advmod	28:advmod	Entity=(NOCOREF:Gen--5-gstype:gen|MWE=otra_cosa_que|MWEPOS=ADV
 25	cosa	cosa	NOUN	_	_	24	fixed	24:fixed	_
 26	que	que	SCONJ	cs	_	24	fixed	24:fixed	_
@@ -43562,9 +43562,9 @@
 # text = "Por ahora, no va a haber elecciones verdaderamente libres ya que la sociedad civil carece de la fuerza necesaria para contener la marea de desesperados que, en caso de que se celebraran unos comicios, daría la victoria a los integristas", afirma un diplomático.
 # orig_file_sentence 014#58
 1	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
-2	Por	por	ADP	sps00	ExtPos=ADV	8	advmod	8:advmod	ArgTem=argM:tmp|MWE=Por_ahora|MWEPOS=ADV
-3	ahora	ahora	ADV	_	_	2	fixed	2:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
+2	Por	por	ADP	sps00	_	3	case	3:case	ArgTem=argM:tmp|MWE=Por_ahora|MWEPOS=ADV
+3	ahora	ahora	ADV	_	_	8	obl	8:obl	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	no	no	ADV	rn	Polarity=Neg	8	advmod	8:advmod	_
 6	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	ArgTem=arg1:pat
 7	a	a	ADP	sps00	_	8	mark	8:mark	_
@@ -44527,12 +44527,12 @@
 23	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	24:det	Entity=(CESSCASTP1999110132c67--2-CorefType:ident,gstype:gen,HomoDD
 24	integristas	integrista	NOUN	nccp000	Number=Plur	21	nmod	21:nmod	Entity=CESSCASTP1999110132c67)|SpaceAfter=No
 25	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
-26	en	en	ADP	sps00	ExtPos=ADV	21	advmod	21:advmod	MWE=en_especial|MWEPOS=ADV
-27	especial	especial	ADJ	_	_	26	fixed	26:fixed	_
+26	en	en	ADP	sps00	_	27	case	27:case	MWE=en_especial|MWEPOS=ADV
+27	especial	especial	ADJ	_	_	21	nmod	21:nmod	_
 28-29	del	_	_	_	_	_	_	_	_
-28	de	de	ADP	spcms	_	26	case	26:case	_
-29	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	_
-30	movimiento	movimiento	NOUN	ncms000	Gender=Masc|Number=Sing	26	nmod	26:nmod	Entity=(CESSCASTP1999110132c68-organization-1-gstype:spec
+28	de	de	ADP	spcms	_	27	case	27:case	_
+29	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	_
+30	movimiento	movimiento	NOUN	ncms000	Gender=Masc|Number=Sing	27	nmod	27:nmod	Entity=(CESSCASTP1999110132c68-organization-1-gstype:spec
 31	Justicia	Justicia	PROPN	np00000	_	30	appos	30:appos	Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec|MWE=Justicia_y_Caridad|MWEPOS=PROPN
 32	y	y	CCONJ	_	_	33	cc	33:cc	_
 33	Caridad	Caridad	PROPN	_	_	31	conj	31:conj	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
@@ -46056,8 +46056,8 @@
 8	Doble	Doble	PROPN	_	_	7	flat	7:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	Entity=CESSCASTP20000202135c11)
 10	repite	repetir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-11	de	de	ADP	sps00	ExtPos=ADV	10	advmod	10:advmod	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
-12	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	11	fixed	11:fixed	SpaceAfter=No
+11	de	de	ADP	sps00	_	12	case	12:case	ArgTem=argM:adv|MWE=de_nuevo|MWEPOS=ADV
+12	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	10	obl	10:obl	SpaceAfter=No
 13	.	.	PUNCT	fp	PunctType=Peri	10	punct	10:punct	_
 
 # sent_id = CESS-CAST-P-20000202-135-s17
@@ -46329,8 +46329,8 @@
 7	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	8	obl	8:obl	ArgTem=argM:loc|Entity=NOCOREF:Gen)
 7.1	_	_	PRON	p	_	_	_	8:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP20000202135c4-person-1-CorefType:ident,gstype:spec)
 8	hago	hacer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-9	sobre	sobre	ADP	sps00	ExtPos=ADV	8	advmod	8:advmod	MWE=sobre_todo|MWEPOS=ADV
-10	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	9	fixed	9:fixed	_
+9	sobre	sobre	ADP	sps00	_	10	case	10:case	MWE=sobre_todo|MWEPOS=ADV
+10	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	8	obl	8:obl	_
 11	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	8	obj	8:obj	Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD
 12	que	que	PRON	pr0cn000	PronType=Rel	14	nsubj	14:nsubj	ArgTem=arg1:tem
 13	me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	14	obl:arg	14:obl:arg	ArgTem=arg2:exp|Entity=(CESSCASTP20000202135c4-person-1-CorefType:ident,gstype:spec)
@@ -49612,8 +49612,8 @@
 17	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	18:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 18	vascos	vasco	NOUN	ncmp000	Gender=Masc|Number=Plur	19	nsubj	19:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Spec.person)
 19	acudan	acudir	VERB	vmsp3p0	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	ccomp	12:ccomp	ArgTem=arg1:pat
-20	de	de	ADP	sps00	ExtPos=ADV	19	advmod	19:advmod	ArgTem=argM:tmp|MWE=de_nuevo|MWEPOS=ADV
-21	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	20	fixed	20:fixed	_
+20	de	de	ADP	sps00	_	21	case	21:case	ArgTem=argM:tmp|MWE=de_nuevo|MWEPOS=ADV
+21	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	19	obl	19:obl	_
 22	a	a	ADP	sps00	_	24	case	24:case	_
 23	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	24:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 24	urnas	urna	NOUN	ncfp000	Gender=Fem|Number=Plur	19	obl	19:obl	ArgTem=arg4:des|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -51940,8 +51940,8 @@
 # sent_id = CESS-CAST-P-20001201-199-s12
 # text = De entrada se llevaron a las candidatas a protagonizar un bonito anuncio de biquinis en las Islas Maldivas, donde la temperatura no es la de Londres y, de paso, las chicas ligaban bronceado.
 # orig_file_sentence 013#48
-1	De	de	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	MWE=De_entrada|MWEPOS=ADV
-2	entrada	entrada	NOUN	_	_	1	fixed	1:fixed	_
+1	De	de	ADP	sps00	_	2	case	2:case	MWE=De_entrada|MWEPOS=ADV
+2	entrada	entrada	NOUN	_	_	4	obl	4:obl	_
 2.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP20001201199c6-organization-1-CorefType:ident,gstype:spec)
 3	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pass	4:expl:pass	_
 4	llevaron	llevar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -53926,8 +53926,8 @@
 30	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
 31	que	que	PRON	pr0cn000	PronType=Rel	32	nsubj	32:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP20010103139c13--1-CorefType:ident,gstype:gen)
 32	emplean	emplear	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	acl:relcl	23:acl:relcl	_
-33	en	en	ADP	sps00	ExtPos=ADV	37	advmod	37:advmod	MWE=en_conjunto|MWEPOS=ADV
-34	conjunto	conjunto	NOUN	_	_	33	fixed	33:fixed	_
+33	en	en	ADP	sps00	_	34	case	34:case	MWE=en_conjunto|MWEPOS=ADV
+34	conjunto	conjunto	NOUN	_	_	37	nmod	37:nmod	_
 35	unos	uno	PRON	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	36	nmod	36:nmod	Entity=(NOCOREF:Gen--3-gstype:gen
 36	980	980	NUM	dn0000	NumForm=Digit|NumType=Card	37	nummod	37:nummod	_
 37	trabajadores	trabajador	NOUN	ncmp000	Gender=Masc|Number=Plur	32	obj	32:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)CESSCASTP20010103139c13)|SpaceAfter=No
@@ -58252,8 +58252,8 @@
 5	en	en	ADP	sps00	ExtPos=ADV	6	case	6:case	MWE=en_vivo|MWEPOS=ADV
 6	vivo	vivo	NOUN	_	_	4	nmod	4:nmod	_
 7	y	y	CCONJ	cc	_	8	cc	8:cc	_
-8	en	en	ADP	sps00	_	5	conj	5:conj	MWE=en_directo|MWEPOS=ADV
-9	directo	directo	NOUN	_	_	8	fixed	8:fixed	Entity=CESSCASTP20011202122c3)
+8	en	en	ADP	sps00	_	9	case	9:case	MWE=en_directo|MWEPOS=ADV
+9	directo	directo	NOUN	_	_	5	conj	5:conj	Entity=CESSCASTP20011202122c3)
 10	tras	tras	ADP	sps00	_	12	case	12:case	_
 11	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTP20011202122c4--2-gstype:gen
 12	muralla	muralla	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	2:obl	ArgTem=arg2:loc
@@ -59193,8 +59193,8 @@
 2	compra	compra	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg1:pat|Entity=CESSCASTP2001120266c6)
 3	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pass	4:expl:pass	_
 4	formalizará	formalizar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
-5	en	en	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	ArgTem=argM:tmp|MWE=en_breve|MWEPOS=ADV
-6	breve	breve	NOUN	_	_	5	fixed	5:fixed	SpaceAfter=No
+5	en	en	ADP	sps00	_	6	case	6:case	ArgTem=argM:tmp|MWE=en_breve|MWEPOS=ADV
+6	breve	breve	NOUN	_	_	4	obl	4:obl	SpaceAfter=No
 7	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
 # sent_id = CESS-CAST-P-20011202-66-s9
