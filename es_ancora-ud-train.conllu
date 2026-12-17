@@ -64669,10 +64669,10 @@
 # sent_id = 3LB-CAST-dc2-5-s8
 # text = A fin de cuentas siempre resulta más fácil y barato cultivar bacterias y virus que fabricar una bomba atómica.
 # orig_file_sentence 019#46
-1	A	a	ADP	sps00	ExtPos=ADV	6	advmod	6:advmod	ArgTem=argM:adv|MWE=A_fin_de_cuentas|MWEPOS=ADV
-2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
-3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
-4	cuentas	cuentas	NOUN	_	_	1	fixed	1:fixed	_
+1	A	a	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=A_fin_de_cuentas|MWEPOS=ADV
+2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	6	obl	6:obl	_
+3	de	de	ADP	sps00	_	4	case	4:case	_
+4	cuentas	cuentas	NOUN	ncfp000	Gender=Fem|Number=Plur	2	nmod	2:nmod	_
 5	siempre	siempre	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:tmp
 6	resulta	resultar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 7	más	más	ADV	rg	Degree=Cmp	8	advmod	8:advmod	_
@@ -97147,18 +97147,18 @@
 # sent_id = 3LB-CAST-t5-4-s11
 # text = A fin de cuentas la que cocinaba era ella, qué caramba.
 # orig_file_sentence 029#59
-1	A	a	ADP	sps00	ExtPos=ADV	9	advmod	9:advmod	ArgTem=argM:adv|MWE=A_fin_de_cuentas|MWEPOS=ADV
-2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	1	fixed	1:fixed	_
-3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
-4	cuentas	cuentas	NOUN	_	_	1	fixed	1:fixed	_
-5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	7:det	_
+1	A	a	ADP	sps00	_	2	case	2:case	ArgTem=argM:adv|MWE=A_fin_de_cuentas|MWEPOS=ADV
+2	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	9	obl	9:obl	_
+3	de	de	ADP	sps00	_	4	case	4:case	_
+4	cuentas	cuentas	NOUN	ncfp000	Gender=Fem|Number=Plur	2	nmod	2:nmod	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	nsubj	9:nsubj	_
 6	que	que	PRON	pr0cn000	PronType=Rel	7	nsubj	7:nsubj	ArgTem=arg0:agt
-7	cocinaba	cocinar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	csubj	9:csubj	ArgTem=arg1:tem
+7	cocinaba	cocinar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	acl:relcl	5:acl:relcl	ArgTem=arg1:tem
 8	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	cop	9:cop	_
 9	ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	0	root	0:root	ArgTem=arg2:atr|SpaceAfter=No
-10	,	,	PUNCT	fc	PunctType=Comm	11	punct	11:punct	_
-11	qué	qué	INTJ	_	_	9	dep	9:dep	MWE=qué_caramba|MWEPOS=INTJ
-12	caramba	caramba	INTJ	_	_	11	dep	11:dep	SpaceAfter=No
+10	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
+11	qué	qué	DET	_	PronType=Exc	12	det	12:det	MWE=qué_caramba|MWEPOS=INTJ
+12	caramba	caramba	INTJ	_	_	9	discourse	9:discourse	SpaceAfter=No
 13	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
 # sent_id = 3LB-CAST-t5-4-s12
@@ -209827,7 +209827,7 @@
 # orig_file_sentence 074#40
 1	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	SpaceAfter=No
 1.1	_	_	PRON	p	_	_	_	2:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200002118933c2_PLUS_CESSCASTAA200002118933c3-other-1-gstype:spec)|SplitAnte=CESSCASTAA200002118933c2<CESSCASTAA200002118933c2_PLUS_CESSCASTAA200002118933c3,CESSCASTAA200002118933c3<CESSCASTAA200002118933c2_PLUS_CESSCASTAA200002118933c3
-2	Venimos	venir	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	46	advcl	46:advcl	SpaceAfter=No
+2	Venimos	venir	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	46	ccomp	46:ccomp	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 4	entonces	entonces	ADV	rg	_	2	advmod	2:advmod	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -209853,15 +209853,15 @@
 23	a	a	ADP	spcms	_	25	case	25:case	_
 24	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
 25	MERCOSUR	MERCOSUR	PROPN	np00000	_	22	obl:arg	22:obl:arg	ArgTem=arg2:ben|Entity=(CESSCASTAA200002118933c16-organization-1-gstype:spec)|SpaceAfter=No
-26	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
-27	a	a	ADP	cs	ExtPos=ADV	22	advmod	22:advmod	MWE=a_fin_de|MWEPOS=SCONJ
-28	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	27	fixed	27:fixed	_
-29	de	de	ADP	sps00	_	27	fixed	27:fixed	_
-30	que	que	SCONJ	cs	_	33	mark	33:mark	_
+26	,	,	PUNCT	fc	PunctType=Comm	33	punct	33:punct	_
+27	a	a	ADP	sps00	_	28	case	28:case	MWE=a_fin_de|MWEPOS=SCONJ
+28	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	33	obl	33:obl	_
+29	de	de	ADP	sps00	_	30	case	30:case	_
+30	que	que	PRON	pr0cn000	PronType=Rel	28	nmod	28:nmod	_
 30.1	_	_	PRON	p	_	_	_	31:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200002118933c16-organization-1-CorefType:ident,gstype:spec)
 31	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	cop	33:cop	ArgTem=argM:fin
 32	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	Entity=(CESSCASTAA200002118933c16-organization-2-CorefType:pred.definit,gstype:spec
-33	instrumento	instrumento	NOUN	ncms000	Gender=Masc|Number=Sing	27	advcl	27:advcl	ArgTem=arg2:atr
+33	instrumento	instrumento	NOUN	ncms000	Gender=Masc|Number=Sing	22	advcl	22:advcl	ArgTem=arg2:atr
 34	que	que	PRON	pr0cn000	PronType=Rel	36	obj	36:obj	ArgTem=arg1:pat|Entity=(CESSCASTAA200002118933c16-organization-1-CorefType:ident,gstype:spec)
 35	todos	todo	PRON	pi0mp000	Gender=Masc|Number=Plur|PronType=Tot	36	nsubj	36:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200002118933c15--1-CorefType:ident,gstype:gen)
 36	deseamos	desear	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	33	acl:relcl	33:acl:relcl	_
