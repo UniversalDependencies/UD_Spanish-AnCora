@@ -17207,7 +17207,7 @@
 17	piloto	piloto	NOUN	nccs000	Number=Sing	20	nsubj	20:nsubj	ArgTem=arg0:agt
 18	gerundense	gerundense	ADJ	aq0cs0	Number=Sing	17	amod	17:amod	Entity=CESSCASTA2000061814736c3)
 19	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux	20:aux	_
-20	mantenido	mantener	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	31	parataxis	31:parataxis	_
+20	mantenido	mantener	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
 21	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	Entity=(NOCOREF:Gen--3-gstype:gen
 22	impresionante	impresionante	ADJ	aq0cs0	Number=Sing	23	amod	23:amod	_
 23	lucha	lucha	NOUN	ncfs000	Gender=Fem|Number=Sing	20	obj	20:obj	ArgTem=arg1:pat
@@ -17219,12 +17219,12 @@
 29	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	28	punct	28:punct	Entity=CESSCASTA2000061814736c1)NOCOREF:Spec.person)NOCOREF:Gen)|SpaceAfter=No
 30	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 31-32	al	_	_	_	_	_	_	_	MWE=al_tiempo_que|MWEPOS=CCONJ
-31	a	a	ADP	cc	_	0	root	0:root	MWE=al_tiempo_que|MWEPOS=CCONJ
-32	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	fixed	31:fixed	_
-33	tiempo	tiempo	NOUN	_	_	31	fixed	31:fixed	_
-34	que	que	SCONJ	cs	_	31	fixed	31:fixed	_
+31	a	a	ADP	sps00	_	33	case	33:case	MWE=al_tiempo_que|MWEPOS=CCONJ
+32	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	_
+33	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	20	obl	20:obl	_
+34	que	que	SCONJ	cs	_	35	mark	35:mark	_
 34.1	_	_	PRON	p	_	_	_	35:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000061814736c3-person-1-CorefType:ident,gstype:spec)
-35	defendía	defender	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	31	parataxis	31:parataxis	_
+35	defendía	defender	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	33	acl	33:acl	_
 36	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	38	det	38:det	Entity=(NOCOREF:Gen--3-gstype:gen(CESSCASTA2000061814736c3-person-1-CorefType:ident,gstype:spec)
 37	séptima	séptimo	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumType=Ord	38	amod	38:amod	_
 38	plaza	plaza	NOUN	ncfs000	Gender=Fem|Number=Sing	35	obj	35:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
@@ -17251,7 +17251,7 @@
 58	a	a	ADP	spcms	_	60	case	60:case	_
 59	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	60	det	60:det	_
 60	brasileño	brasileño	NOUN	ncms000	Gender=Masc|Number=Sing	57	obj	57:obj	ArgTem=arg1:pat|Entity=(CESSCASTA2000061814736c10-person-1-CorefType:ident,gstype:spec)CESSCASTA2000061814736c9)|SpaceAfter=No
-61	.	.	PUNCT	fp	PunctType=Peri	31	punct	31:punct	_
+61	.	.	PUNCT	fp	PunctType=Peri	20	punct	20:punct	_
 
 # sent_id = CESS-CAST-A-20000618-14736-s8
 # text = En su fase final, la carrera ha sido neutralizada dos veces consecutivas por los accidentes de Christian Fittipaldi (Lola/Ford) y Gil de Ferran (Reynard/Honda), y Roberto Moreno.
