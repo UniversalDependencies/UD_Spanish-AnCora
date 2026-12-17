@@ -1749,7 +1749,7 @@
 18	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	_
 19	dentista	dentista	NOUN	nccs000	Number=Sing	17	nsubj	17:nsubj	ArgTem=arg0:agt|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
-21	nada	nada	NOUN	rn	ExtPos=ADV	23	advmod	23:advmod	MWE=nada_de|MWEPOS=ADV
+21	nada	nada	NOUN	rn	ExtPos=ADV	23	obl	23:obl	MWE=nada_de|MWEPOS=ADV
 22	de	de	ADP	sps00	_	21	fixed	21:fixed	_
 23-24	tirarlos	_	_	_	_	_	_	_	SpaceAfter=No
 23	tirar	tirar	VERB	vmn0000	VerbForm=Inf	10	acl	10:acl	_
@@ -6053,8 +6053,8 @@
 # orig_file_sentence 002#83
 1	En	en	ADP	sps00	_	2	case	2:case	_
 2	muchas	mucho	PRON	pi0fp000	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	6	obl	6:obl	ArgTem=arg2:loc
-3	tan	tan	NOUN	rg	ExtPos=ADV	6	advmod	6:advmod	ArgTem=argM:adv|MWE=tan_sólo|MWEPOS=ADV
-4	sólo	sólo	ADV	rg	_	3	fixed	3:fixed	_
+3	tan	tan	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:adv|MWE=tan_sólo|MWEPOS=ADV
+4	sólo	sólo	ADV	rg	_	3	advmod	3:advmod	_
 5	se	él	PRON	pp3cn000	Case=Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pv	6:expl:pv	_
 6	encuentra	encontrar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 7	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
@@ -13743,7 +13743,7 @@
 27	entiende	entender	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	conj	15:conj	_
 28	que	que	SCONJ	cs	_	32	mark	32:mark	_
 29	"	"	PUNCT	fe	PunctType=Quot	32	punct	32:punct	SpaceAfter=No
-30	cuanto	cuanto	ADV	rg	_	32	advmod	32:advmod	ArgTem=argM:adv
+30	cuanto	cuanto	ADV	rg	_	32	obl	32:obl	ArgTem=argM:adv
 31	más	más	ADV	rg	Degree=Cmp	32	advmod	32:advmod	ArgTem=argM:adv
 31.1	_	_	PRON	p	_	_	_	32:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000042317037c2-organization-1-CorefType:ident,gstype:spec)
 32	use	usar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	ccomp	27:ccomp	ArgTem=argM:adv,arg1:pat
@@ -14268,7 +14268,7 @@
 56.1	_	_	PRON	p	_	_	_	56:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000042317037c1-person-1-CorefType:ident,gstype:spec)
 57	,	,	PUNCT	fc	PunctType=Comm	56	punct	56:punct	_
 58	"	"	PUNCT	fe	PunctType=Quot	61	punct	61:punct	SpaceAfter=No
-59	cuanto	cuanto	ADV	rg	_	61	advmod	61:advmod	ArgTem=argM:adv
+59	cuanto	cuanto	ADV	rg	_	61	obl	61:obl	ArgTem=argM:adv
 60	más	más	ADV	rg	Degree=Cmp	61	advmod	61:advmod	ArgTem=argM:adv
 61	chillan	chillar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	advcl	1:advcl	SpaceAfter=No
 61.1	_	_	PRON	p	_	_	_	61:nsubj	ArgTem=arg0:src|Entity=(CESSCASTA2000042317037c23--1-CorefType:ident,gstype:gen)
@@ -19701,8 +19701,8 @@
 # sent_id = CESS-CAST-A-20001203-1592-s5
 # text = Ahora bien, para Pascual, "entre alguien o no, lo cierto es que el 51 por ciento de la compañía siempre será del Grupo Turístico Teinver".
 # orig_file_sentence 005#43
-1	Ahora	ahora	ADV	rg	ExtPos=ADV	15	advmod	15:advmod	MWE=Ahora_bien|MWEPOS=ADV
-2	bien	bien	ADV	_	_	1	fixed	1:fixed	SpaceAfter=No
+1	Ahora	ahora	ADV	rg	_	15	advmod	15:advmod	MWE=Ahora_bien|MWEPOS=ADV
+2	bien	bien	ADV	_	_	1	advmod	1:advmod	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	para	para	ADP	sps00	_	5	case	5:case	_
 5	Pascual	Pascual	PROPN	np0000p	_	15	obl	15:obl	ArgTem=argM:adv|Entity=(CESSCASTA200012031592c1-person-1-CorefType:ident,gstype:spec)|SpaceAfter=No
@@ -20185,8 +20185,8 @@
 # sent_id = CESS-CAST-A-20001203-1592-s13
 # text = Así mismo, se van a aumentar las frecuencias con Washington, Buenos Aires, La Habana, París, y Lisboa, y en el caso de la capital francesa, "vamos a lanzar durante los seis primeros meses de 2001 una campaña agresiva de precios de tal forma que se pueda hacer una ida y vuelta por tan solo 9.800 pesetas".
 # orig_file_sentence 005#51
-1	Así	así	ADV	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Así_mismo|MWEPOS=ADV
-2	mismo	mismo	ADJ	_	_	1	fixed	1:fixed	SpaceAfter=No
+1	Así	así	ADV	rg	_	5	advmod	5:advmod	MWE=Así_mismo|MWEPOS=ADV
+2	mismo	mismo	ADJ	_	_	1	advmod	1:advmod	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pass	5:expl:pass	_
 5	van	ir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -20246,8 +20246,8 @@
 58	y	y	CCONJ	cc	_	59	cc	59:cc	_
 59	vuelta	vuelta	NOUN	ncfs000	Gender=Fem|Number=Sing	57	conj	57:conj	_
 60	por	por	ADP	sps00	_	64	case	64:case	_
-61	tan	tan	NOUN	rg	ExtPos=ADV	64	advmod	64:advmod	Entity=(NOCOREF:Spec.number-number-4-gstype:spec|MWE=tan_solo|MWEPOS=ADV
-62	solo	sólo	ADV	rg	_	61	fixed	61:fixed	_
+61	tan	tan	ADV	rg	_	64	advmod	64:advmod	Entity=(NOCOREF:Spec.number-number-4-gstype:spec|MWE=tan_solo|MWEPOS=ADV
+62	solo	sólo	ADV	rg	_	61	advmod	61:advmod	_
 63	9.800	9800	NUM	dn0000	NumForm=Digit|NumType=Card	64	nummod	64:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 64	pesetas	peseta	NOUN	zm	Gender=Fem|Number=Plur	57	nmod	57:nmod	ArgTem=argM:ext|Currency=Yes|Entity=NOCOREF:Spec.number)NOCOREF:Spec.number)NOCOREF:Gen)|SpaceAfter=No
 65	"	"	PUNCT	fe	PunctType=Quot	36	punct	36:punct	SpaceAfter=No
@@ -25286,8 +25286,8 @@
 15	que	que	PRON	pr0cn000	PronType=Rel	16	nsubj	16:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200004128873c13--1-CorefType:ident,gstype:gen)
 16	contenía	contener	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	13	acl:relcl	13:acl:relcl	SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
-18	asi	asi	ADV	rg	ExtPos=ADV	16	advmod	16:advmod	MWE=asi_mismo|MWEPOS=ADV
-19	mismo	mismo	ADJ	_	_	18	fixed	18:fixed	SpaceAfter=No
+18	asi	asi	ADV	rg	_	16	advmod	16:advmod	MWE=asi_mismo|MWEPOS=ADV
+19	mismo	mismo	ADJ	_	_	18	advmod	18:advmod	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 21	especificaciones	especificación	NOUN	ncfp000	Gender=Fem|Number=Plur	16	obj	16:obj	ArgTem=arg2:atr|Entity=(NOCOREF:Gen--1-gstype:gen
 22	relativas	relativo	ADJ	aq0fp0	Gender=Fem|Number=Plur	21	amod	21:amod	_
@@ -46038,8 +46038,8 @@
 12	porque	porque	SCONJ	cs	_	14	mark	14:mark	_
 13	Sentir	Sentir	PROPN	np00000	_	14	nsubj	14:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP20000202135c9-other-1-CorefType:ident,gstype:spec)
 14	suena	sonar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	4:advcl	ArgTem=argM:adv
-15	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	17	advmod	17:advmod	MWE=más_bien|MWEPOS=ADV
-16	bien	bien	ADV	_	_	15	fixed	15:fixed	_
+15	más	más	ADV	rg	Degree=Cmp	17	advmod	17:advmod	MWE=más_bien|MWEPOS=ADV
+16	bien	bien	ADV	_	_	15	advmod	15:advmod	_
 17	italiana	italiano	ADJ	aq0fs0	Gender=Fem|Number=Sing	14	obj	14:obj	ArgTem=argM:atr|SpaceAfter=No
 18	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
@@ -61675,8 +61675,8 @@
 10	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	_
 11	fútbol	fútbol	NOUN	ncms000	Gender=Masc|Number=Sing	8	nmod	8:nmod	Entity=(CESSCASTP2002060151c9--1-CorefType:ident,gstype:gen,HomoDD)NOCOREF:Gen)|SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
-13	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	15	advmod	15:advmod	MWE=más_bien|MWEPOS=ADV
-14	bien	bien	ADV	_	_	13	fixed	13:fixed	_
+13	más	más	ADV	rg	Degree=Cmp	15	advmod	15:advmod	MWE=más_bien|MWEPOS=ADV
+14	bien	bien	ADV	_	_	13	advmod	13:advmod	_
 15	parece	parecer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	5:advcl	_
 16	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	17:det	_
 17	bonvivant	bonvivant	NOUN	nc00000	_	15	xcomp	15:xcomp	ArgTem=arg2:atr|SpaceAfter=No

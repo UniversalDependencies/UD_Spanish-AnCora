@@ -1420,8 +1420,8 @@
 2	de	de	ADP	sps00	_	4	case	4:case	_
 3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	4:det	_
 4	condena	condena	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	1:obl	ArgTem=arg3:ein
-5	a	a	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	ArgTem=arg2:tem|MWE=a_muerte|MWEPOS=ADV
-6	muerte	muerte	NOUN	_	_	5	fixed	5:fixed	_
+5	a	a	ADP	sps00	_	6	case	6:case	ArgTem=arg2:tem|MWE=a_muerte|MWEPOS=ADV
+6	muerte	muerte	NOUN	_	_	4	nmod	4:nmod	_
 7	a	a	ADP	sps00	_	9	case	9:case	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	_
 9	libertad	libertad	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	1:obl	ArgTem=arg4:efi
@@ -6367,8 +6367,8 @@
 1	CiU	CiU	PROPN	np0000o	_	2	nsubj	2:nsubj	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.organization-organization-1-gstype:spec)
 2	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	tener	tener	VERB	vmn0000	VerbForm=Inf	2	xcomp	2:xcomp	ArgTem=arg1:pat
-4	cuanto	cuanto	PRON	rg	ExtPos=ADV|PronType=Rel	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=cuanto_antes|MWEPOS=ADV
-5	antes	antes	ADV	_	_	4	fixed	4:fixed	_
+4	cuanto	cuanto	PRON	rg	PronType=Rel	3	obl	3:obl	ArgTem=argM:tmp|MWE=cuanto_antes|MWEPOS=ADV
+5	antes	antes	ADV	_	_	4	advmod	4:advmod	_
 6	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	7:det	_
 7	policía	policía	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	3:obj	ArgTem=arg2:atr
 8	autonómica	autonómico	ADJ	aq0fs0	Gender=Fem|Number=Sing	7	amod	7:amod	_
@@ -16267,8 +16267,8 @@
 7	de	de	ADP	sps00	_	9	mark	9:mark	_
 8	haber	haber	AUX	van0000	VerbForm=Inf	9	aux	9:aux	_
 9	disputado	disputar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	advcl	6:advcl	_
-10	tan	tan	NOUN	rg	ExtPos=ADV	13	advmod	13:advmod	Entity=(NOCOREF:Gen--4-gstype:gen|MWE=tan_solo|MWEPOS=ADV
-11	solo	sólo	ADV	rg	_	10	fixed	10:fixed	_
+10	tan	tan	ADV	rg	_	13	advmod	13:advmod	Entity=(NOCOREF:Gen--4-gstype:gen|MWE=tan_solo|MWEPOS=ADV
+11	solo	sólo	ADV	rg	_	10	advmod	10:advmod	_
 12	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	_
 13	prueba	prueba	NOUN	ncfs000	Gender=Fem|Number=Sing	9	obj	9:obj	ArgTem=arg1:pat
 14	de	de	ADP	sps00	_	15	case	15:case	_
@@ -23032,8 +23032,8 @@
 17	que	que	SCONJ	cs	_	22	mark	22:mark	_
 18	estas	este	PRON	pd0fp000	Gender=Fem|Number=Plur|PronType=Dem	22	nsubj	22:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200002043836c28--1-CorefType:ident,gstype:gen)
 19	serán	ser	AUX	vsif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	22	cop	22:cop	ArgTem=arg1:pat
-20	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	22	advmod	22:advmod	ArgTem=argM:adv|MWE=más_bien|MWEPOS=ADV
-21	bien	bien	ADV	_	_	20	fixed	20:fixed	_
+20	más	más	ADV	rg	Degree=Cmp	22	advmod	22:advmod	ArgTem=argM:adv|MWE=más_bien|MWEPOS=ADV
+21	bien	bien	ADV	_	_	20	advmod	20:advmod	_
 22	moderadas	moderado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	16	ccomp	16:ccomp	ArgTem=arg2:atr|SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	27	punct	27:punct	_
 24	y	y	CCONJ	cc	_	27	cc	27:cc	_
@@ -31057,8 +31057,8 @@
 3	se	él	PRON	p0000000	Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:impers	5:expl:impers	_
 4	me	yo	PRON	pp1cs000	Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:impers	5:expl:impers	ArgTem=arg2:ben|Entity=(CESSCASTAA2000062721634c1-person-1-CorefType:ident,gstype:spec)
 5	pregunta	preguntar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	ArgTem=arg1:pat|Cxn=Interrogative-Polar-Direct|CxnElt=5:Interrogative-Polar-Direct.Clause
-6	a	a	ADP	sps00	ExtPos=ADV	5	advmod	5:advmod	ArgTem=argM:tmp|MWE=a_menudo|MWEPOS=ADV
-7	menudo	menudo	ADJ	aq0ms0	Gender=Masc|Number=Sing	6	fixed	6:fixed	SpaceAfter=No
+6	a	a	ADP	sps00	_	7	case	7:case	ArgTem=argM:tmp|MWE=a_menudo|MWEPOS=ADV
+7	menudo	menudo	ADJ	aq0ms0	Gender=Masc|Number=Sing	5	obl	5:obl	SpaceAfter=No
 8	:	:	PUNCT	fd	PunctType=Colo	11	punct	11:punct	_
 9	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	11	punct	11:punct	SpaceAfter=No
 10	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux	11:aux	_
@@ -33762,8 +33762,8 @@
 6	Primera	primero	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumType=Ord	3	obl	3:obl	ArgTem=argM:loc|MWE=Primera_División|MWEPOS=PROPN
 7	División	División	PROPN	_	_	6	flat	6:flat	Entity=CESSCASTAA200009117351c2)
 8	con	con	ADP	sps00	_	12	case	12:case	_
-9	tan	tan	NOUN	rg	ExtPos=ADV	12	advmod	12:advmod	MWE=tan_sólo|MWEPOS=ADV
-10	sólo	sólo	ADV	rg	_	9	fixed	9:fixed	_
+9	tan	tan	ADV	rg	_	12	advmod	12:advmod	MWE=tan_sólo|MWEPOS=ADV
+10	sólo	sólo	ADV	rg	_	9	advmod	9:advmod	_
 11	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTAA200009117351c1--2-gstype:gen
 12	jugador	jugador	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	3:obl	ArgTem=argM:adv
 13-14	del	_	_	_	_	_	_	_	_
@@ -34026,8 +34026,8 @@
 13	fútbol	fútbol	NOUN	ncms000	Gender=Masc|Number=Sing	10	nmod	10:nmod	Entity=(CESSCASTAA200009117351c10--1-CorefType:ident,gstype:gen,HomoDD
 14	español	español	ADJ	aq0ms0	Gender=Masc|Number=Sing	13	amod	13:amod	Entity=CESSCASTAA200009117351c10)CESSCASTAA200009117351c2)
 15	y	y	CCONJ	cc	_	32	cc	32:cc	_
-16	tan	tan	NOUN	rg	ExtPos=ADV	18	advmod	18:advmod	MWE=tan_sólo|MWEPOS=ADV
-17	sólo	sólo	ADV	rg	_	16	fixed	16:fixed	_
+16	tan	tan	ADV	rg	_	18	advmod	18:advmod	MWE=tan_sólo|MWEPOS=ADV
+17	sólo	sólo	ADV	rg	_	16	advmod	16:advmod	_
 18	Walter	Walter	PROPN	np00000	_	32	nsubj	32:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200009117351c17--1|MWE=Walter_Gaitán|MWEPOS=PROPN
 19	Gaitán	Gaitán	PROPN	_	_	18	flat	18:flat	_
 20	y	y	CCONJ	cc	_	21	cc	21:cc	_
@@ -36402,8 +36402,8 @@
 # sent_id = CESS-CAST-AA-20001029-24092-s14
 # text = Aún así, Lekunberri pudo devolver el empate al marcador con un cabezazo que se estrelló en el poste (m.89).
 # orig_file_sentence 007#90
-1	Aún	aún	NOUN	rg	ExtPos=ADV	6	advmod	6:advmod	MWE=Aún_así|MWEPOS=ADV
-2	así	así	ADV	_	_	1	fixed	1:fixed	SpaceAfter=No
+1	Aún	aún	ADV	rg	_	6	advmod	6:advmod	MWE=Aún_así|MWEPOS=ADV
+2	así	así	ADV	_	_	1	advmod	1:advmod	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	Lekunberri	Lekunberri	PROPN	np00000	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.person-person-1-gstype:spec)
 5	pudo	poder	AUX	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	aux	6:aux	_
@@ -40128,8 +40128,8 @@
 11	evitar	evitar	VERB	vmn0000	VerbForm=Inf	8	advcl	8:advcl	ArgTem=argM:fin
 12	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	13:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 13	condena	condena	NOUN	ncfs000	Gender=Fem|Number=Sing	11	obj	11:obj	ArgTem=arg1:pat
-14	a	a	ADP	sps00	ExtPos=ADV	13	advmod	13:advmod	ArgTem=arg2:tem|MWE=a_muerte|MWEPOS=ADV
-15	muerte	muerte	NOUN	_	_	14	fixed	14:fixed	_
+14	a	a	ADP	sps00	_	15	case	15:case	ArgTem=arg2:tem|MWE=a_muerte|MWEPOS=ADV
+15	muerte	muerte	NOUN	_	_	13	nmod	13:nmod	_
 16	laboral	laboral	ADJ	aq0cs0	Number=Sing	13	amod	13:amod	_
 17	de	de	ADP	sps00	_	18	case	18:case	_
 18	personas	persona	NOUN	ncfp000	Gender=Fem|Number=Plur	13	nmod	13:nmod	ArgTem=arg1:pat|Entity=(CESSCASTP1999020211c22--1-gstype:gen
@@ -41866,8 +41866,8 @@
 14	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	15:expl:pv	_
 15	haga	hacer	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	10:ccomp	ArgTem=arg1:pat
 16	marxista	marxista	ADJ	aq0cs0	Number=Sing	15	obj	15:obj	ArgTem=arg2:atr
-17	tan	tan	NOUN	rg	ExtPos=ADV	23	advmod	23:advmod	MWE=tan_sólo|MWEPOS=ADV
-18	sólo	sólo	ADV	rg	_	17	fixed	17:fixed	_
+17	tan	tan	ADV	rg	_	23	advmod	23:advmod	MWE=tan_sólo|MWEPOS=ADV
+18	sólo	sólo	ADV	rg	_	17	advmod	17:advmod	_
 19	porque	porque	SCONJ	cs	_	23	mark	23:mark	_
 20	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	det	21:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTP1999030213c7--1-CorefType:ident,gstype:gen)
 21	pueblo	pueblo	NOUN	ncms000	Gender=Masc|Number=Sing	23	nsubj	23:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
