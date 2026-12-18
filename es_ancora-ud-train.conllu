@@ -34141,7 +34141,7 @@
 33	de	de	ADP	spcms	_	35	case	35:case	_
 34	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	35:det	_
 35	exterior	exterior	NOUN	ncms000	Gender=Masc|Number=Sing	32	obl	32:obl	ArgTem=arg3:ori
-36	apenas	apenas	NOUN	rg	ExtPos=ADV	38	advmod	38:advmod	MWE=apenas_si|MWEPOS=ADV
+36	apenas	apenas	ADV	rg	ExtPos=ADV	38	advmod	38:advmod	MWE=apenas_si|MWEPOS=ADV
 37	si	si	SCONJ	cs	_	36	fixed	36:fixed	_
 38	encontraban	encontrar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	conj	10:conj	_
 39	eco	eco	NOUN	ncms000	Gender=Masc|Number=Sing	38	obj	38:obj	ArgTem=arg1:pat
@@ -34431,7 +34431,7 @@
 14	chicas	chica	NOUN	ncfp000	Gender=Fem|Number=Plur	19	nsubj	19:nsubj	ArgTem=arg1:tem
 15	de	de	ADP	sps00	_	16	case	16:case	_
 16	entonces	entonces	ADV	rg	_	14	advmod	14:advmod	_
-17	apenas	apenas	NOUN	rg	ExtPos=ADV	19	advmod	19:advmod	ArgTem=argM:adv|MWE=apenas_si|MWEPOS=ADV
+17	apenas	apenas	ADV	rg	ExtPos=ADV	19	advmod	19:advmod	ArgTem=argM:adv|MWE=apenas_si|MWEPOS=ADV
 18	si	si	SCONJ	cs	_	17	fixed	17:fixed	_
 19	teníamos	tener	VERB	vmii1p0	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 20	oportunidades	oportunidad	NOUN	ncfp000	Gender=Fem|Number=Plur	19	obj	19:obj	ArgTem=arg2:atr|SpaceAfter=No
@@ -98913,7 +98913,7 @@
 # sent_id = 3LB-CAST-t6-0-s1
 # text = Apenas despertó aquella mañana, la lengua seca, y firme contra el paladar, se asustó del sabor nauseabundo de su propio aliento.
 # orig_file_sentence 030#26
-1	Apenas	apenas	SCONJ	cs	_	2	mark	2:mark	_
+1	Apenas	apenas	ADV	rg	_	2	advmod	2:advmod	_
 2	despertó	despertar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	17	advcl	17:advcl	ArgTem=argM:cau
 3	aquella	aquel	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	4	det	4:det	_
 4	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	2:obl	ArgTem=argM:tmp|SpaceAfter=No

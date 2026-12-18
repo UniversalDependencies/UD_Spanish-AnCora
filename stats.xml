@@ -17,18 +17,18 @@
   <tags unique="17">
     <tag name="ADJ">36947</tag><!-- primero, nuevo, último, pasado, próximo, español, gran, político, mayor, segundo -->
     <tag name="ADP">87843</tag><!-- de, en, a, por, con, para, entre, sobre, sin, desde -->
-    <tag name="ADV">18761</tag><!-- no, más, hoy, también, ya, mucho, ayer, sólo, después, ahora -->
+    <tag name="ADV">18764</tag><!-- no, más, hoy, también, ya, mucho, ayer, sólo, después, ahora -->
     <tag name="AUX">13619</tag><!-- ser, haber, estar, poder, deber, saber, querer, be, sein -->
     <tag name="CCONJ">14914</tag><!-- y, pero, o, e, ni, sino, i, u, bien, ó -->
     <tag name="DET">84469</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">177</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
-    <tag name="NOUN">99465</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
+    <tag name="NOUN">99463</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
     <tag name="NUM">10091</tag><!-- dos, ciento, tres, cinco, cuatro, 1999, ambos, seis, 20, 2000 -->
     <tag name="PART">2</tag><!-- nicht, to -->
     <tag name="PRON">25208</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
     <tag name="PROPN">41278</tag><!-- España, Madrid, Barcelona, José, PP, Estado, Juan, nacional, Estados, aznar -->
     <tag name="PUNCT">65624</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
-    <tag name="SCONJ">12689</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
+    <tag name="SCONJ">12688</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
     <tag name="SYM">387</tag><!-- %, a, b, *, 22, 23, 8, 9, @, c -->
     <tag name="VERB">48653</tag><!-- tener, hacer, decir, dar, haber, ir, llegar, ver, querer, poner -->
     <tag name="X">3</tag><!-- hi, ja, som -->
@@ -48,7 +48,7 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
     <feat name="Degree" value="Sup" upos="ADJ">174</feat><!-- máximo, máxima, mínimo, máximos, mínimas, mínima, mínimos, pésimo, máximas, óptima -->
     <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">855</feat><!-- a, junto, respecto, pese, por, en, además, gracias, debido, como -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1114</feat><!-- por, en, de, a, no, más, un, ni, tal, sin -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1113</feat><!-- por, en, de, a, no, más, un, ni, tal, sin -->
     <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">313</feat><!-- así, sino, no, es, además, o, junto, esto, más, a -->
     <feat name="ExtPos" value="PROPN" upos="VERB">2</feat><!-- Save, Speed -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">723</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
@@ -114,8 +114,8 @@
   <deps unique="43">
     <dep name="acl">2899</dep>
     <dep name="acl:relcl">7877</dep>
-    <dep name="advcl">9231</dep>
-    <dep name="advmod">18172</dep>
+    <dep name="advcl">9232</dep>
+    <dep name="advmod">18173</dep>
     <dep name="amod">29624</dep>
     <dep name="appos">7530</dep>
     <dep name="aux">6339</dep>
@@ -136,7 +136,7 @@
     <dep name="expl:impers">365</dep>
     <dep name="expl:pass">2233</dep>
     <dep name="expl:pv">3215</dep>
-    <dep name="fixed">3373</dep>
+    <dep name="fixed">3371</dep>
     <dep name="flat">14238</dep>
     <dep name="list">21</dep>
     <dep name="mark">20075</dep>
