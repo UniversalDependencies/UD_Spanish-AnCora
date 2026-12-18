@@ -8858,9 +8858,9 @@
 25	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	27	expl:pass	27:expl:pass	_
 26	había	haber	AUX	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	27	aux	27:aux	_
 27	diluido	diluir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	17	advcl	17:advcl	_
-28	poco	poco	ADV	rg	ExtPos=ADV	27	advmod	27:advmod	ArgTem=argM:mnr|MWE=poco_a_poco|MWEPOS=ADV
-29	a	a	ADP	sps00	_	28	fixed	28:fixed	_
-30	poco	poco	ADV	_	_	28	fixed	28:fixed	_
+28	poco	poco	ADV	rg	_	27	obl	27:obl	ArgTem=argM:mnr|MWE=poco_a_poco|MWEPOS=ADV
+29	a	a	ADP	sps00	_	30	case	30:case	_
+30	poco	poco	ADV	_	_	28	nmod	28:nmod	_
 31	en	en	ADP	sps00	_	33	case	33:case	_
 32	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	33:det	_
 33	transcurso	transcurso	NOUN	ncms000	Gender=Masc|Number=Sing	27	obl	27:obl	ArgTem=argM:tmp
@@ -61311,9 +61311,9 @@
 # sent_id = CESS-CAST-P-20020601-51-s13
 # text = Paso a paso, se asoma orgulloso a la élite, sin preguntar por quién tiene delante.
 # orig_file_sentence 015#55
-1	Paso	paso	NOUN	rg	ExtPos=ADV	6	advmod	6:advmod	ArgTem=argM:adv|Cxn=NPN|CxnElt=1:NPN.N1|MWE=Paso_a_paso|MWEPOS=ADV
-2	a	a	ADP	sps00	_	1	fixed	1:fixed	CxnElt=1:NPN.P
-3	paso	paso	NOUN	_	_	1	fixed	1:fixed	CxnElt=1:NPN.N2|SpaceAfter=No
+1	Paso	paso	NOUN	rg	_	6	obl	6:obl	ArgTem=argM:adv|Cxn=NPN|CxnElt=1:NPN.N1|MWE=Paso_a_paso|MWEPOS=ADV
+2	a	a	ADP	sps00	_	3	case	3:case	CxnElt=1:NPN.P
+3	paso	paso	NOUN	_	_	1	nmod	1:nmod	CxnElt=1:NPN.N2|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4.1	_	_	PRON	p	_	_	_	6:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2002060151c12-place-1-CorefType:ident,gstype:spec)
 5	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pv	6:expl:pv	_

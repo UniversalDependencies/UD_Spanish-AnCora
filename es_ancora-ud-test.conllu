@@ -5721,9 +5721,9 @@
 # text = Cayeron uno a uno los delfines, Serra está al caer y parece que Felipe González está pensando en nombrar otro vicepresidente cuando retoque el Gobierno.
 # orig_file_sentence 002#63
 1	Cayeron	caer	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
-2	uno	uno	NOUN	rg	ExtPos=ADV	1	advmod	1:advmod	ArgTem=argM:mnr|Cxn=NPN|CxnElt=2:NPN.N1|MWE=uno_a_uno|MWEPOS=ADV
-3	a	a	ADP	sps00	_	2	fixed	2:fixed	CxnElt=2:NPN.P
-4	uno	uno	NOUN	_	_	2	fixed	2:fixed	CxnElt=2:NPN.N2
+2	uno	uno	NOUN	rg	_	1	obl	1:obl	ArgTem=argM:mnr|Cxn=NPN|CxnElt=2:NPN.N1|MWE=uno_a_uno|MWEPOS=ADV
+3	a	a	ADP	sps00	_	4	case	4:case	CxnElt=2:NPN.P
+4	uno	uno	NOUN	_	_	2	nmod	2:nmod	CxnElt=2:NPN.N2
 5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	_
 6	delfines	delfín	NOUN	ncmp000	Gender=Masc|Number=Plur	1	nsubj	1:nsubj	ArgTem=arg1:tem|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
@@ -16056,9 +16056,9 @@
 31	dirimir	dirimir	VERB	vmn0000	VerbForm=Inf	29	xcomp	29:xcomp	ArgTem=argM:adv
 32	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	33	det	33:det	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTA2000092015595c5-other-1-CorefType:ident,gstype:spec)
 33	diferencias	diferencia	NOUN	ncfp000	Gender=Fem|Number=Plur	31	obj	31:obj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
-34	codo	codo	NOUN	rg	ExtPos=ADV	29	advmod	29:advmod	ArgTem=argM:adv|Cxn=NPN|CxnElt=34:NPN.N1|MWE=codo_a_codo|MWEPOS=ADV
-35	a	a	ADP	sps00	_	34	fixed	34:fixed	CxnElt=34:NPN.P
-36	codo	codo	NOUN	_	_	34	fixed	34:fixed	CxnElt=34:NPN.N2
+34	codo	codo	NOUN	rg	_	29	obl	29:obl	ArgTem=argM:adv|Cxn=NPN|CxnElt=34:NPN.N1|MWE=codo_a_codo|MWEPOS=ADV
+35	a	a	ADP	sps00	_	36	case	36:case	CxnElt=34:NPN.P
+36	codo	codo	NOUN	_	_	34	nmod	34:nmod	CxnElt=34:NPN.N2
 37	en	en	ADP	sps00	_	39	case	39:case	_
 38	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	39	det	39:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 39	pista	pista	NOUN	ncfs000	Gender=Fem|Number=Sing	29	obl	29:obl	ArgTem=argM:loc|Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
@@ -42602,9 +42602,9 @@
 9	éxito	éxito	NOUN	ncms000	Gender=Masc|Number=Sing	8	obj	8:obj	ArgTem=arg2:atr|Entity=(NOCOREF:Gen--1-gstype:gen)
 10	en	en	ADP	sps00	_	11	case	11:case	_
 11	su	su	PRON	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod	8:nmod	Entity=(NOCOREF:Gen--1-gstype:gen(CESSCASTP1999060149_ac3-person-1-CorefType:ident,gstype:spec)
-12	cara	cara	NOUN	rg	ExtPos=ADV	11	advmod	11:advmod	ArgTem=argM:loc|Cxn=NPN|CxnElt=12:NPN.N1|MWE=cara_a_cara|MWEPOS=ADV
-13	a	a	ADP	sps00	_	12	fixed	12:fixed	CxnElt=12:NPN.P
-14	cara	cara	NOUN	_	_	12	fixed	12:fixed	CxnElt=12:NPN.N2
+12	cara	cara	NOUN	rg	_	11	nmod	11:nmod	ArgTem=argM:loc|Cxn=NPN|CxnElt=12:NPN.N1|MWE=cara_a_cara|MWEPOS=ADV
+13	a	a	ADP	sps00	_	14	case	14:case	CxnElt=12:NPN.P
+14	cara	cara	NOUN	_	_	12	nmod	12:nmod	CxnElt=12:NPN.N2
 15	con	con	ADP	sps00	_	11	case	11:case	_
 16	José	José	PROPN	np00000	_	11	nmod	11:nmod	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=José_María_Aznar|MWEPOS=PROPN
 17	María	María	PROPN	_	_	16	flat	16:flat	_
@@ -54798,9 +54798,9 @@
 6	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	Entity=CESSCASTP2000100216_bc11)CESSCASTP2000100216_bc11)
 7	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	8	obj	8:obj	_
 8	distancia	distanciar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-9	poco	poco	ADV	rg	ExtPos=ADV	8	advmod	8:advmod	ArgTem=argM:adv|MWE=poco_a_poco|MWEPOS=ADV
-10	a	a	ADP	sps00	_	9	fixed	9:fixed	_
-11	poco	poco	ADV	_	_	9	fixed	9:fixed	_
+9	poco	poco	ADV	rg	_	8	obl	8:obl	ArgTem=argM:adv|MWE=poco_a_poco|MWEPOS=ADV
+10	a	a	ADP	sps00	_	11	case	11:case	_
+11	poco	poco	ADV	_	_	9	nmod	9:nmod	_
 12	de	de	ADP	sps00	_	13	case	13:case	_
 13	Milosevic	Milosevic	PROPN	np00000	_	8	obl:arg	8:obl:arg	ArgTem=arg1:tem|Entity=(CESSCASTP2000100216_bc12-person-1-gstype:spec|SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	Entity=(CESSCASTP2000100216_bc12-person-3-CorefType:pred.definit,gstype:spec
