@@ -23629,8 +23629,8 @@
 1	"	"	PUNCT	fe	PunctType=Quot	5	punct	5:punct	SpaceAfter=No
 1.1	_	_	PRON	p	_	_	_	2:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA2000022420131c3-person-1-CorefType:ident,gstype:spec)
 2	Estoy	estar	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	5:cop	ArgTem=arg1:pat
-3	un	uno	DET	rg	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	5	advmod	5:advmod	ArgTem=argM:adv|MWE=un_poco|MWEPOS=ADV
-4	poco	poco	ADV	_	_	3	fixed	3:fixed	_
+3	un	uno	DET	rg	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	ArgTem=argM:adv|MWE=un_poco|MWEPOS=ADV
+4	poco	poco	ADV	_	_	5	advmod	5:advmod	_
 5	cansado	cansado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	0	root	0:root	ArgTem=arg2:atr
 6	por	por	ADP	sps00	_	9	case	9:case	_
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--3-gstype:gen
@@ -43688,8 +43688,8 @@
 10	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 11	resultado	resultado	NOUN	ncms000	Gender=Masc|Number=Sing	15	nsubj	15:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 12	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	15:cop	_
-13	un	uno	DET	rg	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	15	advmod	15:advmod	MWE=un_poco|MWEPOS=ADV
-14	poco	poco	ADV	_	_	13	fixed	13:fixed	_
+13	un	uno	DET	rg	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	MWE=un_poco|MWEPOS=ADV
+14	poco	poco	ADV	_	_	15	advmod	15:advmod	_
 15	confuso	confuso	ADJ	aq0ms0	Gender=Masc|Number=Sing	6	conj	6:conj	ArgTem=arg2:atr|SpaceAfter=No
 16	.	.	PUNCT	fp	PunctType=Peri	6	punct	6:punct	_
 
@@ -54213,8 +54213,8 @@
 8	Figo	Figo	PROPN	np00000	_	6	nmod	6:nmod	ArgTem=arg1:pat|Entity=(CESSCASTP2000080294c2-person-1-CorefType:ident,gstype:spec)CESSCASTP2000080294c15)
 9	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	10	obl:arg	10:obl:arg	ArgTem=arg1:tem|Entity=(CESSCASTP2000080294c14-person-1-CorefType:ident,gstype:spec)
 10	sorprendió	sorprender	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
-11	un	uno	DET	rg	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	10	advmod	10:advmod	ArgTem=argM:adv|MWE=un_poco|MWEPOS=ADV
-12	poco	poco	ADV	_	_	11	fixed	11:fixed	SpaceAfter=No
+11	un	uno	DET	rg	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	ArgTem=argM:adv|MWE=un_poco|MWEPOS=ADV
+12	poco	poco	ADV	_	_	10	advmod	10:advmod	SpaceAfter=No
 13	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAST-P-20000802-94-s11A
