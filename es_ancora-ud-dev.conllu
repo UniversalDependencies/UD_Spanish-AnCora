@@ -4145,9 +4145,9 @@
 # orig_file_sentence 002#23
 1	Mikel	Mikel	PROPN	np0000p	_	5	nsubj	5:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Spec.person-person-1-gstype:spec)|SpaceAfter=No
 2	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
-3	amén	amén	ADV	sps00	ExtPos=ADP	5	case	5:case	MWE=amén_de|MWEPOS=ADP
-4	de	de	ADP	sps00	_	3	fixed	3:fixed	_
-5	fuerte	fuerte	ADJ	aq0cs0	Number=Sing	0	root	0:root	ArgTem=arg2:atr|SpaceAfter=No
+3	amén	amén	ADV	sps00	_	0	root	0:root	MWE=amén_de|MWEPOS=ADP
+4	de	de	ADP	sps00	_	5	case	5:case	_
+5	fuerte	fuerte	ADJ	aq0cs0	Number=Sing	3	obl	3:obl	ArgTem=arg2:atr|SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	5:cop	_
 8	temerario	temerario	ADJ	aq0ms0	Gender=Masc|Number=Sing	5	nmod	5:nmod	ArgTem=arg2:atr
