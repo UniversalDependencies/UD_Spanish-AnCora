@@ -243890,8 +243890,8 @@
 25	jubilaciones	jubilación	NOUN	ncfp000	Gender=Fem|Number=Plur	22	nmod	22:nmod	_
 26	anticipadas	anticipado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	25	amod	25:amod	SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
-28	a	a	ADP	sps00	ExtPos=ADP	32	case	32:case	MWE=a_partir|MWEPOS=ADP
-29	partir	partir	VERB	vmn0000	VerbForm=Inf	28	fixed	28:fixed	_
+28	a	a	ADP	sps00	_	29	mark	29:mark	MWE=a_partir|MWEPOS=ADP
+29	partir	partir	VERB	vmn0000	VerbForm=Inf	32	advcl	32:advcl	_
 30	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	31	det	31:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 31	60	60	NUM	z	NumForm=Digit|NumType=Card	32	nummod	32:nummod	_
 32	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	25	nmod	25:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
