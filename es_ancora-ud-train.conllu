@@ -3956,7 +3956,7 @@
 # text = La reducción de plantilla en los últimos dos años en estos cuatro bancos ha sido de alrededor de 8.000 funcionarios, pero siguen teniendo un poco menos de 50.000 empleados.
 # orig_file_sentence 001#32
 1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	2:det	_
-2	reducción	reducción	NOUN	ncfs000	Gender=Fem|Number=Sing	20	nsubj	20:nsubj	ArgTem=arg1:tem
+2	reducción	reducción	NOUN	ncfs000	Gender=Fem|Number=Sing	17	nsubj	17:nsubj	ArgTem=arg1:tem
 3	de	de	ADP	sps00	_	4	case	4:case	_
 4	plantilla	plantilla	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	ArgTem=arg1:tem
 5	en	en	ADP	sps00	_	9	case	9:case	_
@@ -3968,24 +3968,24 @@
 11	estos	este	DET	dd0mp0	Gender=Masc|Number=Plur|PronType=Dem	13	det	13:det	_
 12	cuatro	cuatro	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	13	nummod	13:nummod	_
 13	bancos	banco	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	2:nmod	ArgTem=argM:loc
-14	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux	20:aux	_
-15	sido	ser	AUX	vsp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	20	cop	20:cop	_
-16	de	de	ADP	sps00	_	20	case	20:case	_
+14	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux	17:aux	_
+15	sido	ser	AUX	vsp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	17	cop	17:cop	_
+16	de	de	ADP	sps00	_	17	case	17:case	_
 17	alrededor	alrededor	ADV	sps00	_	0	root	0:root	MWE=alrededor_de|MWEPOS=ADP
 18	de	de	ADP	sps00	_	20	case	20:case	_
 19	8.000	8000	NUM	dn0000	NumForm=Digit|NumType=Card	20	nummod	20:nummod	_
 20	funcionarios	funcionario	NOUN	ncmp000	Gender=Masc|Number=Plur	17	obl	17:obl	ArgTem=arg2:atr|SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
 22	pero	pero	CCONJ	cc	_	23	cc	23:cc	_
-23	siguen	seguir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	conj	20:conj	_
+23	siguen	seguir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	conj	17:conj	_
 24	teniendo	tener	VERB	vmg0000	VerbForm=Ger	23	xcomp	23:xcomp	_
-25	un	uno	DET	rg	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	30	advmod	30:advmod	MWE=un_poco_menos_de|MWEPOS=ADV
-26	poco	poco	ADV	_	_	25	fixed	25:fixed	_
-27	menos	menos	ADV	_	Degree=Cmp	25	fixed	25:fixed	_
-28	de	de	ADP	sps00	_	25	fixed	25:fixed	_
+25	un	uno	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	26	det	26:det	MWE=un_poco_menos_de|MWEPOS=ADV
+26	poco	poco	ADV	rg	_	27	advmod	27:advmod	_
+27	menos	menos	ADV	rg	Degree=Cmp|ExtPos=ADV	29	advmod	29:advmod	_
+28	de	de	ADP	sps00	_	27	fixed	27:fixed	_
 29	50.000	50000	NUM	dn0000	NumForm=Digit|NumType=Card	30	nummod	30:nummod	_
 30	empleados	empleado	NOUN	ncmp000	Gender=Masc|Number=Plur	24	obj	24:obj	ArgTem=arg2:atr|SpaceAfter=No
-31	.	.	PUNCT	fp	PunctType=Peri	20	punct	20:punct	_
+31	.	.	PUNCT	fp	PunctType=Peri	17	punct	17:punct	_
 
 # sent_id = 3LB-CAST-104_C-5-s14
 # text = La empresa canadiense Alcan Aluminium anunció el jueves que ha llegado a un acuerdo de principio para su fusión con la suiza Algroup que establece el cambio de 17.1 acciones de Alcan por cada una de la empresa helvética.
@@ -286655,10 +286655,10 @@
 55	general	general	ADJ	aq0cs0	Number=Sing	52	amod	52:amod	Entity=CESSCASTAA200010064723c13)NOCOREF:Gen)|SpaceAfter=No
 56	,	,	PUNCT	fc	PunctType=Comm	40	punct	40:punct	Entity=CESSCASTAA200010064723c3)
 57	abandonó	abandonar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	23	advcl	23:advcl	_
-58	a	a	ADP	sps00	ExtPos=ADV	57	advmod	57:advmod	ArgTem=argM:tmp|MWE=a_poco|MWEPOS=ADV
-59	poco	poco	ADV	_	_	58	fixed	58:fixed	_
+58	a	a	ADP	sps00	_	59	case	59:case	ArgTem=argM:tmp|MWE=a_poco|MWEPOS=ADV
+59	poco	poco	ADV	rg	_	57	advmod	57:advmod	_
 60	de	de	ADP	sps00	_	61	mark	61:mark	_
-61	iniciada	iniciar	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	58	advcl	58:advcl	_
+61	iniciada	iniciar	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	59	advcl	59:advcl	_
 62	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	63	det	63:det	Entity=(CESSCASTAA200010064723c1--2-CorefType:ident,gstype:gen
 63	etapa	etapa	NOUN	ncfs000	Gender=Fem|Number=Sing	61	nsubj	61:nsubj	ArgTem=arg1:pat|Entity=CESSCASTAA200010064723c1)|SpaceAfter=No
 64	.	.	PUNCT	fp	PunctType=Peri	23	punct	23:punct	_

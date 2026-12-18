@@ -6172,10 +6172,10 @@
 3	en	en	ADP	sps00	_	4	case	4:case	_
 4	Durban	Durban	PROPN	np0000l	_	26	obl	26:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
-6	a	a	ADP	sps00	ExtPos=ADP	11	case	11:case	MWE=a_poco_más_de|MWEPOS=ADP
-7	poco	poco	ADV	_	_	6	fixed	6:fixed	_
-8	más	más	ADV	_	Degree=Cmp	6	fixed	6:fixed	_
-9	de	de	ADP	sps00	_	6	fixed	6:fixed	_
+6	a	a	ADP	sps00	_	11	case	11:case	MWE=a_poco_más_de|MWEPOS=ADP
+7	poco	poco	ADV	rg	_	8	advmod	8:advmod	_
+8	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	10	advmod	10:advmod	_
+9	de	de	ADP	sps00	_	8	fixed	8:fixed	_
 10	15	15	NUM	dn0000	NumForm=Digit|NumType=Card	11	nummod	11:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 11	minutos	minuto	NOUN	ncmp000	Gender=Masc|Number=Plur	26	obl	26:obl	ArgTem=argM:loc
 12	de	de	ADP	sps00	_	15	case	15:case	_
