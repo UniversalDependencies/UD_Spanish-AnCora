@@ -31885,8 +31885,8 @@
 17	con	con	ADP	sps00	_	19	case	19:case	_
 18	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 19	agonía	agonía	NOUN	ncfs000	Gender=Fem|Number=Sing	15	conj	15:conj	Entity=NOCOREF:Gen)
-20	algunas	algunas	NOUN	rg	ExtPos=ADV	19	advmod	19:advmod	MWE=algunas_veces|MWEPOS=ADV
-21	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	20	fixed	20:fixed	Entity=NOCOREF:Gen)|SpaceAfter=No
+20	algunas	alguno	PRON	pi0fp000	Gender=Fem|Number=Plur|PronType=Ind	21	det	21:det	MWE=algunas_veces|MWEPOS=ADV
+21	veces	vez	NOUN	ncfp000	Gender=Fem|Number=Plur	12	obl	12:obl	Entity=NOCOREF:Gen)|SpaceAfter=No
 22	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_
 
 # sent_id = CESS-CAST-AA-20000710-6482-s19

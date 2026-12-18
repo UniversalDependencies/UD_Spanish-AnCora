@@ -92698,10 +92698,10 @@
 21	majestuosas	majestuoso	ADJ	aq0fp0	Gender=Fem|Number=Plur	20	obj	20:obj	ArgTem=argM:atr|SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
 23	abajo	abajo	ADV	rg	_	20	advmod	20:advmod	ArgTem=arg2:loc
-24	y	y	CCONJ	cc	_	25	cc	25:cc	_
-25	a	a	ADP	sps00	_	23	conj	23:conj	MWE=a_lo_lejos|MWEPOS=ADV
-26	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	25	fixed	25:fixed	_
-27	lejos	lejos	ADV	_	_	25	fixed	25:fixed	SpaceAfter=No
+24	y	y	CCONJ	cc	_	27	cc	27:cc	_
+25	a	a	ADP	sps00	_	27	case	27:case	MWE=a_lo_lejos|MWEPOS=ADV
+26	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	27	det	27:det	_
+27	lejos	lejos	ADV	rg	_	23	conj	23:conj	SpaceAfter=No
 28	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
 29	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	30	det	30:det	_
 30	bahías	bahía	NOUN	ncfp000	Gender=Fem|Number=Plur	20	nsubj	20:nsubj	ArgTem=arg1:tem
@@ -222583,16 +222583,16 @@
 9	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	det	10:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA200003108105c1--1-CorefType:ident,gstype:gen)
 10	fin	fin	NOUN	ncms000	Gender=Masc|Number=Sing	7	obl	7:obl	ArgTem=argL:|Entity=NOCOREF:Gen)
 11	y	y	CCONJ	cc	_	23	cc	23:cc	SpaceAfter=No
-12	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
-13	a	a	ADP	sps00	ExtPos=ADP	17	case	17:case	MWE=a_juzgar_por|MWEPOS=ADP
-14	juzgar	juzgar	NOUN	_	_	13	fixed	13:fixed	_
-15	por	por	ADP	sps00	_	13	fixed	13:fixed	_
+12	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
+13	a	a	ADP	sps00	_	14	mark	14:mark	MWE=a_juzgar_por|MWEPOS=ADP
+14	juzgar	juzgar	VERB	vmn0000	VerbForm=Inf	23	advcl	23:advcl	_
+15	por	por	ADP	sps00	_	17	case	17:case	_
 16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	17:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 17	variedad	variedad	NOUN	ncfs000	Gender=Fem|Number=Sing	23	obl	23:obl	_
 18	de	de	ADP	sps00	_	20	case	20:case	_
 19	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	det	20:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA200003108105c1--1-CorefType:ident,gstype:gen)
 20	contenidos	contenido	NOUN	ncmp000	Gender=Masc|Number=Plur	17	nmod	17:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
-21	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
+21	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
 21.1	_	_	PRON	p	_	_	_	23:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200003108105c1--1-CorefType:ident,gstype:gen)
 22	podría	poder	AUX	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	23	aux	23:aux	_
 23	pertenecer	pertenecer	VERB	vmn0000	VerbForm=Inf	7	conj	7:conj	_
@@ -421365,11 +421365,11 @@
 43	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	44	det	44:det	Entity=(NOCOREF:Gen--2-gstype:gen
 44	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	42	obj	42:obj	ArgTem=arg1:pat
 45	fabuloso	fabuloso	ADJ	aq0ms0	Gender=Masc|Number=Sing	44	amod	44:amod	Entity=NOCOREF:Gen)
-46	a	a	ADP	sps00	ExtPos=ADV	40	advmod	40:advmod	ArgTem=argM:tmp|MWE=a_las_primeras_de_cambio|MWEPOS=ADV
-47	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	46	fixed	46:fixed	_
-48	primeras	primero	ADJ	ao0fp0	Gender=Fem|Number=Plur|NumType=Ord	46	fixed	46:fixed	_
-49	de	de	ADP	sps00	_	46	fixed	46:fixed	_
-50	cambio	cambio	NOUN	_	_	46	fixed	46:fixed	Entity=CESSCASTP20000701107c3)|SpaceAfter=No
+46	a	a	ADP	sps00	_	48	case	48:case	ArgTem=argM:tmp|MWE=a_las_primeras_de_cambio|MWEPOS=ADV
+47	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	48	det	48:det	_
+48	primeras	primero	ADJ	ao0fp0	Gender=Fem|Number=Plur|NumType=Ord	40	obl	40:obl	_
+49	de	de	ADP	sps00	_	50	case	50:case	_
+50	cambio	cambio	NOUN	ncms000	Gender=Masc|Number=Sing	48	nmod	48:nmod	Entity=CESSCASTP20000701107c3)|SpaceAfter=No
 51	.	.	PUNCT	fp	PunctType=Peri	12	punct	12:punct	_
 
 # sent_id = CESS-CAST-P-20000701-107-s8
@@ -521903,12 +521903,12 @@
 # text = Ayer, sin ir más lejos, el pánico de la bomba cerca del Bernabéu nos recordó que la muerte indiscriminada es algo muy próximo.
 # orig_file_sentence 108#88
 1	Ayer	ayer	ADV	rg	_	18	advmod	18:advmod	ArgTem=argM:tmp|SpaceAfter=No
-2	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
-3	sin	sin	ADP	sps00	ExtPos=ADV	1	advmod	1:advmod	MWE=sin_ir_más_lejos|MWEPOS=ADV
-4	ir	ir	NOUN	_	_	3	fixed	3:fixed	_
-5	más	más	ADV	_	Degree=Cmp	3	fixed	3:fixed	_
-6	lejos	lejos	ADV	_	_	3	fixed	3:fixed	SpaceAfter=No
-7	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
+2	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
+3	sin	sin	ADP	sps00	_	4	mark	4:mark	MWE=sin_ir_más_lejos|MWEPOS=ADV
+4	ir	ir	VERB	vmn0000	VerbForm=Inf	1	advcl	1:advcl	_
+5	más	más	ADV	rg	Degree=Cmp	6	advmod	6:advmod	_
+6	lejos	lejos	ADV	rg	_	4	advmod	4:advmod	SpaceAfter=No
+7	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 9	pánico	pánico	NOUN	ncms000	Gender=Masc|Number=Sing	18	nsubj	18:nsubj	ArgTem=arg0:agt
 10	de	de	ADP	sps00	_	12	case	12:case	_
