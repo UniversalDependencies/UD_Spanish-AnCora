@@ -47,8 +47,8 @@
     <feat name="Degree" value="Abs" upos="ADJ,DET,PRON">52</feat><!-- muchísimos, importantísimo, mismísimo, altísimo, dificilísimo, importantísima, muchísimas, rapidísimo, altísima, anticuadísimo -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
     <feat name="Degree" value="Sup" upos="ADJ">174</feat><!-- máximo, máxima, mínimo, máximos, mínimas, mínima, mínimos, pésimo, máximas, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">869</feat><!-- a, junto, respecto, pese, por, en, además, gracias, debido, como -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1125</feat><!-- por, en, de, a, no, más, un, ni, tal, sin -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">858</feat><!-- a, junto, respecto, pese, por, en, además, gracias, debido, como -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1123</feat><!-- por, en, de, a, no, más, un, ni, tal, sin -->
     <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">313</feat><!-- así, sino, no, es, además, o, junto, esto, más, a -->
     <feat name="ExtPos" value="PROPN" upos="VERB">2</feat><!-- Save, Speed -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">723</feat><!-- ya, mientras, pese, a, puesto, tal, si, una, debido, siempre -->
@@ -115,12 +115,12 @@
     <dep name="acl">2899</dep>
     <dep name="acl:relcl">7876</dep>
     <dep name="advcl">9227</dep>
-    <dep name="advmod">18178</dep>
-    <dep name="amod">29610</dep>
+    <dep name="advmod">18176</dep>
+    <dep name="amod">29623</dep>
     <dep name="appos">7530</dep>
     <dep name="aux">6339</dep>
     <dep name="aux:pass">922</dep>
-    <dep name="case">79058</dep>
+    <dep name="case">79060</dep>
     <dep name="cc">14973</dep>
     <dep name="ccomp">6086</dep>
     <dep name="compound">1442</dep>
@@ -129,24 +129,24 @@
     <dep name="csubj">1164</dep>
     <dep name="csubj:pass">5</dep>
     <dep name="dep">262</dep>
-    <dep name="det">84528</dep>
+    <dep name="det">84541</dep>
     <dep name="discourse">8</dep>
     <dep name="dislocated">103</dep>
     <dep name="expl">300</dep>
     <dep name="expl:impers">365</dep>
     <dep name="expl:pass">2233</dep>
     <dep name="expl:pv">3215</dep>
-    <dep name="fixed">3437</dep>
+    <dep name="fixed">3398</dep>
     <dep name="flat">14238</dep>
     <dep name="list">21</dep>
     <dep name="mark">20070</dep>
-    <dep name="nmod">40878</dep>
+    <dep name="nmod">40880</dep>
     <dep name="nsubj">29239</dep>
     <dep name="nsubj:outer">14</dep>
     <dep name="nsubj:pass">750</dep>
     <dep name="nummod">6045</dep>
     <dep name="obj">23999</dep>
-    <dep name="obl">25219</dep>
+    <dep name="obl">25230</dep>
     <dep name="obl:agent">1287</dep>
     <dep name="obl:arg">7797</dep>
     <dep name="orphan">1</dep>
