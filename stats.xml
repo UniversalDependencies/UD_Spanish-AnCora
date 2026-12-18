@@ -22,7 +22,7 @@
     <tag name="CCONJ">14914</tag><!-- y, pero, o, e, ni, sino, i, u, bien, ó -->
     <tag name="DET">84469</tag><!-- el, uno, su, este, todo, otro, ese, alguno, mismo, mucho -->
     <tag name="INTJ">177</tag><!-- sí, je, bueno, ay, ojalá, adiós, ah, hola, ja, no -->
-    <tag name="NOUN">99579</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
+    <tag name="NOUN">99465</tag><!-- año, gobierno, presidente, país, partido, millón, día, equipo, parte, vez -->
     <tag name="NUM">10091</tag><!-- dos, ciento, tres, cinco, cuatro, 1999, ambos, seis, 20, 2000 -->
     <tag name="PART">2</tag><!-- nicht, to -->
     <tag name="PRON">25208</tag><!-- él, que, yo, uno, todo, quien, este, otro, ese, nada -->
@@ -30,7 +30,7 @@
     <tag name="PUNCT">65624</tag><!-- ,, ., ", -, (, ), :, ?, ;, ¿ -->
     <tag name="SCONJ">12689</tag><!-- que, como, si, porque, cuando, aunque, mientras, según, pues, donde -->
     <tag name="SYM">387</tag><!-- %, a, b, *, 22, 23, 8, 9, @, c -->
-    <tag name="VERB">48539</tag><!-- tener, hacer, decir, dar, haber, ir, llegar, ver, querer, poner -->
+    <tag name="VERB">48653</tag><!-- tener, hacer, decir, dar, haber, ir, llegar, ver, querer, poner -->
     <tag name="X">3</tag><!-- hi, ja, som -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
@@ -107,7 +107,7 @@
     <feat name="Typo" value="Yes" upos="AUX,NOUN,VERB">4</feat><!-- PIbe, esté, pude, tranquilzar -->
     <feat name="VerbForm" value="Fin" upos="AUX,VERB">43279</feat><!-- es, ha, han, fue, está, tiene, son, dijo, había, hay -->
     <feat name="VerbForm" value="Ger" upos="AUX,VERB">1405</feat><!-- siendo, haciendo, dando, teniendo, diciendo, pensando, trabajando, hablando, intentando, jugando -->
-    <feat name="VerbForm" value="Inf" upos="AUX,NOUN,VERB">12171</feat><!-- ser, hacer, haber, dar, tener, estar, decir, ganar, ver, poner -->
+    <feat name="VerbForm" value="Inf" upos="AUX,NOUN,VERB">12285</feat><!-- ser, hacer, haber, dar, tener, estar, decir, ganar, ver, partir -->
     <feat name="VerbForm" value="Part" upos="ADJ,AUX,NOUN,VERB">11892</feat><!-- pasado, sido, hecho, dado, tenido, pasada, puesto, previsto, visto, conseguido -->
   </feats>
   <!-- Statistics of universal dependency relations. -->

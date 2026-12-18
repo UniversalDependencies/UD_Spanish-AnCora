@@ -4036,7 +4036,7 @@
 # text = A partir de ayer, además, y coincidiendo con su cuarto triunfo parcial, es el líder de la regularidad.
 # orig_file_sentence 002#18
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ayer	ayer	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -12999,7 +12999,7 @@
 31	domingo	domingo	NOUN	_	_	44	obl	44:obl	ArgTem=argM:tmp|Entity=CESSCASTA2000032318886c13)|SpaceAfter=No
 32	,	,	PUNCT	fc	PunctType=Comm	37	punct	37:punct	_
 33	a	a	ADP	sps00	ExtPos=ADP	37	case	37:case	MWE=a_partir_de|MWEPOS=ADP
-34	partir	partir	NOUN	_	_	33	fixed	33:fixed	_
+34	partir	partir	VERB	vmn0000	VerbForm=Inf	33	fixed	33:fixed	_
 35	de	de	ADP	sps00	_	33	fixed	33:fixed	_
 36	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	37	det	37:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 37	siete	siete	NOUN	ncfp000	Gender=Fem|Number=Plur	44	obl	44:obl	ArgTem=argM:tmp
@@ -15447,7 +15447,7 @@
 24	dependencias	dependencia	NOUN	ncfp000	Gender=Fem|Number=Plur	20	nmod	20:nmod	ArgTem=arg1:pat
 25	públicas	público	ADJ	aq0fp0	Gender=Fem|Number=Plur	24	amod	24:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)
 26	a	a	ADP	sps00	ExtPos=ADP	31	case	31:case	MWE=a_partir_de|MWEPOS=ADP
-27	partir	partir	NOUN	_	_	26	fixed	26:fixed	_
+27	partir	partir	VERB	vmn0000	VerbForm=Inf	26	fixed	26:fixed	_
 28	de	de	ADP	sps00	_	26	fixed	26:fixed	_
 29	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	31	det	31:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 30	12:00	12:00	NUM	dn0000	NumForm=Digit|NumType=Card	31	nummod	31:nummod	ArgTem=argM:tmp
@@ -17189,7 +17189,7 @@
 # text = A partir de la vuelta 50 y durante las siguientes hasta su segunda detención, el piloto gerundense ha mantenido una impresionante lucha contra Dario Franchitti (Reynard/Honda), al tiempo que defendía su séptima plaza ante los ataques de Roberto Moreno (Reynard/Ford) y poco después de Paul Tracy, que había superado al brasileño.
 # orig_file_sentence 005#8
 1	A	a	ADP	sps00	ExtPos=ADP	5	case	5:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	vuelta	vuelta	NOUN	ncfs000	Gender=Fem|Number=Sing	20	obl	20:obl	ArgTem=argM:tmp
@@ -20142,7 +20142,7 @@
 29	Sao	Sao	PROPN	np0000l	_	27	nmod	27:nmod	MWE=Sao_Paulo|MWEPOS=PROPN
 30	Paulo	Paulo	PROPN	_	_	29	flat	29:flat	_
 31	a	a	ADP	sps00	ExtPos=ADP	34	case	34:case	MWE=a_partir_de|MWEPOS=ADP
-32	partir	partir	NOUN	_	_	31	fixed	31:fixed	_
+32	partir	partir	VERB	vmn0000	VerbForm=Inf	31	fixed	31:fixed	_
 33	de	de	ADP	sps00	_	31	fixed	31:fixed	_
 34	marzo	marzo	NOUN	_	_	29	nmod	29:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=marzo_del_2001|MWEPOS=NOUN
 35-36	del	_	_	_	_	_	_	_	_
@@ -24748,7 +24748,7 @@
 3	que	que	PRON	pr0cn000	PronType=Rel	4	nsubj	4:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200004096498c9--1-CorefType:ident,gstype:gen)
 4	reflejará	reflejar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	2	acl:relcl	2:acl:relcl	_
 5	a	a	ADP	spcms	ExtPos=ADP	9	case	9:case	MWE=a_partir_del|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7-8	del	_	_	_	_	_	_	_	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
@@ -24922,7 +24922,7 @@
 15	con	con	ADP	sps00	_	16	case	16:case	_
 16	plomo	plomo	NOUN	ncms000	Gender=Masc|Number=Sing	14	nmod	14:nmod	Entity=(CESSCASTAA200004128873c9--1-gstype:gen)CESSCASTAA200004128873c2)
 17	a	a	ADP	spcms	ExtPos=ADP	21	case	21:case	MWE=a_partir_del|MWEPOS=ADP
-18	partir	partir	NOUN	_	_	17	fixed	17:fixed	_
+18	partir	partir	VERB	vmn0000	VerbForm=Inf	17	fixed	17:fixed	_
 19-20	del	_	_	_	_	_	_	_	_
 19	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 20	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
@@ -25227,7 +25227,7 @@
 16	con	con	ADP	sps00	_	17	case	17:case	_
 17	plomo	plomo	NOUN	ncms000	Gender=Masc|Number=Sing	15	nmod	15:nmod	Entity=(CESSCASTAA200004128873c9--1-CorefType:ident,gstype:gen)CESSCASTAA200004128873c2)CESSCASTAA200004128873c17)
 18	a	a	ADP	sps00	ExtPos=ADP	21	case	21:case	MWE=a_partir_de|MWEPOS=ADP
-19	partir	partir	NOUN	_	_	18	fixed	18:fixed	_
+19	partir	partir	VERB	vmn0000	VerbForm=Inf	18	fixed	18:fixed	_
 20	de	de	ADP	sps00	_	18	fixed	18:fixed	_
 21	enero	enero	NOUN	_	_	10	obl	10:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=enero_de_2000|MWEPOS=NOUN
 22	de	de	ADP	sps00	_	23	case	23:case	_
@@ -32207,7 +32207,7 @@
 36	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	_
 37	y	y	CCONJ	cc	_	43	cc	43:cc	_
 38	a	a	ADP	sps00	ExtPos=ADP	41	case	41:case	MWE=a_partir_de|MWEPOS=ADP
-39	partir	partir	NOUN	_	_	38	fixed	38:fixed	_
+39	partir	partir	VERB	vmn0000	VerbForm=Inf	38	fixed	38:fixed	_
 40	de	de	ADP	sps00	_	38	fixed	38:fixed	_
 41	ahora	ahora	ADV	rg	_	43	advmod	43:advmod	ArgTem=argM:tmp
 42	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	expl:pass	43:expl:pass	_
@@ -42561,7 +42561,7 @@
 20	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 21	que	que	SCONJ	cs	_	27	mark	27:mark	_
 22	a	a	ADP	sps00	ExtPos=ADP	25	case	25:case	MWE=a_partir_de|MWEPOS=ADP
-23	partir	partir	NOUN	_	_	22	fixed	22:fixed	_
+23	partir	partir	VERB	vmn0000	VerbForm=Inf	22	fixed	22:fixed	_
 24	de	de	ADP	sps00	_	22	fixed	22:fixed	_
 25	ahora	ahora	ADV	rg	_	27	advmod	27:advmod	ArgTem=argM:tmp
 26	será	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	27	cop	27:cop	ArgTem=arg1:pat
@@ -51831,7 +51831,7 @@
 # text = A partir de 1961, Morley decidió destinar una parte de los beneficios a obras de beneficencia.
 # orig_file_sentence 013#44
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	1961	1961	NUM	dn0000	NumForm=Digit|NumType=Card	7	obl	7:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -61978,7 +61978,7 @@
 41	de	de	ADP	sps00	_	42	case	42:case	_
 42	autodeterminación	autodeterminación	NOUN	ncfs000	Gender=Fem|Number=Sing	40	nmod	40:nmod	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
 43	a	a	ADP	sps00	ExtPos=ADP	46	case	46:case	MWE=a_partir_de|MWEPOS=ADP
-44	partir	partir	NOUN	_	_	43	fixed	43:fixed	_
+44	partir	partir	VERB	vmn0000	VerbForm=Inf	43	fixed	43:fixed	_
 45	de	de	ADP	sps00	_	43	fixed	43:fixed	_
 46	septiembre	septiembre	NOUN	_	_	38	obl	38:obl	ArgTem=argM:tmp|Entity=(CESSCASTP2002080117c11-time-1-gstype:spec)CESSCASTP2002080117c15)|SpaceAfter=No
 47	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_

@@ -1813,7 +1813,7 @@
 28	paro	paro	NOUN	ncms000	Gender=Masc|Number=Sing	25	nmod	25:nmod	_
 29	"	"	PUNCT	fe	PunctType=Quot	33	punct	33:punct	SpaceAfter=No
 30	a	a	ADP	sps00	ExtPos=ADP	33	case	33:case	MWE=a_partir_de|MWEPOS=ADP
-31	partir	partir	NOUN	_	_	30	fixed	30:fixed	_
+31	partir	partir	VERB	vmn0000	VerbForm=Inf	30	fixed	30:fixed	_
 32	de	de	ADP	sps00	_	30	fixed	30:fixed	_
 33	1	1	NUM	dn0000	NumForm=Digit|NumType=Card	23	obl	23:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=1_de_enero_del_2001|MWEPOS=NOUN
 34	de	de	ADP	sps00	_	35	case	35:case	_
@@ -3401,7 +3401,7 @@
 42	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	expl:pv	43:expl:pv	_
 43	produjo	producir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	33	acl:relcl	33:acl:relcl	_
 44	a	a	ADP	sps00	ExtPos=ADP	47	case	47:case	MWE=a_partir_de|MWEPOS=ADP
-45	partir	partir	NOUN	_	_	44	fixed	44:fixed	_
+45	partir	partir	VERB	vmn0000	VerbForm=Inf	44	fixed	44:fixed	_
 46	de	de	ADP	sps00	_	44	fixed	44:fixed	_
 47	1986	1986	NUM	dn0000	NumForm=Digit|NumType=Card	43	obl	43:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 48	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
@@ -6785,7 +6785,7 @@
 22	comenzará	comenzar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	16	acl:relcl	16:acl:relcl	_
 23	contar	contar	VERB	vmn0000	VerbForm=Inf	22	xcomp	22:xcomp	_
 24	a	a	ADP	spcms	ExtPos=ADP	28	case	28:case	MWE=a_partir_del|MWEPOS=ADP
-25	partir	partir	NOUN	_	_	24	fixed	24:fixed	_
+25	partir	partir	VERB	vmn0000	VerbForm=Inf	24	fixed	24:fixed	_
 26-27	del	_	_	_	_	_	_	_	_
 26	de	de	ADP	sps00	_	24	fixed	24:fixed	_
 27	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
@@ -8400,7 +8400,7 @@
 # text = A partir de hoy, festividad de la Ascensión, Día del Padre en Alemania y Día Internacional del niño, la capital comienza a llenarse de turistas que aprovechan el "puente" para acudir a alguno de los múltiples acontecimientos que ofrecerá la ciudad.
 # orig_file_sentence 002#78
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	hoy	hoy	ADV	rg	_	26	advmod	26:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
@@ -8492,7 +8492,7 @@
 33	internacionales	internacional	ADJ	aq0cp0	Number=Plur	32	amod	32:amod	_
 34	preparan	preparar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	conj	19:conj	_
 35	a	a	ADP	spcms	ExtPos=ADP	39	case	39:case	MWE=a_partir_del|MWEPOS=ADP
-36	partir	partir	NOUN	_	_	35	fixed	35:fixed	_
+36	partir	partir	VERB	vmn0000	VerbForm=Inf	35	fixed	35:fixed	_
 37-38	del	_	_	_	_	_	_	_	_
 37	de	de	ADP	sps00	_	35	fixed	35:fixed	_
 38	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	_
@@ -8523,7 +8523,7 @@
 14	países	país	NOUN	ncmp000	Gender=Masc|Number=Plur	11	obl	11:obl	ArgTem=arg2:ori
 15	celebran	celebrar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 16	a	a	ADP	sps00	ExtPos=ADP	19	case	19:case	MWE=a_partir_de|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	hoy	hoy	ADV	rg	_	15	advmod	15:advmod	ArgTem=argM:tmp
 20	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
@@ -11818,7 +11818,7 @@
 17	paro	paro	NOUN	ncms000	Gender=Masc|Number=Sing	14	nmod	14:nmod	_
 18	"	"	PUNCT	fe	PunctType=Quot	22	punct	22:punct	SpaceAfter=No
 19	a	a	ADP	sps00	ExtPos=ADP	22	case	22:case	MWE=a_partir_de|MWEPOS=ADP
-20	partir	partir	NOUN	_	_	19	fixed	19:fixed	_
+20	partir	partir	VERB	vmn0000	VerbForm=Inf	19	fixed	19:fixed	_
 21	de	de	ADP	sps00	_	19	fixed	19:fixed	_
 22	1	1	NUM	dn0000	NumForm=Digit|NumType=Card	12	obl	12:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=1_de_enero_del_2001|MWEPOS=NOUN
 23	de	de	ADP	sps00	_	24	case	24:case	_
@@ -12255,7 +12255,7 @@
 15	será	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	16	aux:pass	16:aux:pass	_
 16	suprimida	suprimir	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
 17	a	a	ADP	spcms	ExtPos=ADP	21	case	21:case	MWE=a_partir_del|MWEPOS=ADP
-18	partir	partir	NOUN	_	_	17	fixed	17:fixed	_
+18	partir	partir	VERB	vmn0000	VerbForm=Inf	17	fixed	17:fixed	_
 19-20	del	_	_	_	_	_	_	_	_
 19	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 20	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
@@ -25797,7 +25797,7 @@
 10	que	que	PRON	pr0cn000	PronType=Rel	26	obl	26:obl	SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 12	a	a	ADP	sps00	ExtPos=ADP	15	case	15:case	MWE=a_partir_de|MWEPOS=ADP
-13	partir	partir	NOUN	_	_	12	fixed	12:fixed	_
+13	partir	partir	VERB	vmn0000	VerbForm=Inf	12	fixed	12:fixed	_
 14	de	de	ADP	sps00	_	12	fixed	12:fixed	_
 15	precisiones	precisión	NOUN	ncfp000	Gender=Fem|Number=Plur	26	obl	26:obl	ArgTem=argM:adv
 16	sobre	sobre	ADP	sps00	_	18	case	18:case	_
@@ -26054,7 +26054,7 @@
 60	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	61	det	61:det	_
 61	evolución	evolución	NOUN	ncfs000	Gender=Fem|Number=Sing	58	obj	58:obj	ArgTem=arg1:pat
 62	a	a	ADP	sps00	ExtPos=ADP	65	case	65:case	MWE=a_partir_de|MWEPOS=ADP
-63	partir	partir	NOUN	_	_	62	fixed	62:fixed	_
+63	partir	partir	VERB	vmn0000	VerbForm=Inf	62	fixed	62:fixed	_
 64	de	de	ADP	sps00	_	62	fixed	62:fixed	_
 65	ellas	él	PRON	pp3fp000	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Prs	58	obl	58:obl	ArgTem=argM:adv|SpaceAfter=No
 66	.	.	PUNCT	fp	PunctType=Peri	14	punct	14:punct	_
@@ -50066,7 +50066,7 @@
 6	corredores	corredor	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg0:agt
 7	atacasen	atacar	VERB	vmsi3p0	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	3	ccomp	3:ccomp	ArgTem=arg1:pat
 8	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=a_partir_de|MWEPOS=ADP
-9	partir	partir	NOUN	_	_	8	fixed	8:fixed	_
+9	partir	partir	VERB	vmn0000	VerbForm=Inf	8	fixed	8:fixed	_
 10	de	de	ADP	sps00	_	8	fixed	8:fixed	_
 11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	_
 12	tres	tres	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	13	nummod	13:nummod	_
@@ -51709,7 +51709,7 @@
 12	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	expl:pass	13:expl:pass	_
 13	crea	crear	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	9:acl:relcl	_
 14	a	a	ADP	spcms	ExtPos=ADP	18	case	18:case	MWE=a_partir_del|MWEPOS=ADP
-15	partir	partir	NOUN	_	_	14	fixed	14:fixed	_
+15	partir	partir	VERB	vmn0000	VerbForm=Inf	14	fixed	14:fixed	_
 16-17	del	_	_	_	_	_	_	_	_
 16	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	_
@@ -52898,7 +52898,7 @@
 6	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 7	y	y	CCONJ	cc	_	15	cc	15:cc	_
 8	a	a	ADP	sps00	ExtPos=ADV	15	advmod	15:advmod	ArgTem=argM:loc|MWE=a_partir_de_ahí|MWEPOS=ADV
-9	partir	partir	NOUN	_	_	8	fixed	8:fixed	_
+9	partir	partir	VERB	vmn0000	VerbForm=Inf	8	fixed	8:fixed	_
 10	de	de	ADP	sps00	_	8	fixed	8:fixed	_
 11	ahí	ahí	ADV	_	_	8	fixed	8:fixed	_
 12	cada	cada	DET	di0cs0	Number=Sing|PronType=Tot	13	det	13:det	_
@@ -59172,7 +59172,7 @@
 # text = A partir de entonces se pudo reconstruir el camino de la transmisión: de Africa a Haití, de allí hacia Nueva York, San Francisco y el resto de los Estados Unidos para, finalmente, alcanzar en 1982 el continente europeo.
 # orig_file_sentence 017#98
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	entonces	entonces	ADV	rg	_	7	advmod	7:advmod	ArgTem=argM:adv
 5	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pass	7:expl:pass	_
@@ -59492,7 +59492,7 @@
 # text = A partir del siglo IX se desarrolló en el seno de la Iglesia un movimiento de hostilidad contra el duelo judicial.
 # orig_file_sentence 018#7
 1	A	a	ADP	spcms	ExtPos=ADP	5	case	5:case	MWE=A_partir_del|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3-4	del	_	_	_	_	_	_	_	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
@@ -59642,7 +59642,7 @@
 # text = A partir del siglo XVIII el duelo gozó de bastante tolerancia.
 # orig_file_sentence 018#11
 1	A	a	ADP	spcms	ExtPos=ADP	5	case	5:case	MWE=A_partir_del|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3-4	del	_	_	_	_	_	_	_	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
@@ -76299,7 +76299,7 @@
 5	idea	idea	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	3:obj	ArgTem=arg1:pat,arg1:pat
 6	regulativa	regulativo	ADJ	aq0fs0	Gender=Fem|Number=Sing	5	amod	5:amod	_
 7	a	a	ADP	sps00	ExtPos=ADP	11	case	11:case	MWE=a_partir_de|MWEPOS=ADP
-8	partir	partir	NOUN	_	_	7	fixed	7:fixed	_
+8	partir	partir	VERB	vmn0000	VerbForm=Inf	7	fixed	7:fixed	_
 9	de	de	ADP	sps00	_	7	fixed	7:fixed	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	_
 11	reunión	reunión	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	1:obl	ArgTem=argM:tmp
@@ -107257,7 +107257,7 @@
 12	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	expl:pass	13:expl:pass	_
 13	celebrará	celebrar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	7	acl:relcl	7:acl:relcl	_
 14	a	a	ADP	spcms	ExtPos=ADP	18	case	18:case	MWE=a_partir_del|MWEPOS=ADP
-15	partir	partir	NOUN	_	_	14	fixed	14:fixed	_
+15	partir	partir	VERB	vmn0000	VerbForm=Inf	14	fixed	14:fixed	_
 16-17	del	_	_	_	_	_	_	_	_
 16	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	_
@@ -107282,7 +107282,7 @@
 36	productos	producto	NOUN	ncmp000	Gender=Masc|Number=Plur	34	obj	34:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)CESSCASTA2000012618656c2)
 37	y	y	CCONJ	cc	_	43	cc	43:cc	_
 38	a	a	ADP	sps00	ExtPos=ADP	41	case	41:case	MWE=a_partir_de|MWEPOS=ADP
-39	partir	partir	NOUN	_	_	38	fixed	38:fixed	_
+39	partir	partir	VERB	vmn0000	VerbForm=Inf	38	fixed	38:fixed	_
 40	de	de	ADP	sps00	_	38	fixed	38:fixed	_
 41	entonces	entonces	ADV	rg	_	43	advmod	43:advmod	ArgTem=argM:tmp
 42	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	expl:pass	43:expl:pass	_
@@ -110975,7 +110975,7 @@
 28	Options	Options	PROPN	_	_	27	flat	27:flat	_
 29	obtenidas	obtenido	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	27	amod	27:amod	_
 30	a	a	ADP	sps00	ExtPos=SCONJ	33	mark	33:mark	MWE=a_partir_de|MWEPOS=ADP
-31	partir	partir	NOUN	_	_	30	fixed	30:fixed	_
+31	partir	partir	VERB	vmn0000	VerbForm=Inf	30	fixed	30:fixed	_
 32	de	de	ADP	sps00	_	30	fixed	30:fixed	_
 33	explotar	explotar	VERB	vmn0000	VerbForm=Inf	29	advcl	29:advcl	ArgTem=argM:adv
 34	posiciones	posición	NOUN	ncfp000	Gender=Fem|Number=Plur	33	obj	33:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen
@@ -115209,7 +115209,7 @@
 57	Avila	Avila	PROPN	_	_	56	flat	56:flat	SpaceAfter=No
 58	,	,	PUNCT	fc	PunctType=Comm	53	punct	53:punct	Entity=NOCOREF:Gen)
 59	a	a	ADP	sps00	ExtPos=ADP	64	case	64:case	MWE=a_partir_de|MWEPOS=ADP
-60	partir	partir	NOUN	_	_	59	fixed	59:fixed	_
+60	partir	partir	VERB	vmn0000	VerbForm=Inf	59	fixed	59:fixed	_
 61	de	de	ADP	sps00	_	59	fixed	59:fixed	_
 62	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	63	det	63:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 63	52	52	NUM	dn0000	NumForm=Digit|NumType=Card	64	nummod	64:nummod	_
@@ -118523,7 +118523,7 @@
 55	y	y	CCONJ	cc	_	63	cc	63:cc	SpaceAfter=No
 56	,	,	PUNCT	fc	PunctType=Comm	60	punct	60:punct	_
 57	a	a	ADP	sps00	ExtPos=ADP	60	case	60:case	MWE=a_partir_de|MWEPOS=ADP
-58	partir	partir	NOUN	_	_	57	fixed	57:fixed	_
+58	partir	partir	VERB	vmn0000	VerbForm=Inf	57	fixed	57:fixed	_
 59	de	de	ADP	sps00	_	57	fixed	57:fixed	_
 60	ello	él	PRON	pp3ns000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	63	obl	63:obl	ArgTem=argM:loc|Entity=(CESSCASTA2000022217909c7--1-CorefType:ident,gstype:gen)|SpaceAfter=No
 61	,	,	PUNCT	fc	PunctType=Comm	60	punct	60:punct	_
@@ -134769,7 +134769,7 @@
 4	podrán	poder	AUX	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	5	aux	5:aux	_
 5	exportar	exportar	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
 6	a	a	ADP	sps00	ExtPos=ADP	9	case	9:case	MWE=a_partir_de|MWEPOS=ADP
-7	partir	partir	NOUN	_	_	6	fixed	6:fixed	_
+7	partir	partir	VERB	vmn0000	VerbForm=Inf	6	fixed	6:fixed	_
 8	de	de	ADP	sps00	_	6	fixed	6:fixed	_
 9	hoy	hoy	ADV	rg	_	5	advmod	5:advmod	ArgTem=argM:tmp
 10	lunes	lunes	NOUN	_	_	9	obl	9:obl	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)
@@ -147703,7 +147703,7 @@
 # orig_file_sentence 048#48
 1	"	"	PUNCT	fe	PunctType=Quot	11	punct	11:punct	SpaceAfter=No
 2	A	a	ADP	sps00	ExtPos=ADP	5	case	5:case	MWE=A_partir_de|MWEPOS=ADP
-3	partir	partir	NOUN	_	_	2	fixed	2:fixed	_
+3	partir	partir	VERB	vmn0000	VerbForm=Inf	2	fixed	2:fixed	_
 4	de	de	ADP	sps00	_	2	fixed	2:fixed	_
 5	ahora	ahora	ADV	rg	_	11	advmod	11:advmod	ArgTem=argM:tmp
 6	-	-	PUNCT	fg	PunctType=Dash	7	punct	7:punct	_
@@ -147729,7 +147729,7 @@
 # text = A partir de ahí, el lehendakari nos dirá qué piensa de la vida".
 # orig_file_sentence 048#49
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahí	ahí	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:adv|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -149220,7 +149220,7 @@
 1	Brasil	Brasil	PROPN	np0000o	_	2	nsubj	2:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000071310055c4-organization-1-gstype:spec)
 2	buscará	buscar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 3	a	a	ADP	sps00	ExtPos=ADP	6	case	6:case	MWE=a_partir_de|MWEPOS=ADP
-4	partir	partir	NOUN	_	_	3	fixed	3:fixed	_
+4	partir	partir	VERB	vmn0000	VerbForm=Inf	3	fixed	3:fixed	_
 5	de	de	ADP	sps00	_	3	fixed	3:fixed	_
 6	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	2:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Gen--1-gstype:gen|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
@@ -163046,7 +163046,7 @@
 3	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pass	4:expl:pass	_
 4	otorgan	otorgar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	a	a	ADP	sps00	ExtPos=ADP	9	case	9:case	MWE=a_partir_de|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTA2000092218549c19--2-gstype:gen
 9	análisis	análisis	NOUN	ncmn000	Gender=Masc	4	obl	4:obl	ArgTem=argM:tmp
@@ -165319,7 +165319,7 @@
 # text = A partir de las 11.30 horas, empezó una nueva concentración de camiones en la N-340 Valencia-Barcelona a su paso por la localidad de Sagunto, según fuentes de Tráfico.
 # orig_file_sentence 040#87
 1	A	a	ADP	sps00	ExtPos=ADP	6	case	6:case	Entity=(CESSCASTA200010031506c25--8|MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
 5	11.30	11.30	NUM	dn0000	NumForm=Digit|NumType=Card	6	nmod	6:nmod	_
@@ -177004,7 +177004,7 @@
 # text = A partir de ahí, los locales se adueñaron de las acciones, con un excelente trabajo ofensivo de Andrés Chitiva, Andrés Pérez y Carlos Castro, quienes no supieron definir bien ante la meta de Nelson Patiño.
 # orig_file_sentence 041#68
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahí	ahí	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:adv|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -182538,7 +182538,7 @@
 14	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	Entity=NOCOREF:Gen)
 15	escucharán	escuchar	VERB	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 16	a	a	ADP	sps00	ExtPos=ADP	21	case	21:case	MWE=a_partir_de|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	20:det	Entity=(NOCOREF:Spec.date-time-3-gstype:spec(NOCOREF:Spec.number-number-3-gstype:spec
 20	14.00	14.00	NUM	dn0000	NumForm=Digit|NumType=Card	21	nummod	21:nummod	_
@@ -188682,7 +188682,7 @@
 27	etapa	etapa	NOUN	ncfs000	Gender=Fem|Number=Sing	44	ccomp	44:ccomp	ArgTem=arg2:atr|SpaceAfter=No
 28	"	"	PUNCT	fe	PunctType=Quot	27	punct	27:punct	_
 29	a	a	ADP	sps00	ExtPos=ADP	33	case	33:case	MWE=a_partir_de|MWEPOS=ADP
-30	partir	partir	NOUN	_	_	29	fixed	29:fixed	_
+30	partir	partir	VERB	vmn0000	VerbForm=Inf	29	fixed	29:fixed	_
 31	de	de	ADP	sps00	_	29	fixed	29:fixed	_
 32	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	33:det	ArgTem=argM:adv|Entity=(CESSCASTA2000122015392c2--2-CorefType:ident
 33	cual	cual	PRON	pr0cs000	Number=Sing|PronType=Rel	36	obl	36:obl	Entity=CESSCASTA2000122015392c2)
@@ -190931,7 +190931,7 @@
 24	y	y	CCONJ	cc	_	25	cc	25:cc	_
 25	protestas	protesta	NOUN	ncfp000	Gender=Fem|Number=Plur	23	conj	23:conj	Entity=NOCOREF:Gen)
 26	a	a	ADP	sps00	ExtPos=ADP	31	case	31:case	MWE=a_partir_de|MWEPOS=ADP
-27	partir	partir	NOUN	_	_	26	fixed	26:fixed	_
+27	partir	partir	VERB	vmn0000	VerbForm=Inf	26	fixed	26:fixed	_
 28	de	de	ADP	sps00	_	26	fixed	26:fixed	_
 29	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	31:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 30	próxima	próximo	ADJ	aq0fs0	Gender=Fem|Number=Sing	31	amod	31:amod	_
@@ -192859,7 +192859,7 @@
 45	de	de	ADP	sps00	_	46	case	46:case	_
 46	pasajes	pasaje	NOUN	ncmp000	Gender=Masc|Number=Plur	44	nmod	44:nmod	ArgTem=arg1:pat|Entity=NOCOREF:Gen)CESSCASTAA200001148551c9)
 47	a	a	ADP	spcms	ExtPos=ADP	51	case	51:case	MWE=a_partir_del|MWEPOS=ADP
-48	partir	partir	NOUN	_	_	47	fixed	47:fixed	_
+48	partir	partir	VERB	vmn0000	VerbForm=Inf	47	fixed	47:fixed	_
 49-50	del	_	_	_	_	_	_	_	_
 49	de	de	ADP	sps00	_	47	fixed	47:fixed	_
 50	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	51	det	51:det	_
@@ -197639,7 +197639,7 @@
 35	hijo	hijo	NOUN	ncms000	Gender=Masc|Number=Sing	33	nmod	33:nmod	ArgTem=arg1:tem|SpaceAfter=No
 36	,	,	PUNCT	fc	PunctType=Comm	41	punct	41:punct	_
 37	a	a	ADP	spcms	ExtPos=ADP	41	case	41:case	MWE=a_partir_del|MWEPOS=ADP
-38	partir	partir	NOUN	_	_	37	fixed	37:fixed	_
+38	partir	partir	VERB	vmn0000	VerbForm=Inf	37	fixed	37:fixed	_
 39-40	del	_	_	_	_	_	_	_	_
 39	de	de	ADP	sps00	_	37	fixed	37:fixed	_
 40	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	_
@@ -210627,7 +210627,7 @@
 # text = A partir de ahora, afirma Trias, primará la aceptación de las demandas de los nacionalistas, y durante las últimas semanas el candidato y los dirigentes de la coalición han avanzado diversas hipótesis sobre su futura actuación en el Congreso.
 # orig_file_sentence 051#49
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahora	ahora	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
@@ -220255,7 +220255,7 @@
 19	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
 20	público	público	NOUN	ncms000	Gender=Masc|Number=Sing	15	obl:arg	15:obl:arg	ArgTem=arg2:ben|Entity=(NOCOREF:Gen--1-gstype:gen,HomoDD)
 21	a	a	ADP	sps00	ExtPos=ADP	24	case	24:case	MWE=a_partir_de|MWEPOS=ADP
-22	partir	partir	NOUN	_	_	21	fixed	21:fixed	_
+22	partir	partir	VERB	vmn0000	VerbForm=Inf	21	fixed	21:fixed	_
 23	de	de	ADP	sps00	_	21	fixed	21:fixed	_
 24	mañana	mañana	ADV	rg	_	15	advmod	15:advmod	ArgTem=argM:tmp
 25	en	en	ADP	sps00	_	27	case	27:case	_
@@ -229025,7 +229025,7 @@
 23	aeropuerto	aeropuerto	NOUN	ncms000	Gender=Masc|Number=Sing	20	nmod	20:nmod	ArgTem=argM:loc|Entity=CESSCASTAA2000032823195c30)CESSCASTAA2000032823195c31)
 24	sería	ser	AUX	vsic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	29	cop	29:cop	ArgTem=arg1:pat
 25	a	a	ADP	spcms	ExtPos=ADP	29	case	29:case	MWE=a_partir_del|MWEPOS=ADP
-26	partir	partir	NOUN	_	_	25	fixed	25:fixed	_
+26	partir	partir	VERB	vmn0000	VerbForm=Inf	25	fixed	25:fixed	_
 27-28	del	_	_	_	_	_	_	_	_
 27	de	de	ADP	sps00	_	25	fixed	25:fixed	_
 28	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	_
@@ -234159,7 +234159,7 @@
 # text = A partir de ese momento la carrera estaba prácticamente sentenciada.
 # orig_file_sentence 070#94
 1	A	a	ADP	sps00	ExtPos=ADP	5	case	5:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ese	ese	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen
 5	momento	momento	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	10:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)
@@ -243891,7 +243891,7 @@
 26	anticipadas	anticipado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	25	amod	25:amod	SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	32	punct	32:punct	_
 28	a	a	ADP	sps00	ExtPos=ADP	32	case	32:case	MWE=a_partir|MWEPOS=ADP
-29	partir	partir	NOUN	_	_	28	fixed	28:fixed	_
+29	partir	partir	VERB	vmn0000	VerbForm=Inf	28	fixed	28:fixed	_
 30	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	31	det	31:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 31	60	60	NUM	z	NumForm=Digit|NumType=Card	32	nummod	32:nummod	_
 32	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	25	nmod	25:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
@@ -247527,7 +247527,7 @@
 19	de	de	ADP	sps00	_	20	case	20:case	_
 20	retención	retención	NOUN	ncfs000	Gender=Fem|Number=Sing	18	nmod	18:nmod	Entity=CESSCASTAA2000052520428c6)
 21	a	a	ADP	spcms	ExtPos=ADP	25	case	25:case	MWE=a_partir_del|MWEPOS=ADP
-22	partir	partir	NOUN	_	_	21	fixed	21:fixed	_
+22	partir	partir	VERB	vmn0000	VerbForm=Inf	21	fixed	21:fixed	_
 23-24	del	_	_	_	_	_	_	_	_
 23	de	de	ADP	sps00	_	21	fixed	21:fixed	_
 24	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	_
@@ -250197,7 +250197,7 @@
 # text = A partir de ahí, la tensión se apoderó del cuadro getafeño, que apretó el acelerador de forma casi suicida.
 # orig_file_sentence 061#79
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahí	ahí	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -252494,7 +252494,7 @@
 15	cargo	cargo	NOUN	ncms000	Gender=Masc|Number=Sing	12	obl	12:obl	ArgTem=argM:adv|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 17	a	a	ADP	sps00	ExtPos=ADP	20	case	20:case	MWE=a_partir_de|MWEPOS=ADP
-18	partir	partir	NOUN	_	_	17	fixed	17:fixed	_
+18	partir	partir	VERB	vmn0000	VerbForm=Inf	17	fixed	17:fixed	_
 19	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 20	hoy	hoy	ADV	rg	_	12	advmod	12:advmod	ArgTem=argM:tmp|SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
@@ -253322,7 +253322,7 @@
 32	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	33:det	Entity=(CESSCASTAA200006085988c19--2-CorefType:ident,gstype:gen
 33	producción	producción	NOUN	ncfs000	Gender=Fem|Number=Sing	28	nmod	28:nmod	ArgTem=arg1:pat|Entity=CESSCASTAA200006085988c19)CESSCASTAA200006085988c20)
 34	a	a	ADP	sps00	ExtPos=ADP	37	case	37:case	MWE=a_partir_de|MWEPOS=ADP
-35	partir	partir	NOUN	_	_	34	fixed	34:fixed	_
+35	partir	partir	VERB	vmn0000	VerbForm=Inf	34	fixed	34:fixed	_
 36	de	de	ADP	sps00	_	34	fixed	34:fixed	_
 37	Junio	Junio	NOUN	_	_	25	obl	25:obl	ArgTem=argM:tmp|Entity=(CESSCASTAA200006085988c23-time-1-gstype:spec)
 38	y	y	CCONJ	cc	_	41	cc	41:cc	_
@@ -253869,7 +253869,7 @@
 35	a	a	ADP	sps00	_	36	mark	36:mark	_
 36	tener	tener	VERB	vmn0000	VerbForm=Inf	34	xcomp	34:xcomp	_
 37	a	a	ADP	sps00	ExtPos=ADP	41	case	41:case	MWE=a_partir_de|MWEPOS=ADP
-38	partir	partir	NOUN	_	_	37	fixed	37:fixed	_
+38	partir	partir	VERB	vmn0000	VerbForm=Inf	37	fixed	37:fixed	_
 39	de	de	ADP	sps00	_	37	fixed	37:fixed	_
 40	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	41	det	41:det	Entity=(NOCOREF:Gen--2-gstype:gen
 41	instrumento	instrumento	NOUN	ncms000	Gender=Masc|Number=Sing	36	obl	36:obl	ArgTem=argM:tmp
@@ -262908,7 +262908,7 @@
 14	introducción	introducción	NOUN	ncfs000	Gender=Fem|Number=Sing	12	obj	12:obj	ArgTem=arg1:pat|SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 16	a	a	ADP	spcms	ExtPos=ADP	20	case	20:case	MWE=a_partir_del|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18-19	del	_	_	_	_	_	_	_	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
@@ -263699,7 +263699,7 @@
 10	y	y	CCONJ	cc	_	16	cc	16:cc	_
 11	"	"	PUNCT	fe	PunctType=Quot	16	punct	16:punct	SpaceAfter=No
 12	a	a	ADP	sps00	ExtPos=ADP	15	case	15:case	MWE=a_partir_de|MWEPOS=ADP
-13	partir	partir	NOUN	_	_	12	fixed	12:fixed	_
+13	partir	partir	VERB	vmn0000	VerbForm=Inf	12	fixed	12:fixed	_
 14	de	de	ADP	sps00	_	12	fixed	12:fixed	_
 15	entonces	entonces	ADV	rg	_	16	advmod	16:advmod	ArgTem=argM:tmp
 16	corresponderá	corresponder	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	conj	3:conj	_
@@ -272568,7 +272568,7 @@
 38	Vallecano	Vallecano	PROPN	_	_	37	flat	37:flat	Entity=NOCOREF:Spec.organization)|SpaceAfter=No
 39	,	,	PUNCT	fc	PunctType=Comm	45	punct	45:punct	_
 40	a	a	ADP	sps00	ExtPos=ADP	45	case	45:case	MWE=a_partir_de|MWEPOS=ADP
-41	partir	partir	NOUN	_	_	40	fixed	40:fixed	_
+41	partir	partir	VERB	vmn0000	VerbForm=Inf	40	fixed	40:fixed	_
 42	de	de	ADP	sps00	_	40	fixed	40:fixed	_
 43	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	45	det	45:det	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
 44	20:00	20:00	NUM	dn0000	NumForm=Digit|NumType=Card	45	nummod	45:nummod	ArgTem=argM:tmp|MWE=20:00_horas|MWEPOS=NOUN
@@ -275699,7 +275699,7 @@
 37	,	,	PUNCT	fc	PunctType=Comm	43	punct	43:punct	_
 38	pero	pero	CCONJ	cc	_	43	cc	43:cc	_
 39	a	a	ADP	sps00	ExtPos=ADP	42	case	42:case	MWE=a_partir_de|MWEPOS=ADP
-40	partir	partir	NOUN	_	_	39	fixed	39:fixed	_
+40	partir	partir	VERB	vmn0000	VerbForm=Inf	39	fixed	39:fixed	_
 41	de	de	ADP	sps00	_	39	fixed	39:fixed	_
 42	ahora	ahora	ADV	rg	_	43	advmod	43:advmod	ArgTem=argM:tmp
 42.1	_	_	PRON	p	_	_	_	43:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200009096304c14--1-CorefType:ident,gstype:gen)
@@ -280183,7 +280183,7 @@
 23	achicó	achicar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	advcl	13:advcl	_
 24	y	y	CCONJ	cc	_	30	cc	30:cc	_
 25	a	a	ADP	sps00	ExtPos=ADP	28	case	28:case	MWE=a_partir_de|MWEPOS=ADP
-26	partir	partir	NOUN	_	_	25	fixed	25:fixed	_
+26	partir	partir	VERB	vmn0000	VerbForm=Inf	25	fixed	25:fixed	_
 27	de	de	ADP	sps00	_	25	fixed	25:fixed	_
 28	entonces	entonces	ADV	rg	_	30	advmod	30:advmod	ArgTem=argM:tmp
 29	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	30	expl:pass	30:expl:pass	_
@@ -280587,7 +280587,7 @@
 15	que	que	SCONJ	cs	_	23	mark	23:mark	SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 17	a	a	ADP	sps00	ExtPos=ADP	21	case	21:case	MWE=a_partir_de|MWEPOS=ADP
-18	partir	partir	NOUN	_	_	17	fixed	17:fixed	_
+18	partir	partir	VERB	vmn0000	VerbForm=Inf	17	fixed	17:fixed	_
 19	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 20	esa	ese	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	21	det	21:det	Entity=(NOCOREF:Gen--2-gstype:gen
 21	fecha	fecha	NOUN	ncfs000	Gender=Fem|Number=Sing	23	obl	23:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -284114,7 +284114,7 @@
 30	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	27	obl	27:obl	_
 31	y	y	CCONJ	cc	_	38	cc	38:cc	_
 32	a	a	ADP	sps00	ExtPos=ADP	35	case	35:case	MWE=a_partir_de|MWEPOS=ADP
-33	partir	partir	NOUN	_	_	32	fixed	32:fixed	_
+33	partir	partir	VERB	vmn0000	VerbForm=Inf	32	fixed	32:fixed	_
 34	de	de	ADP	sps00	_	32	fixed	32:fixed	_
 35	ahí	ahí	ADV	rg	_	38	advmod	38:advmod	ArgTem=argM:tmp
 36	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	37:det	Entity=(CESSCASTAA2000092925617c2--2-CorefType:ident,gstype:gen
@@ -287598,7 +287598,7 @@
 14	y	y	CCONJ	cc	_	22	cc	22:cc	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 16	a	a	ADP	sps00	ExtPos=ADP	19	case	19:case	MWE=a_partir_de|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	1981	1981	NUM	dn0000	NumForm=Digit|NumType=Card	22	orphan	22:obl	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
@@ -318213,7 +318213,7 @@
 3	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	4:expl:pv	_
 4	gestó	gestar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 5	a	a	ADP	sps00	ExtPos=ADP	9	case	9:case	MWE=a_partir_de|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTP19981201135_ac10--2-gstype:gen,HomoDD
 9	amistad	amistad	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	4:obl	ArgTem=argM:mnr
@@ -318831,7 +318831,7 @@
 4	escribir	escribir	VERB	vmn0000	VerbForm=Inf	3	xcomp	3:xcomp	ArgTem=arg1:pat
 5	música	música	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	4:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen)
 6	a	a	ADP	sps00	ExtPos=ADP	10	case	10:case	MWE=a_partir_de|MWEPOS=ADP
-7	partir	partir	NOUN	_	_	6	fixed	6:fixed	_
+7	partir	partir	VERB	vmn0000	VerbForm=Inf	6	fixed	6:fixed	_
 8	de	de	ADP	sps00	_	6	fixed	6:fixed	_
 9	unas	uno	DET	di0fp0	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	Entity=(NOCOREF:Gen--2-gstype:gen
 10	imágenes	imagen	NOUN	ncfp000	Gender=Fem|Number=Plur	4	obl	4:obl	ArgTem=argM:mnr|Entity=NOCOREF:Gen)
@@ -335782,7 +335782,7 @@
 23	que	que	SCONJ	cs	_	37	mark	37:mark	SpaceAfter=No
 24	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 25	a	a	ADP	spcms	ExtPos=ADP	29	case	29:case	MWE=a_partir_del|MWEPOS=ADP
-26	partir	partir	NOUN	_	_	25	fixed	25:fixed	_
+26	partir	partir	VERB	vmn0000	VerbForm=Inf	25	fixed	25:fixed	_
 27-28	del	_	_	_	_	_	_	_	_
 27	de	de	ADP	sps00	_	25	fixed	25:fixed	_
 28	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	29:det	_
@@ -335824,7 +335824,7 @@
 60	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	61	det	61:det	Entity=(CESSCASTP1999030136c6--2-CorefType:ident,gstype:gen,HomoDD
 61	sociedad	sociedad	NOUN	ncfs000	Gender=Fem|Number=Sing	58	nmod	58:nmod	ArgTem=arg1:tem|Entity=CESSCASTP1999030136c6)NOCOREF:Gen)
 62	a	a	ADP	spcms	ExtPos=ADP	66	case	66:case	MWE=a_partir_del|MWEPOS=ADP
-63	partir	partir	NOUN	_	_	62	fixed	62:fixed	_
+63	partir	partir	VERB	vmn0000	VerbForm=Inf	62	fixed	62:fixed	_
 64-65	del	_	_	_	_	_	_	_	_
 64	de	de	ADP	sps00	_	62	fixed	62:fixed	_
 65	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	66	det	66:det	_
@@ -336269,7 +336269,7 @@
 30	cual	cual	PRON	pr0cs000	Number=Sing|PronType=Rel	41	obl	41:obl	Entity=CESSCASTP1999030142c13)|SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	37	punct	37:punct	_
 32	a	a	ADP	spcms	ExtPos=ADP	37	case	37:case	MWE=a_partir_del|MWEPOS=ADP
-33	partir	partir	NOUN	_	_	32	fixed	32:fixed	_
+33	partir	partir	VERB	vmn0000	VerbForm=Inf	32	fixed	32:fixed	_
 34-35	del	_	_	_	_	_	_	_	_
 34	de	de	ADP	sps00	_	32	fixed	32:fixed	_
 35	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	37:det	_
@@ -355286,7 +355286,7 @@
 43	mm	mm	NOUN	_	Gender=Masc|Number=Plur	42	compound	42:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 44	,	,	PUNCT	fc	PunctType=Comm	50	punct	50:punct	_
 45	a	a	ADP	spcms	ExtPos=ADP	50	case	50:case	MWE=a_partir_del|MWEPOS=ADP
-46	partir	partir	NOUN	_	_	45	fixed	45:fixed	_
+46	partir	partir	VERB	vmn0000	VerbForm=Inf	45	fixed	45:fixed	_
 47-48	del	_	_	_	_	_	_	_	_
 47	de	de	ADP	sps00	_	45	fixed	45:fixed	_
 48	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	50	det	50:det	_
@@ -365703,7 +365703,7 @@
 # orig_file_sentence 083#97
 1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	6:cop	Entity=(CESSCASTP1999090211c32--6
 2	a	a	ADP	sps00	ExtPos=ADP	6	case	6:case	MWE=a_partir_de|MWEPOS=ADP
-3	partir	partir	NOUN	_	_	2	fixed	2:fixed	_
+3	partir	partir	VERB	vmn0000	VerbForm=Inf	2	fixed	2:fixed	_
 4	de	de	ADP	sps00	_	2	fixed	2:fixed	_
 5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	Entity=(CESSCASTP1999090211c17--2-CorefType:ident,gstype:gen,HomoDD
 6	circuitos	circuito	NOUN	ncmp000	Gender=Masc|Number=Plur	0	root	0:root	ArgTem=arg2:atr
@@ -369686,7 +369686,7 @@
 13	mañana	mañana	ADV	rg	_	12	advmod	12:advmod	ArgTem=argM:tmp|SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 15	a	a	ADP	sps00	ExtPos=ADP	19	case	19:case	MWE=a_partir_de|MWEPOS=ADP
-16	partir	partir	NOUN	_	_	15	fixed	15:fixed	_
+16	partir	partir	VERB	vmn0000	VerbForm=Inf	15	fixed	15:fixed	_
 17	de	de	ADP	sps00	_	15	fixed	15:fixed	_
 18	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	19:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 19	seis	seis	NUM	pn0cp000	Number=Plur|NumForm=Word|NumType=Card	12	obl	12:obl	ArgTem=argM:tmp
@@ -370176,7 +370176,7 @@
 18	domingo	domingo	NOUN	_	_	15	conj	15:conj	Entity=NOCOREF:Spec.date)CESSCASTP19991001146csingleton1)|SpaceAfter=No
 19	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	Entity=(CESSCASTP19991001146csingleton2--7
 20	a	a	ADP	sps00	ExtPos=ADP	25	case	25:case	MWE=a_partir_de|MWEPOS=ADP
-21	partir	partir	NOUN	_	_	20	fixed	20:fixed	_
+21	partir	partir	VERB	vmn0000	VerbForm=Inf	20	fixed	20:fixed	_
 22	de	de	ADP	sps00	_	20	fixed	20:fixed	_
 23	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	24	det	24:det	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
 24	17.30	17.30	NUM	dn0000	NumForm=Digit|NumType=Card	25	nummod	25:nummod	_
@@ -370225,7 +370225,7 @@
 8	musical	musical	ADJ	aq0cs0	Number=Sing	7	amod	7:amod	_
 9	confeccionada	confeccionado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	5	amod	5:amod	_
 10	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=a_partir_de|MWEPOS=ADP
-11	partir	partir	NOUN	_	_	10	fixed	10:fixed	_
+11	partir	partir	VERB	vmn0000	VerbForm=Inf	10	fixed	10:fixed	_
 12	de	de	ADP	sps00	_	10	fixed	10:fixed	_
 13	textos	texto	NOUN	ncmp000	Gender=Masc|Number=Plur	9	obl	9:obl	ArgTem=argM:mnr|Entity=(CESSCASTP19991001148c9--1-gstype:gen
 14	de	de	ADP	sps00	_	16	case	16:case	_
@@ -370251,7 +370251,7 @@
 34	en	en	ADP	sps00	_	35	case	35:case	_
 35	escena	escena	NOUN	ncfs000	Gender=Fem|Number=Sing	33	obl	33:obl	ArgTem=argM:loc|Entity=(NOCOREF:Gen--1-gstype:gen)
 36	a	a	ADP	sps00	ExtPos=ADP	40	case	40:case	MWE=a_partir_de|MWEPOS=ADP
-37	partir	partir	NOUN	_	_	36	fixed	36:fixed	_
+37	partir	partir	VERB	vmn0000	VerbForm=Inf	36	fixed	36:fixed	_
 38	de	de	ADP	sps00	_	36	fixed	36:fixed	_
 39	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	40	det	40:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 40	objetos	objeto	NOUN	ncmp000	Gender=Masc|Number=Plur	33	obl	33:obl	ArgTem=argM:mnr
@@ -379962,7 +379962,7 @@
 31	encabezará	encabezar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	22	ccomp	22:ccomp	ArgTem=arg2:atr|SpaceAfter=No
 32	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
 33	a	a	ADP	spcms	ExtPos=ADP	38	case	38:case	MWE=a_partir_del|MWEPOS=ADP
-34	partir	partir	NOUN	_	_	33	fixed	33:fixed	_
+34	partir	partir	VERB	vmn0000	VerbForm=Inf	33	fixed	33:fixed	_
 35-36	del	_	_	_	_	_	_	_	_
 35	de	de	ADP	sps00	_	33	fixed	33:fixed	_
 36	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	38:det	_
@@ -383253,7 +383253,7 @@
 14	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 15	terrorismo	terrorismo	NOUN	ncms000	Gender=Masc|Number=Sing	13	obj	13:obj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 16	a	a	ADP	sps00	ExtPos=ADP	19	case	19:case	MWE=a_partir_de|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	mañana	mañana	ADV	rg	_	13	advmod	13:advmod	ArgTem=argM:tmp|Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
@@ -403751,7 +403751,7 @@
 # text = A partir de ahí había que esperar quién se apoderaba del balón y hacia dónde avanzaba.
 # orig_file_sentence 142#1
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahí	ahí	ADV	rg	_	7	advmod	7:advmod	ArgTem=argM:tmp
 5	había	haber	VERB	vaii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
@@ -413398,7 +413398,7 @@
 7	estabilidad	estabilidad	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nmod	4:nmod	ArgTem=arg1:pat|Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
 9	a	a	ADP	spcms	ExtPos=ADP	13	case	13:case	MWE=a_partir_del|MWEPOS=ADP
-10	partir	partir	NOUN	_	_	9	fixed	9:fixed	_
+10	partir	partir	VERB	vmn0000	VerbForm=Inf	9	fixed	9:fixed	_
 11-12	del	_	_	_	_	_	_	_	_
 11	de	de	ADP	sps00	_	9	fixed	9:fixed	_
 12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	13:det	_
@@ -417614,7 +417614,7 @@
 8	será	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	9	aux:pass	9:aux:pass	_
 9	juzgado	juzgar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	0:root	_
 10	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=a_partir_de|MWEPOS=ADP
-11	partir	partir	NOUN	_	_	10	fixed	10:fixed	_
+11	partir	partir	VERB	vmn0000	VerbForm=Inf	10	fixed	10:fixed	_
 12	de	de	ADP	sps00	_	10	fixed	10:fixed	_
 13	hoy	hoy	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp
 14	por	por	ADP	sps00	_	16	case	16:case	_
@@ -421640,7 +421640,7 @@
 12	de	de	ADP	sps00	_	11	mark	11:mark	_
 13	renovar	renovar	VERB	vmn0000	VerbForm=Inf	11	advcl	11:advcl	_
 14	a	a	ADP	sps00	ExtPos=ADP	17	case	17:case	MWE=a_partir_de|MWEPOS=ADP
-15	partir	partir	NOUN	_	_	14	fixed	14:fixed	_
+15	partir	partir	VERB	vmn0000	VerbForm=Inf	14	fixed	14:fixed	_
 16	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 17	hoy	hoy	ADV	rg	_	11	advmod	11:advmod	ArgTem=argM:tmp
 18	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -424829,7 +424829,7 @@
 43	por	por	ADP	sps00	_	44	case	44:case	_
 44	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	42	nmod	42:nmod	_
 45	a	a	ADP	spcms	ExtPos=ADP	49	case	49:case	MWE=a_partir_del|MWEPOS=ADP
-46	partir	partir	NOUN	_	_	45	fixed	45:fixed	_
+46	partir	partir	VERB	vmn0000	VerbForm=Inf	45	fixed	45:fixed	_
 47-48	del	_	_	_	_	_	_	_	_
 47	de	de	ADP	sps00	_	45	fixed	45:fixed	_
 48	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	49	det	49:det	_
@@ -436048,7 +436048,7 @@
 # text = A partir de aquí, dar un paso más es una decisión que sólo a ella le corresponde.
 # orig_file_sentence 115#58
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	aquí	aquí	ADV	rg	_	12	advmod	12:advmod	ArgTem=argM:adv|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -437826,7 +437826,7 @@
 31.1	_	_	PRON	p	_	_	_	32:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2000090355c1-organization-1-CorefType:ident,gstype:spec)
 32	renacerán	renacer	VERB	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	12	conj	12:conj	_
 33	a	a	ADP	sps00	ExtPos=ADP	36	case	36:case	MWE=a_partir_de|MWEPOS=ADP
-34	partir	partir	NOUN	_	_	33	fixed	33:fixed	_
+34	partir	partir	VERB	vmn0000	VerbForm=Inf	33	fixed	33:fixed	_
 35	de	de	ADP	sps00	_	33	fixed	33:fixed	_
 36	octubre	octubre	NOUN	_	_	32	obl	32:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	41	punct	41:punct	_
@@ -437966,7 +437966,7 @@
 12	qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	13	nsubj	13:nsubj	ArgTem=arg1:tem|CxnElt=13:Interrogative-WHInfo-Indirect.WHWord
 13	sucederá	suceder	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	10	acl	10:acl	Cxn=Interrogative-WHInfo-Indirect|CxnElt=13:Interrogative-WHInfo-Indirect.Clause
 14	a	a	ADP	spcms	ExtPos=ADP	18	case	18:case	MWE=a_partir_del|MWEPOS=ADP
-15	partir	partir	NOUN	_	_	14	fixed	14:fixed	_
+15	partir	partir	VERB	vmn0000	VerbForm=Inf	14	fixed	14:fixed	_
 16-17	del	_	_	_	_	_	_	_	_
 16	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	_
@@ -438369,7 +438369,7 @@
 33	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
 34	negocio	negocio	NOUN	ncms000	Gender=Masc|Number=Sing	31	obj	31:obj	ArgTem=arg2:tem|Entity=(CESSCASTP2000090355c21--1-CorefType:ident,gstype:gen)
 35	a	a	ADP	sps00	ExtPos=ADP	39	case	39:case	MWE=a_partir_de|MWEPOS=ADP
-36	partir	partir	NOUN	_	_	35	fixed	35:fixed	_
+36	partir	partir	VERB	vmn0000	VerbForm=Inf	35	fixed	35:fixed	_
 37	de	de	ADP	sps00	_	35	fixed	35:fixed	_
 38	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	39	det	39:det	Entity=(NOCOREF:Gen--2-gstype:gen
 39	mes	mes	NOUN	ncms000	Gender=Masc|Number=Sing	30	obl	30:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)|SpaceAfter=No
@@ -443878,7 +443878,7 @@
 # text = A partir de ahora, producirá 3.843.800 barriles.
 # orig_file_sentence 133#31
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahora	ahora	ADV	rg	_	6	advmod	6:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -444050,7 +444050,7 @@
 26	para	para	ADP	sps00	_	27	mark	27:mark	_
 27	fabricar	fabricar	VERB	vmn0000	VerbForm=Inf	14	acl	14:acl	_
 28	a	a	ADP	sps00	ExtPos=ADP	31	case	31:case	MWE=a_partir_de|MWEPOS=ADP
-29	partir	partir	NOUN	_	_	28	fixed	28:fixed	_
+29	partir	partir	VERB	vmn0000	VerbForm=Inf	28	fixed	28:fixed	_
 30	de	de	ADP	sps00	_	28	fixed	28:fixed	_
 31	ellas	él	PRON	pp3fp000	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Prs	27	obl	27:obl	ArgTem=argM:adv|Entity=(CESSCASTP20001201104c1--1-CorefType:ident,gstype:gen)
 32	neuronas	neurona	NOUN	ncfp000	Gender=Fem|Number=Plur	27	obj	27:obj	ArgTem=arg1:pat|Entity=(CESSCASTP20001201104c2--1-gstype:gen
@@ -445053,7 +445053,7 @@
 8	fuera	ser	AUX	vssi3s0	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	cop	9:cop	ArgTem=arg1:tem
 9	obligatoria	obligatorio	ADJ	aq0fs0	Gender=Fem|Number=Sing	4	csubj	4:csubj	ArgTem=arg2:atr
 10	a	a	ADP	sps00	ExtPos=ADP	13	case	13:case	MWE=a_partir_de|MWEPOS=ADP
-11	partir	partir	NOUN	_	_	10	fixed	10:fixed	_
+11	partir	partir	VERB	vmn0000	VerbForm=Inf	10	fixed	10:fixed	_
 12	de	de	ADP	sps00	_	10	fixed	10:fixed	_
 13	1	1	NUM	dn0000	NumForm=Digit|NumType=Card	9	obl	9:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec|MWE=1_de_enero_del_2001|MWEPOS=NOUN
 14	de	de	ADP	sps00	_	15	case	15:case	_
@@ -446094,7 +446094,7 @@
 5	cuatro	cuatro	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	6	nummod	6:nummod	_
 6	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	3	nmod	3:nmod	_
 7	a	a	ADP	sps00	ExtPos=ADP	10	case	10:case	MWE=a_partir_de|MWEPOS=ADP
-8	partir	partir	NOUN	_	_	7	fixed	7:fixed	_
+8	partir	partir	VERB	vmn0000	VerbForm=Inf	7	fixed	7:fixed	_
 9	de	de	ADP	sps00	_	7	fixed	7:fixed	_
 10	1994	1994	NUM	dn0000	NumForm=Digit|NumType=Card	3	nmod	3:nmod	Entity=(NOCOREF:Spec.date-time-1-gstype:spec)CESSCASTP2000120211c10)
 11	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	14	expl:pass	14:expl:pass	_
@@ -447814,7 +447814,7 @@
 # text = A partir de hoy y hasta el domingo, la cita anual de Logroño acogerá también sesiones dedicadas a la fusión étnica y la música electrónica, además del Laboratorio del circo y un nutrido apartado cinematográfico.
 # orig_file_sentence 091#86
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	hoy	hoy	ADV	rg	_	15	advmod	15:advmod	ArgTem=argM:tmp
 5	y	y	CCONJ	cc	_	8	cc	8:cc	_
@@ -450243,7 +450243,7 @@
 4	cruzará	cruzar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 5	España	España	PROPN	np00000	_	4	obj	4:obj	ArgTem=arg1:pat|Entity=(CESSCASTP2001010310c2-place-1-gstype:spec)
 6	a	a	ADP	sps00	ExtPos=ADP	9	case	9:case	MWE=a_partir_de|MWEPOS=ADP
-7	partir	partir	NOUN	_	_	6	fixed	6:fixed	_
+7	partir	partir	VERB	vmn0000	VerbForm=Inf	6	fixed	6:fixed	_
 8	de	de	ADP	sps00	_	6	fixed	6:fixed	_
 9	hoy	hoy	ADV	rg	_	4	advmod	4:advmod	ArgTem=argM:tmp
 10	y	y	CCONJ	cc	_	11	cc	11:cc	_
@@ -452906,7 +452906,7 @@
 3	ofrecerá	ofrecer	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
 5	a	a	ADP	sps00	ExtPos=ADP	8	case	8:case	MWE=a_partir_de|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	Junio	Junio	NOUN	_	_	3	obl	3:obl	ArgTem=argM:tmp|Entity=(NOCOREF:Spec.date-time-1-gstype:spec)|SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
@@ -463403,7 +463403,7 @@
 12	y	y	CCONJ	cc	_	27	cc	27:cc	_
 13	que	que	SCONJ	cs	_	27	mark	27:mark	_
 14	a	a	ADP	sps00	ExtPos=ADP	18	case	18:case	MWE=a_partir_de|MWEPOS=ADP
-15	partir	partir	NOUN	_	_	14	fixed	14:fixed	_
+15	partir	partir	VERB	vmn0000	VerbForm=Inf	14	fixed	14:fixed	_
 16	de	de	ADP	sps00	_	14	fixed	14:fixed	_
 17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 18	frontera	frontera	NOUN	ncfs000	Gender=Fem|Number=Sing	27	obl	27:obl	ArgTem=argM:loc
@@ -464592,7 +464592,7 @@
 3	popular	popular	ADJ	aq0cs0	Number=Sing	2	amod	2:amod	Entity=NOCOREF:Gen)
 4	juzga	juzgar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	a	a	ADP	sps00	ExtPos=ADP	8	case	8:case	MWE=a_partir_de|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	hoy	hoy	ADV	rg	_	4	advmod	4:advmod	ArgTem=argM:tmp
 9	en	en	ADP	sps00	_	11	case	11:case	_
@@ -466085,7 +466085,7 @@
 36	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	37	det	37:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 37	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	34	obl	34:obl	ArgTem=argM:tmp|Entity=NOCOREF:Gen)
 38	a	a	ADP	sps00	ExtPos=ADP	41	case	41:case	MWE=a_partir_de|MWEPOS=ADP
-39	partir	partir	NOUN	_	_	38	fixed	38:fixed	_
+39	partir	partir	VERB	vmn0000	VerbForm=Inf	38	fixed	38:fixed	_
 40	de	de	ADP	sps00	_	38	fixed	38:fixed	_
 41	Vilaller	Vilaller	PROPN	np00000	_	34	obl	34:obl	ArgTem=argM:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec(NOCOREF:Spec.location-place-1-gstype:spec)
 42	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	43	punct	43:punct	Entity=(CESSCASTP2001050169c12-place-2-gstype:spec|SpaceAfter=No
@@ -470453,7 +470453,7 @@
 14	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 15	poder	poder	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	10:obl	ArgTem=argM:adv|Entity=NOCOREF:Gen)
 16	a	a	ADP	spcms	ExtPos=ADP	20	case	20:case	MWE=a_partir_del|MWEPOS=ADP
-17	partir	partir	NOUN	_	_	16	fixed	16:fixed	_
+17	partir	partir	VERB	vmn0000	VerbForm=Inf	16	fixed	16:fixed	_
 18-19	del	_	_	_	_	_	_	_	_
 18	de	de	ADP	sps00	_	16	fixed	16:fixed	_
 19	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
@@ -475142,7 +475142,7 @@
 28	carpintero	carpintero	PROPN	_	_	24	flat	24:flat	SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	Entity=CESSCASTP20010701193c27)
 30	a	a	ADP	sps00	ExtPos=ADP	34	case	34:case	MWE=a_partir_de|MWEPOS=ADP
-31	partir	partir	NOUN	_	_	30	fixed	30:fixed	_
+31	partir	partir	VERB	vmn0000	VerbForm=Inf	30	fixed	30:fixed	_
 32	de	de	ADP	sps00	_	30	fixed	30:fixed	_
 33	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	34:det	Entity=(CESSCASTP20010701193c36--2-gstype:gen,HomoDD
 34	novela	novela	NOUN	ncfs000	Gender=Fem|Number=Sing	22	nmod	22:nmod	_
@@ -483730,7 +483730,7 @@
 9	y	y	CCONJ	cc	_	25	cc	25:cc	SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 11	a	a	ADP	sps00	ExtPos=ADP	15	case	15:case	MWE=a_partir_de|MWEPOS=ADP
-12	partir	partir	NOUN	_	_	11	fixed	11:fixed	_
+12	partir	partir	VERB	vmn0000	VerbForm=Inf	11	fixed	11:fixed	_
 13	de	de	ADP	sps00	_	11	fixed	11:fixed	_
 14	esa	ese	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	15	det	15:det	Entity=(CESSCASTP2001080246c10-time-2-CorefType:ident,gstype:spec
 15	fecha	fecha	NOUN	ncfs000	Gender=Fem|Number=Sing	25	obl	25:obl	ArgTem=argM:tmp|Entity=CESSCASTP2001080246c10)|SpaceAfter=No
@@ -493452,7 +493452,7 @@
 37	funciones	función	NOUN	ncfp000	Gender=Fem|Number=Plur	43	nsubj	43:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 38	estarán	estar	AUX	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	43	cop	43:cop	_
 39	a	a	ADP	sps00	ExtPos=ADP	42	case	42:case	MWE=a_partir_de|MWEPOS=ADP
-40	partir	partir	NOUN	_	_	39	fixed	39:fixed	_
+40	partir	partir	VERB	vmn0000	VerbForm=Inf	39	fixed	39:fixed	_
 41	de	de	ADP	sps00	_	39	fixed	39:fixed	_
 42	ahora	ahora	ADV	rg	_	43	advmod	43:advmod	ArgTem=argM:tmp
 43	controladas	controlado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	26	acl:relcl	26:acl:relcl	ArgTem=arg2:atr
@@ -502557,7 +502557,7 @@
 # text = A partir de ahí, todo fue más fácil, porque fuimos diciendo a la gente que teníamos a Bowie a bordo.
 # orig_file_sentence 086#5
 1	A	a	ADP	sps00	ExtPos=ADP	4	case	4:case	MWE=A_partir_de|MWEPOS=ADP
-2	partir	partir	NOUN	_	_	1	fixed	1:fixed	_
+2	partir	partir	VERB	vmn0000	VerbForm=Inf	1	fixed	1:fixed	_
 3	de	de	ADP	sps00	_	1	fixed	1:fixed	_
 4	ahí	ahí	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
@@ -509710,7 +509710,7 @@
 3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	4:det	Entity=(CESSCASTP200203023c12-organization-2-CorefType:ident,gstype:spec
 4	SCT	SCT	PROPN	np00000	_	2	nsubj	2:nsubj	ArgTem=arg0:agt|Entity=CESSCASTP200203023c12)
 5	a	a	ADP	spcms	ExtPos=ADP	10	case	10:case	MWE=a_partir_del|MWEPOS=ADP
-6	partir	partir	NOUN	_	_	5	fixed	5:fixed	_
+6	partir	partir	VERB	vmn0000	VerbForm=Inf	5	fixed	5:fixed	_
 7-8	del	_	_	_	_	_	_	_	_
 7	de	de	ADP	sps00	_	5	fixed	5:fixed	_
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	_
