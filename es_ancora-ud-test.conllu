@@ -3951,9 +3951,9 @@
 24	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	25	expl	25:expl	ArgTem=arg3:ben
 25	resultará	resultar	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 26-27	del	_	_	_	_	_	_	_	MWE=del_todo|MWEPOS=ADV
-26	de	de	ADP	sps00	ExtPos=ADP	29	case	29:case	ArgTem=argM:adv|MWE=del_todo|MWEPOS=ADV
-27	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	fixed	26:fixed	_
-28	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	26	fixed	26:fixed	_
+26	de	de	ADP	sps00	_	28	case	28:case	ArgTem=argM:adv|MWE=del_todo|MWEPOS=ADV
+27	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	_
+28	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	29	obl	29:obl	_
 29	desconocido	desconocido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	25	obl:arg	25:obl:arg	ArgTem=arg2:atr|SpaceAfter=No
 30	.	.	PUNCT	fp	PunctType=Peri	25	punct	25:punct	_
 
@@ -55535,10 +55535,10 @@
 # sent_id = CESS-CAST-P-20010103-85-s15
 # text = En la práctica, los trabajadores llegaron escalonadamente y la operación se ralentizó.
 # orig_file_sentence 017#41
-1	En	en	ADP	sps00	ExtPos=ADV	7	advmod	7:advmod	ArgTem=argM:adv|MWE=En_la_práctica|MWEPOS=ADV
-2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	1	fixed	1:fixed	_
-3	práctica	práctica	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	En	en	ADP	sps00	_	3	case	3:case	ArgTem=argM:adv|MWE=En_la_práctica|MWEPOS=ADV
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	3:det	_
+3	práctica	práctica	NOUN	_	_	7	obl	7:obl	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	6:det	Entity=(CESSCASTP2001010385c6--2-CorefType:ident,gstype:gen
 6	trabajadores	trabajador	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg1:tem|Entity=CESSCASTP2001010385c6)
 7	llegaron	llegar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
