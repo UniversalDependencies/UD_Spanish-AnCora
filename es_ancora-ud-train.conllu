@@ -168068,9 +168068,9 @@
 # text = "Antes que nada necesito recuperarme al ciento por ciento físicamente para poder competir con jugadores que son más grandes y más fuertes", explicó Agassi.
 # orig_file_sentence 033#53
 1	"	"	PUNCT	fe	PunctType=Quot	5	punct	5:punct	SpaceAfter=No
-2	Antes	antes	ADV	rg	ExtPos=ADV	5	advmod	5:advmod	MWE=Antes_que_nada|MWEPOS=ADV
-3	que	que	SCONJ	cs	_	2	fixed	2:fixed	_
-4	nada	nada	NOUN	_	_	2	fixed	2:fixed	_
+2	Antes	antes	ADV	rg	_	5	advmod	5:advmod	MWE=Antes_que_nada|MWEPOS=ADV
+3	que	que	SCONJ	cs	_	4	case	4:case	_
+4	nada	nada	PRON	_	PronType=Neg	2	obl	2:obl	_
 4.1	_	_	PRON	p	_	_	_	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000101411084c1-person-1-CorefType:ident,gstype:spec)
 5	necesito	necesitar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	28	ccomp	28:ccomp	ArgTem=arg1:pat
 6-7	recuperarme	_	_	_	_	_	_	_	_
@@ -321247,10 +321247,10 @@
 10	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(CESSCASTP1998120197c1--2-gstype:gen
 11	fiesta	fiesta	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obl	5:obl	ArgTem=argM:adv
 12	que	que	PRON	pr0cn000	PronType=Rel	17	nsubj	17:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP1998120197c1--1-CorefType:ident,gstype:gen)|SpaceAfter=No
-13	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
-14	ante	ante	ADP	sps00	ExtPos=ADV	17	advmod	17:advmod	MWE=ante_todo|MWEPOS=ADV
-15	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	14	fixed	14:fixed	SpaceAfter=No
-16	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
+13	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
+14	ante	ante	ADP	sps00	_	15	case	15:case	MWE=ante_todo|MWEPOS=ADV
+15	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	17	obl	17:obl	SpaceAfter=No
+16	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 17	parecía	parecer	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	acl:relcl	11:acl:relcl	_
 18	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	19	det	19:det	Entity=(NOCOREF:Gen--2-gstype:gen
 19	captación	captación	NOUN	ncfs000	Gender=Fem|Number=Sing	17	xcomp	17:xcomp	ArgTem=arg2:atr
@@ -352767,9 +352767,9 @@
 # sent_id = CESS-CAST-P-19990602-18_b-s1
 # text = Ante todo, educación.
 # orig_file_sentence 100#61
-1	Ante	ante	ADP	sps00	ExtPos=ADV	4	advmod	4:advmod	MWE=Ante_todo|MWEPOS=ADV
-2	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	Ante	ante	ADP	sps00	_	2	case	2:case	MWE=Ante_todo|MWEPOS=ADV
+2	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	4	obl	4:obl	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	educación	educación	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
 5	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
 
