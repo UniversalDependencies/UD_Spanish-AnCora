@@ -2529,10 +2529,10 @@
 5	González	González	PROPN	_	_	4	flat	4:flat	_
 6	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	14	punct	14:punct	SpaceAfter=No
 7	que	que	PRON	pr0cn000	PronType=Rel	14	nsubj	14:nsubj	ArgTem=arg0:agt
-8	a	a	ADP	sps00	ExtPos=ADV	14	advmod	14:advmod	ArgTem=argM:adv|MWE=a_lo_que_parece|MWEPOS=ADV
-9	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	8	fixed	8:fixed	_
-10	que	que	SCONJ	cs	_	8	fixed	8:fixed	_
-11	parece	parece	NOUN	_	_	8	fixed	8:fixed	_
+8	a	a	ADP	sps00	_	9	case	9:case	ArgTem=argM:adv|MWE=a_lo_que_parece|MWEPOS=ADV
+9	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	14	obl	14:obl	_
+10	que	que	SCONJ	cs	_	11	mark	11:mark	_
+11	parece	parecer	VERB	_	_	9	acl:relcl	9:acl:relcl	_
 12	no	no	ADV	rn	Polarity=Neg	14	advmod	14:advmod	_
 13	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	14:aux	_
 14	perdido	perder	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	acl:relcl	4:acl:relcl	_

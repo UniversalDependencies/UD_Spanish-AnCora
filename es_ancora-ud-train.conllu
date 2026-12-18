@@ -22679,14 +22679,14 @@
 35	semana	semana	NOUN	ncfs000	Gender=Fem|Number=Sing	33	nmod	33:nmod	_
 36	que	que	SCONJ	cs	_	37	mark	37:mark	_
 37	dimitirá	dimitir	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	30	ccomp	30:ccomp	ArgTem=arg1:pat
-38	a	a	ADP	sps00	ExtPos=ADV	42	advmod	42:advmod	MWE=a_más_tardar|MWEPOS=ADV
-39	más	más	ADV	_	Degree=Cmp	38	fixed	38:fixed	_
-40	tardar	tardar	NOUN	_	_	38	fixed	38:fixed	_
-41	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	42	det	42:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
-42	próximo	próximo	ADJ	_	_	37	obl	37:obl	ArgTem=argM:tmp|MWE=próximo_10_de_julio|MWEPOS=NOUN
-43	10	10	NUM	dn0000	NumForm=Digit|NumType=Card	42	compound	42:compound	_
+38	a	a	ADP	sps00	_	40	mark	40:mark	MWE=a_más_tardar|MWEPOS=ADV
+39	más	más	ADV	rg	Degree=Cmp	40	advmod	40:advmod	_
+40	tardar	tardar	VERB	vmn0000	VerbForm=Inf	43	advcl	43:advcl	_
+41	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	43:det	Entity=(NOCOREF:Spec.date-time-2-gstype:spec
+42	próximo	próximo	ADJ	aq0ms0	Gender=Masc|Number=Sing	43	amod	43:amod	ArgTem=argM:tmp|MWE=próximo_10_de_julio|MWEPOS=NOUN
+43	10	10	NUM	dn0000	NumForm=Digit|NumType=Card	37	obl	37:obl	_
 44	de	de	ADP	sps00	_	45	case	45:case	_
-45	julio	julio	NOUN	_	_	42	compound	42:compound	Entity=NOCOREF:Spec.date)|SpaceAfter=No
+45	julio	julio	NOUN	ncms000	Gender=Masc|Number=Sing	43	nmod	43:nmod	Entity=NOCOREF:Spec.date)|SpaceAfter=No
 46	.	.	PUNCT	fp	PunctType=Peri	14	punct	14:punct	_
 
 # global.Entity = eid-etype-head-other
@@ -172595,14 +172595,14 @@
 18	que	que	SCONJ	cs	_	38	mark	38:mark	_
 19	mañana	mañana	ADV	rg	_	38	advmod	38:advmod	_
 20	o	o	CCONJ	cc	_	28	cc	28:cc	SpaceAfter=No
-21	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
-22	a	a	ADP	sps00	ExtPos=ADV	28	advmod	28:advmod	MWE=a_más_tardar|MWEPOS=ADV
-23	más	más	ADV	_	Degree=Cmp	22	fixed	22:fixed	_
-24	tardar	tardar	NOUN	_	_	22	fixed	22:fixed	SpaceAfter=No
-25	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
+21	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
+22	a	a	ADP	sps00	_	24	mark	24:mark	MWE=a_más_tardar|MWEPOS=ADV
+23	más	más	ADV	rg	Degree=Cmp	24	advmod	24:advmod	_
+24	tardar	tardar	VERB	vmn0000	VerbForm=Inf	28	advcl	28:advcl	SpaceAfter=No
+25	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
 26	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Spec.date-time-3-gstype:spec
 27	próximo	próximo	ADJ	aq0ms0	Gender=Masc|Number=Sing	28	amod	28:amod	_
-28	lunes	lunes	NOUN	_	_	19	conj	19:conj	ArgTem=argM:tmp|Entity=NOCOREF:Spec.date)|SpaceAfter=No
+28	lunes	lunes	NOUN	ncms000	Gender=Masc|Number=Sing	19	conj	19:conj	ArgTem=argM:tmp|Entity=NOCOREF:Spec.date)|SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	19	punct	19:punct	_
 30	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 31	Servicio	Servicio	PROPN	np0000o	_	38	nsubj	38:nsubj	ArgTem=arg0:agt|MWE=Servicio_de_Defensa_de_la_Competencia|MWEPOS=PROPN
