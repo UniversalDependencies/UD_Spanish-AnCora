@@ -3911,8 +3911,8 @@
 # sent_id = 3LB-CAST-d2-12-s9
 # text = Pero sin hacer peligrar la integridad física de los ciclistas ni interferirse en guerras ajenas que nada pueden solucionar.
 # orig_file_sentence 002#12
-1	Pero	pero	CCONJ	cc	ExtPos=SCONJ	3	mark	3:mark	_
-2	sin	sin	ADP	sps00	_	1	fixed	1:fixed	_
+1	Pero	pero	CCONJ	cc	_	3	cc	3:cc	_
+2	sin	sin	ADP	sps00	_	3	mark	3:mark	_
 3	hacer	hacer	VERB	vmn0000	VerbForm=Inf	0	root	0:root	_
 4	peligrar	peligrar	VERB	vmn0000	VerbForm=Inf	3	xcomp	3:xcomp	_
 5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	_
