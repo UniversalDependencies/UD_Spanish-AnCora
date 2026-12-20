@@ -41052,10 +41052,10 @@
 10	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 11	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	12:det	Entity=(CESSCASTP19991001130c10--2-CorefType:pred.indefinit,gstype:gen
 12	encuentro	encuentro	NOUN	ncms000	Gender=Masc|Number=Sing	4	conj	4:conj	_
-13	a	a	ADP	sps00	ExtPos=ADV	12	advmod	12:advmod	MWE=a_vida_o_muerte|MWEPOS=ADV
-14	vida	vida	NOUN	_	_	13	fixed	13:fixed	_
-15	o	o	CCONJ	_	_	13	fixed	13:fixed	_
-16	muerte	muerte	NOUN	_	_	13	fixed	13:fixed	Entity=CESSCASTP19991001130c10)|SpaceAfter=No
+13	a	a	ADP	sps00	_	14	case	14:case	MWE=a_vida_o_muerte|MWEPOS=ADV
+14	vida	vida	NOUN	ncfs000	Gender=Fem|Number=Sing	12	nmod	12:nmod	_
+15	o	o	CCONJ	cc	_	16	cc	16:cc	_
+16	muerte	muerte	NOUN	ncfs000	Gender=Fem|Number=Sing	14	conj	14:conj	Entity=CESSCASTP19991001130c10)|SpaceAfter=No
 17	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	Entity=CESSCASTP19991001130c20)
 
 # sent_id = CESS-CAST-P-19991001-130-s21B

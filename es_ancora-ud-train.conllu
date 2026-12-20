@@ -429533,8 +429533,8 @@
 1	Un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen
 2	comunicado	comunicado	NOUN	ncms000	Gender=Masc|Number=Sing	6	nsubj	6:nsubj	ArgTem=arg0:agt
 3	emitido	emitido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	2	amod	2:amod	_
-4	ayer	ayer	NOUN	rg	ExtPos=ADV	3	advmod	3:advmod	ArgTem=argM:tmp|MWE=ayer_noche|MWEPOS=ADV
-5	noche	noche	NOUN	_	_	4	fixed	4:fixed	Entity=NOCOREF:Gen)
+4	ayer	ayer	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	3:obl	ArgTem=argM:tmp|MWE=ayer_noche|MWEPOS=ADV
+5	noche	noche	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	3:obl	Entity=NOCOREF:Gen)
 6	afirmaba	afirmar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 7	que	que	SCONJ	cs	_	22	mark	22:mark	_
 8	"	"	PUNCT	fe	PunctType=Quot	22	punct	22:punct	SpaceAfter=No
@@ -519766,11 +519766,11 @@
 3	mercado	mercado	NOUN	ncms000	Gender=Masc|Number=Sing	12	nsubj	12:nsubj	ArgTem=arg1:tem
 4	de	de	ADP	sps00	_	5	case	5:case	_
 5	Santa	santo	ADJ	aq0fs0	Gender=Fem|Number=Sing	3	nmod	3:nmod	Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Santa_Caterina|MWEPOS=PROPN
-6	Caterina	Caterina	PROPN	_	_	5	flat	5:flat	Entity=NOCOREF:Spec.person)|SpaceAfter=No
+6	Caterina	Caterina	PROPN	np00000	_	5	flat	5:flat	Entity=NOCOREF:Spec.person)|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 8	en	en	ADP	sps00	_	9	case	9:case	_
 9	Ciutat	Ciutat	PROPN	np00000	_	3	nmod	3:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Ciutat_Vella|MWEPOS=PROPN
-10	Vella	Vella	PROPN	_	_	9	flat	9:flat	Entity=NOCOREF:Spec.location)|SpaceAfter=No
+10	Vella	Vella	PROPN	np00000	_	9	flat	9:flat	Entity=NOCOREF:Spec.location)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	Entity=CESSCASTP20020502104c2)
 12	tendrá	tener	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	0:root	_
 13	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(CESSCASTP20020502104c1--3-gstype:gen
@@ -519787,10 +519787,10 @@
 24	que	que	PRON	pr0cn000	PronType=Rel	26	nsubj	26:nsubj	ArgTem=arg1:pat|Entity=(CESSCASTP20020502104c1--1-CorefType:ident,gstype:gen)
 25	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	26	expl:pass	26:expl:pass	_
 26	verá	ver	VERB	vmif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	15	acl:relcl	15:acl:relcl	_
-27	a	a	ADP	sps00	ExtPos=ADV	26	advmod	26:advmod	ArgTem=argM:adv|MWE=a_vista_de_pájaro|MWEPOS=ADV
-28	vista	vista	NOUN	_	_	27	fixed	27:fixed	_
-29	de	de	ADP	sps00	_	27	fixed	27:fixed	_
-30	pájaro	pájaro	NOUN	_	_	27	fixed	27:fixed	Entity=CESSCASTP20020502104c1)|SpaceAfter=No
+27	a	a	ADP	sps00	_	28	case	28:case	ArgTem=argM:adv|MWE=a_vista_de_pájaro|MWEPOS=ADV
+28	vista	vista	NOUN	ncfs000	Gender=Fem|Number=Sing	26	obl	26:obl	_
+29	de	de	ADP	sps00	_	30	case	30:case	_
+30	pájaro	pájaro	NOUN	ncms000	Gender=Masc|Number=Sing	28	nmod	28:nmod	Entity=CESSCASTP20020502104c1)|SpaceAfter=No
 31	.	.	PUNCT	fp	PunctType=Peri	12	punct	12:punct	_
 
 # sent_id = CESS-CAST-P-20020502-104-s2
