@@ -51613,9 +51613,9 @@
 12-13	al	_	_	_	_	_	_	_	MWE=al_cien_por_cien|MWEPOS=ADV
 12	a	a	ADP	sps00	_	14	case	14:case	ArgTem=argM:mnr|MWE=al_cien_por_cien|MWEPOS=ADV
 13	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	14:det	_
-14	cien	cien	NUM	_	NumForm=Word|NumType=Card	11	obl	11:obl	_
+14	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	11	obl	11:obl	_
 15	por	por	ADP	sps00	_	16	case	16:case	_
-16	cien	cien	NUM	_	NumForm=Word|NumType=Card	14	nmod	14:nmod	SpaceAfter=No
+16	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	14	nmod	14:nmod	SpaceAfter=No
 17	.	.	PUNCT	fp	PunctType=Peri	11	punct	11:punct	_
 
 # sent_id = 3LB-CAST-d2-8-s10
@@ -117978,7 +117978,7 @@
 22	y	y	CCONJ	cc	_	25	cc	25:cc	_
 23	sobre	sobre	ADP	sps00	_	25	case	25:case	_
 24	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	25:det	Entity=(CESSCASTA2000022117317c29-number-2-gstype:spec
-25	cien	cien	NUM	zp	NumForm=Word|NumType=Card	13	conj	13:conj	MWE=cien_por_ciento|MWEPOS=NUM
+25	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	13	conj	13:conj	MWE=cien_por_ciento|MWEPOS=NUM
 26	por	por	ADP	sps00	_	27	case	27:case	_
 27	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	25	nmod	25:nmod	_
 28	de	de	ADP	sps00	_	30	case	30:case	_
@@ -159767,7 +159767,7 @@
 4-5	al	_	_	_	_	_	_	_	MWE=al_cien_por_ciento|MWEPOS=ADV
 4	a	a	ADP	sps00	_	6	case	6:case	ArgTem=arg2:atr|MWE=al_cien_por_ciento|MWEPOS=ADV
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	_
-6	cien	cien	NUM	_	NumForm=Word|NumType=Card	21	ccomp	21:ccomp	_
+6	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	21	ccomp	21:ccomp	_
 7	por	por	ADP	sps00	_	8	case	8:case	_
 8	ciento	ciento	NUM	_	NumForm=Word|NumType=Card	6	nmod	6:nmod	_
 9	y	y	CCONJ	cc	_	18	cc	18:cc	_
@@ -162707,7 +162707,7 @@
 23	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	24:det	Entity=(NOCOREF:Gen--2-gstype:gen
 24	base	base	NOUN	nccs000	Number=Sing	22	obj	22:obj	ArgTem=arg2:atr
 25	de	de	ADP	sps00	_	27	case	27:case	_
-26	cien	cien	NUM	_	NumForm=Word|NumType=Card	27	nummod	27:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec(NOCOREF:Spec.number-number-2-gstype:spec
+26	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	27	nummod	27:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec(NOCOREF:Spec.number-number-2-gstype:spec
 27	dólares	dólar	NOUN	zm	Gender=Masc|Number=Plur	24	nmod	24:nmod	Currency=Yes|Entity=NOCOREF:Spec.number)
 28	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	29	punct	29:punct	SpaceAfter=No
 29	equivalente	equivalente	NOUN	ncms000	Gender=Masc|Number=Sing	27	appos	27:appos	_
@@ -165462,9 +165462,9 @@
 15	ya	ya	ADV	cs	ExtPos=SCONJ	25	mark	25:mark	MWE=ya_que|MWEPOS=SCONJ
 16	que	que	SCONJ	cs	_	15	fixed	15:fixed	_
 17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-18	cien	cien	NUM	zp	NumForm=Word|NumType=Card	25	nsubj	25:nsubj	ArgTem=arg0:agt|MWE=cien_por_cien|MWEPOS=NUM
+18	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	25	nsubj	25:nsubj	ArgTem=arg0:agt|MWE=cien_por_cien|MWEPOS=NUM
 19	por	por	ADP	sps00	_	18	compound	18:compound	_
-20	cien	cien	NUM	_	NumForm=Word|NumType=Card	18	compound	18:compound	_
+20	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	18	compound	18:compound	_
 21	de	de	ADP	sps00	_	23	case	23:case	_
 22	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	23:det	Entity=(CESSCASTA200010031506c20--2-CorefType:ident,gstype:gen,HomoDD
 23	transportistas	transportista	NOUN	nccp000	Number=Plur	18	nmod	18:nmod	Entity=CESSCASTA200010031506c20)NOCOREF:Spec.number)
@@ -166077,9 +166077,9 @@
 34-35	al	_	_	_	_	_	_	_	_
 34	a	a	ADP	spcms	_	36	case	36:case	_
 35	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	36:det	_
-36	cien	cien	NUM	zp	NumForm=Word|NumType=Card	31	obl	31:obl	ArgTem=argM:adv|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+36	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	31	obl	31:obl	ArgTem=argM:adv|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 37	por	por	ADP	sps00	_	36	compound	36:compound	_
-38	cien	cien	NUM	_	NumForm=Word|NumType=Card	36	compound	36:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
+38	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	36	compound	36:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 39	"	"	PUNCT	fe	PunctType=Quot	31	punct	31:punct	SpaceAfter=No
 40	.	.	PUNCT	fp	PunctType=Peri	25	punct	25:punct	_
 
@@ -175220,7 +175220,7 @@
 3	de	de	ADP	sps00	_	8	case	8:case	_
 4	más	más	ADV	rg	Degree=Cmp	8	advmod	8:advmod	Entity=(NOCOREF:Gen--5-gstype:gen
 5	de	de	ADP	sps00	_	4	case	4:case	_
-6	cien	cien	NUM	_	NumForm=Word|NumType=Card	4	nummod	4:nummod	MWE=cien_mil|MWEPOS=NUM
+6	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	4	nummod	4:nummod	MWE=cien_mil|MWEPOS=NUM
 7	mil	mil	NUM	_	NumForm=Word|NumType=Card	6	compound	6:compound	_
 8	espectadores	espectador	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	2:nmod	Entity=NOCOREF:Gen)
 9	en	en	ADP	sps00	_	11	case	11:case	_
@@ -205008,9 +205008,9 @@
 21-22	al	_	_	_	_	_	_	_	_
 21	a	a	ADP	spcms	_	20	case	20:case	_
 22	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	20:det	_
-23	cien	cien	NUM	zp	NumForm=Word|NumType=Card	20	nummod	20:nummod	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+23	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	20	nummod	20:nummod	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 24	por	por	ADP	sps00	_	23	compound	23:compound	_
-25	cien	cien	NUM	_	NumForm=Word|NumType=Card	23	compound	23:compound	Entity=NOCOREF:Spec.number)
+25	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	23	compound	23:compound	Entity=NOCOREF:Spec.number)
 26	"	"	PUNCT	fe	PunctType=Quot	4	punct	4:punct	SpaceAfter=No
 27	,	,	PUNCT	fc	PunctType=Comm	4	punct	4:punct	_
 28	manifestó	manifestar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -239698,7 +239698,7 @@
 36	Gil	Gil	PROPN	_	_	35	flat	35:flat	SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	35	punct	35:punct	Entity=CESSCASTAA200005042735c2)CESSCASTAA200005042735c2)NOCOREF:Gen)
 38	a	a	ADP	sps00	_	40	case	40:case	_
-39	cien	cien	NUM	_	NumForm=Word|NumType=Card	40	nummod	40:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
+39	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	40	nummod	40:nummod	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
 40	millones	millón	NOUN	ncmp000	Gender=Masc|Number=Plur	19	obl	19:obl	ArgTem=arg4:efi
 41	de	de	ADP	sps00	_	42	case	42:case	_
 42	pesetas	peseta	NOUN	zm	Gender=Fem|Number=Plur	40	nmod	40:nmod	Currency=Yes|Entity=(NOCOREF:Spec.number-number-1-gstype:spec)NOCOREF:Spec.number)
@@ -281804,9 +281804,9 @@
 32-33	al	_	_	_	_	_	_	_	_
 32	a	a	ADP	spcms	_	34	case	34:case	_
 33	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	34:det	_
-34	cien	cien	NUM	zp	NumForm=Word|NumType=Card	31	obl	31:obl	ArgTem=argM:adv|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+34	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	31	obl	31:obl	ArgTem=argM:adv|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 35	por	por	ADP	sps00	_	34	compound	34:compound	_
-36	cien	cien	NUM	_	NumForm=Word|NumType=Card	34	compound	34:compound	Entity=NOCOREF:Spec.number)
+36	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	34	compound	34:compound	Entity=NOCOREF:Spec.number)
 37	con	con	ADP	sps00	_	39	case	39:case	_
 38	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	39:det	Entity=(CESSCASTAA2000092723101c6-organization-2-gstype:spec
 39	grupo	grupo	NOUN	ncms000	Gender=Masc|Number=Sing	31	obl	31:obl	ArgTem=argM:adv|Entity=CESSCASTAA2000092723101c6)|SpaceAfter=No
@@ -291310,9 +291310,9 @@
 19-20	al	_	_	_	_	_	_	_	_
 19	a	a	ADP	spcms	_	21	case	21:case	_
 20	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	_
-21	cien	cien	NUM	zp	NumForm=Word|NumType=Card	16	obl	16:obl	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+21	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	16	obl	16:obl	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 22	por	por	ADP	sps00	_	21	compound	21:compound	_
-23	cien	cien	NUM	_	NumForm=Word|NumType=Card	21	compound	21:compound	Entity=NOCOREF:Spec.number)
+23	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	21	compound	21:compound	Entity=NOCOREF:Spec.number)
 24	"	"	PUNCT	fe	PunctType=Quot	2	punct	2:punct	SpaceAfter=No
 25	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 26	siguió	seguir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -316950,9 +316950,9 @@
 2	adquiere	adquirir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 3	así	así	ADV	rg	_	2	advmod	2:advmod	ArgTem=argM:mnr
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Spec.number-number-2-gstype:spec
-5	cien	cien	NUM	zp	NumForm=Word|NumType=Card	2	obj	2:obj	ArgTem=arg1:pat|MWE=cien_por_cien|MWEPOS=NUM
+5	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	2	obj	2:obj	ArgTem=arg1:pat|MWE=cien_por_cien|MWEPOS=NUM
 6	por	por	ADP	sps00	_	5	compound	5:compound	_
-7	cien	cien	NUM	_	NumForm=Word|NumType=Card	5	compound	5:compound	_
+7	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	5	compound	5:compound	_
 8-9	del	_	_	_	_	_	_	_	_
 8	de	de	ADP	spcms	_	10	case	10:case	_
 9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	10:det	_
@@ -376434,7 +376434,7 @@
 13	última	último	ADJ	ao0fs0	Gender=Fem|Number=Sing|NumType=Ord	14	amod	14:amod	_
 14	función	función	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obj	8:obj	ArgTem=arg1:pat
 15	de	de	ADP	sps00	_	16	case	16:case	_
-16	Cien	Cien	NUM	np00000	NumForm=Word|NumType=Card	14	nmod	14:nmod	ArgTem=arg1:tem|Entity=(CESSCASTP1999110297c12-other-1-gstype:spec|MWE=Cien_para_el_2000|MWEPOS=PROPN
+16	Cien	Cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	14	nmod	14:nmod	ArgTem=arg1:tem|Entity=(CESSCASTP1999110297c12-other-1-gstype:spec|MWE=Cien_para_el_2000|MWEPOS=PROPN
 17	para	para	ADP	sps00	_	19	case	19:case	_
 18	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	19:det	_
 19	2000	2000	NUM	dn0000	NumForm=Digit|NumType=Card	16	compound	16:compound	SpaceAfter=No
@@ -458105,9 +458105,9 @@
 6-7	al	_	_	_	_	_	_	_	_
 6	a	a	ADP	spcms	_	8	case	8:case	_
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	_
-8	cien	cien	NUM	zp	NumForm=Word|NumType=Card	4	obl:arg	4:obl:arg	ArgTem=arg2:atr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+8	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	4	obl:arg	4:obl:arg	ArgTem=arg2:atr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 9	por	por	ADP	sps00	_	8	compound	8:compound	_
-10	cien	cien	NUM	_	NumForm=Word|NumType=Card	8	compound	8:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
+10	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	8	compound	8:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 11	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
 12	porque	porque	SCONJ	cs	_	22	mark	22:mark	_
 13	si	si	SCONJ	cs	_	17	mark	17:mark	Entity=(CESSCASTP20010302136c4--6
@@ -496342,9 +496342,9 @@
 18	con	con	ADP	sps00	_	20	case	20:case	_
 19	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	20:det	Entity=(NOCOREF:Gen--2-gstype:gen
 20	terminología	terminología	NOUN	ncfs000	Gender=Fem|Number=Sing	16	obl:arg	16:obl:arg	ArgTem=arg2:cot
-21	cien	cien	NUM	rg	NumForm=Word|NumType=Card	24	nmod	24:nmod	MWE=cien_por_cien|MWEPOS=ADV
+21	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	24	nmod	24:nmod	MWE=cien_por_cien|MWEPOS=ADV
 22	por	por	ADP	sps00	_	21	fixed	21:fixed	_
-23	cien	cien	NUM	_	NumForm=Word|NumType=Card	21	compound	21:compound	_
+23	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	21	compound	21:compound	_
 24	inglesa	inglesa	NOUN	ncfs000	Gender=Fem|Number=Sing	20	nmod	20:nmod	Entity=NOCOREF:Gen)CESSCASTP2001110283c9)|SpaceAfter=No
 25	:	:	PUNCT	fd	PunctType=Colo	37	punct	37:punct	_
 26	tee	tee	NOUN	nc00000	_	37	nsubj	37:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP2001110283c8--1|SpaceAfter=No
