@@ -48967,7 +48967,7 @@
 # sent_id = CESS-CAST-P-20000201-23_a-s1
 # text = Cien años de Seguro.
 # orig_file_sentence 013#62
-1	Cien	cien	NUM	_	NumForm=Word|NumType=Card	2	nummod	2:nummod	Entity=(NOCOREF:Gen--2-gstype:gen,Title
+1	Cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	2	nummod	2:nummod	Entity=(NOCOREF:Gen--2-gstype:gen,Title
 2	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	0	root	0:root	_
 3	de	de	ADP	sps00	_	4	case	4:case	_
 4	Seguro	Seguro	PROPN	np00000	_	2	nmod	2:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec,Title)NOCOREF:Gen)|SpaceAfter=No
@@ -57430,9 +57430,9 @@
 41-42	al	_	_	_	_	_	_	_	_
 41	a	a	ADP	spcms	_	43	case	43:case	_
 42	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	43:det	_
-43	cien	cien	NUM	zp	NumForm=Word|NumType=Card	40	obl	40:obl	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
+43	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	40	obl	40:obl	ArgTem=argM:mnr|Entity=(NOCOREF:Spec.number-number-1-gstype:spec|MWE=cien_por_cien|MWEPOS=NUM
 44	por	por	ADP	sps00	_	43	compound	43:compound	_
-45	cien	cien	NUM	_	NumForm=Word|NumType=Card	43	compound	43:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
+45	cien	cien	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	43	compound	43:compound	Entity=NOCOREF:Spec.number)|SpaceAfter=No
 46	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
 46.1	_	_	PRON	p	_	_	_	48:nsubj	ArgTem=arg1:pat|Entity=(CESSCASTP200104018c7--1-CorefType:ident,gstype:gen)
 47	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	48	expl:pass	48:expl:pass	_
