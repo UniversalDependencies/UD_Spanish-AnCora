@@ -464914,11 +464914,11 @@
 38	cambia	cambiar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 39	de	de	ADP	sps00	_	40	case	40:case	_
 40	técnico	técnico	NOUN	ncms000	Gender=Masc|Number=Sing	38	obl:arg	38:obl:arg	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)
-41	camino	camino	NOUN	sps00	ExtPos=ADP	45	case	45:case	MWE=camino_de|MWEPOS=ADP
-42	de	de	ADP	sps00	_	41	fixed	41:fixed	_
+41	camino	camino	NOUN	ncms000	Gender=Masc|Number=Sing	38	obl	38:obl	MWE=camino_de|MWEPOS=ADP
+42	de	de	ADP	sps00	_	45	case	45:case	_
 43	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	45	det	45:det	Entity=(NOCOREF:Gen--3-gstype:gen(CESSCASTP20010501131c11-organization-1-CorefType:ident,gstype:spec)
 44	segundo	segundo	ADJ	ao0ms0	Gender=Masc|Number=Sing|NumType=Ord	45	amod	45:amod	_
-45	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	38	obl	38:obl	ArgTem=argM:tmp
+45	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	41	nmod	41:nmod	ArgTem=argM:tmp
 46	en	en	ADP	sps00	_	48	case	48:case	_
 47	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	48:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 48	infierno	infierno	NOUN	ncms000	Gender=Masc|Number=Sing	45	nmod	45:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
