@@ -28328,10 +28328,10 @@
 # text = EL ATHLETIC SIGUE CUESTA ABAJO
 # orig_file_sentence 006#80
 1	EL	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(CESSCASTAA2000032621333_hc38-organization-2-gstype:spec,Title
-2	ATHLETIC	Athletic	PROPN	np00000	_	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=CESSCASTAA2000032621333_hc38)
+2	ATHLETIC	Athletic	PROPN	np00000	Gender=Masc|Number=Sing	3	nsubj	3:nsubj	ArgTem=arg1:tem|Entity=CESSCASTAA2000032621333_hc38)
 3	SIGUE	seguir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-4	CUESTA	cuesta	NOUN	rg	ExtPos=ADV	3	advmod	3:advmod	ArgTem=argM:mnr|MWE=CUESTA_ABAJO|MWEPOS=ADV
-5	ABAJO	abajo	NOUN	_	_	4	fixed	4:fixed	_
+4	CUESTA	cuesta	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	3:obl	ArgTem=argM:mnr|MWE=CUESTA_ABAJO|MWEPOS=ADV
+5	ABAJO	abajo	ADV	rg	_	4	advmod	4:advmod	_
 
 # sent_id = CESS-CAST-AA-20000326-21333_h-s2
 # text = El Athletic de Bilbao cedió un empate en San Mamés ante el colista Sevilla (1-1) y ya encadena siete jornadas sin vencer, en las que sólo ha sumado tres puntos de 21 posibles.

@@ -20673,13 +20673,13 @@
 15	continúa	continuar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	4:conj	_
 16	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	17	det	17:det	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA200002065003c6-organization-1-CorefType:ident,gstype:spec)
 17	marcha	marcha	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obj	15:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
-18	cuesta	cuesta	NOUN	rg	ExtPos=ADV	15	advmod	15:advmod	ArgTem=argM:adv|MWE=cuesta_abajo|MWEPOS=ADV
-19	abajo	abajo	NOUN	_	_	18	fixed	18:fixed	_
+18	cuesta	cuesta	NOUN	ncfs000	Gender=Fem|Number=Sing	15	obl	15:obl	ArgTem=argM:adv|MWE=cuesta_abajo|MWEPOS=ADV
+19	abajo	abajo	ADV	rg	_	18	advmod	18:advmod	_
 20	y	y	CCONJ	cc	_	33	cc	33:cc	SpaceAfter=No
 21	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
-22	tras	tras	ADP	sps00	_	24	case	24:case	_
+22	tras	tras	ADP	sps00	_	23	case	23:case	_
 23	caer	caer	VERB	vmn0000	VerbForm=Inf	33	advcl	33:advcl	ArgTem=argM:tmp
-24	derrotado	derrotado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	23	xcomp	23:xcomp	ArgTem=argM:atr
+24	derrotado	derrotado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	23	advcl	23:advcl	ArgTem=argM:atr
 25	ante	ante	ADP	sps00	_	27	case	27:case	_
 26	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	27:det	Entity=(CESSCASTAA200002065003c24-organization-2-gstype:spec
 27	Rayo	Rayo	PROPN	np00000	_	23	obl	23:obl	ArgTem=argM:adv|MWE=Rayo_Vallecano|MWEPOS=PROPN
