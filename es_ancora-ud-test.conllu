@@ -34192,11 +34192,11 @@
 22	que	que	SCONJ	cs	_	24	mark	24:mark	_
 23	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	24	det	24:det	Entity=(NOCOREF:Gen--2-gstype:gen
 24	ejercicio	ejercicio	NOUN	ncms000	Gender=Masc|Number=Sing	18	obl	18:obl	Entity=NOCOREF:Gen)CESSCASTAA2000092824050c11)NOCOREF:Spec.number)CESSCASTAA2000092824050c11)|SpaceAfter=No
-25	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
-26	gracias	gracias	NOUN	sps00	ExtPos=ADP	29	case	29:case	MWE=gracias_a|MWEPOS=ADP
-27	a	a	ADP	sps00	_	26	fixed	26:fixed	_
+25	,	,	PUNCT	fc	PunctType=Comm	26	punct	26:punct	_
+26	gracias	gracias	NOUN	sps00	_	4	obl	4:obl	MWE=gracias_a|MWEPOS=ADP
+27	a	a	ADP	sps00	_	29	case	29:case	_
 28	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	29:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-29	política	política	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	4:obl	ArgTem=argM:cau
+29	política	política	NOUN	ncfs000	Gender=Fem|Number=Sing	26	nmod	26:nmod	ArgTem=argM:cau
 30	de	de	ADP	sps00	_	31	case	31:case	_
 31	alargamiento	alargamiento	NOUN	ncms000	Gender=Masc|Number=Sing	29	nmod	29:nmod	_
 32	de	de	ADP	sps00	_	34	case	34:case	_
@@ -39478,10 +39478,10 @@
 22	y	y	CCONJ	cc	_	24	cc	24:cc	_
 23	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	24:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 24	cultura	cultura	NOUN	ncfs000	Gender=Fem|Number=Sing	11	conj	11:conj	Entity=NOCOREF:Gen)CESSCASTP1998120275c2)NOCOREF:Gen)NOCOREF:Gen)
-25	gracias	gracias	NOUN	sps00	ExtPos=ADP	28	case	28:case	MWE=gracias_a|MWEPOS=ADP
-26	a	a	ADP	sps00	_	25	fixed	25:fixed	_
+25	gracias	gracias	NOUN	sps00	_	3	obl	3:obl	MWE=gracias_a|MWEPOS=ADP
+26	a	a	ADP	sps00	_	28	case	28:case	_
 27	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-28	creación	creación	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	3:obl	ArgTem=argM:cau
+28	creación	creación	NOUN	ncfs000	Gender=Fem|Number=Sing	25	nmod	25:nmod	ArgTem=argM:cau
 29	de	de	ADP	sps00	_	30	case	30:case	_
 30	consorcios	consorcio	NOUN	ncmp000	Gender=Masc|Number=Plur	28	nmod	28:nmod	ArgTem=arg1:pat|Entity=(CESSCASTP1998120275c1--1-gstype:gen
 31	en	en	ADP	sps00	_	33	case	33:case	_
@@ -58511,11 +58511,11 @@
 # sent_id = CESS-CAST-P-20010701-4-s4
 # text = Gracias a que poseía el 28,6% de las acciones, De Mol ganó 261.000 millones, pero aun así sigue trabajando como director creativo en la firma.
 # orig_file_sentence 015#87
-1	Gracias	gracias	NOUN	sps00	ExtPos=SCONJ	4	mark	4:mark	MWE=Gracias_a|MWEPOS=ADP
-2	a	a	ADP	sps00	_	1	fixed	1:fixed	_
+1	Gracias	gracias	NOUN	sps00	_	14	obl	14:obl	MWE=Gracias_a|MWEPOS=ADP
+2	a	a	ADP	sps00	_	4	case	4:case	_
 3	que	que	SCONJ	cs	_	4	mark	4:mark	_
 3.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP200107014c3-person-1-CorefType:ident,gstype:spec)
-4	poseía	poseer	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	advcl	14:advcl	ArgTem=argM:cau
+4	poseía	poseer	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	acl	1:acl	ArgTem=argM:cau
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	Entity=(NOCOREF:Spec.number-number-3-gstype:spec
 6	28,6	28,6	NUM	dn0000	NumForm=Digit|NumType=Card	7	nummod	7:nummod	ArgTem=arg2:atr|SpaceAfter=No
 7	%	%	SYM	zp	_	4	obj	4:obj	_
