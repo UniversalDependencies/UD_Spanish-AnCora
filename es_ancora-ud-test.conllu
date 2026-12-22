@@ -9414,12 +9414,12 @@
 38	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	39	expl:pv	39:expl:pv	_
 39	dieron	dar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	30	acl:relcl	30:acl:relcl	SpaceAfter=No
 40	,	,	PUNCT	fc	PunctType=Comm	41	punct	41:punct	_
-41	como	como	SCONJ	cs	ExtPos=ADV	39	advmod	39:advmod	MWE=como_mínimo|MWEPOS=ADV
-42	mínimo	mínimo	NOUN	_	_	41	fixed	41:fixed	SpaceAfter=No
+41	como	como	SCONJ	cs	_	42	case	42:case	MWE=como_mínimo|MWEPOS=ADV
+42	mínimo	mínimo	NOUN	_	_	39	obl	39:obl	SpaceAfter=No
 43	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	_
-44	de	de	ADP	sps00	_	41	case	41:case	_
+44	de	de	ADP	sps00	_	42	case	42:case	_
 45	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	46	det	46:det	Entity=(CESSCASTA200001031267c10--2-CorefType:ident,gstype:gen
-46	modo	modo	NOUN	ncms000	Gender=Masc|Number=Sing	41	nmod	41:nmod	ArgTem=argM:adv
+46	modo	modo	NOUN	ncms000	Gender=Masc|Number=Sing	42	nmod	42:nmod	ArgTem=argM:adv
 47	poco	poco	ADV	rg	_	48	advmod	48:advmod	_
 48	claro	claro	ADJ	aq0ms0	Gender=Masc|Number=Sing	46	amod	46:amod	Entity=CESSCASTA200001031267c10)CESSCASTA200001031267c8)CESSCASTA200001031267c7)|SpaceAfter=No
 49	"	"	PUNCT	fe	PunctType=Quot	17	punct	17:punct	_
@@ -28594,8 +28594,8 @@
 45	goles	gol	NOUN	ncmp000	Gender=Masc|Number=Plur	42	obl	42:obl	ArgTem=argM:adv
 46	de	de	ADP	sps00	_	47	case	47:case	_
 47	diferencia	diferencia	NOUN	ncfs000	Gender=Fem|Number=Sing	45	nmod	45:nmod	Entity=(NOCOREF:Gen--1-gstype:gen)NOCOREF:Gen)
-48	como	como	SCONJ	cs	ExtPos=ADV	45	advmod	45:advmod	MWE=como_mínimo|MWEPOS=ADV
-49	mínimo	mínimo	NOUN	_	_	48	fixed	48:fixed	_
+48	como	como	SCONJ	cs	_	49	case	49:case	MWE=como_mínimo|MWEPOS=ADV
+49	mínimo	mínimo	NOUN	_	_	45	nmod	45:nmod	_
 50-51	al	_	_	_	_	_	_	_	_
 50	a	a	ADP	spcms	_	52	case	52:case	_
 51	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	52	det	52:det	_
@@ -60770,8 +60770,8 @@
 10	Tora	Tora	PROPN	np00000	_	8	obl	8:obl	ArgTem=arg2:loc|Entity=(NOCOREF:Spec.location-place-1-gstype:spec|MWE=Tora_Bora|MWEPOS=PROPN
 11	Bora	Bora	PROPN	_	_	10	flat	10:flat	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	13	punct	13:punct	_
-13	como	como	SCONJ	cs	ExtPos=ADV	10	advmod	10:advmod	MWE=como_mínimo|MWEPOS=ADV
-14	mínimo	mínimo	NOUN	_	_	13	fixed	13:fixed	Entity=NOCOREF:Spec.location)|SpaceAfter=No
+13	como	como	SCONJ	cs	_	14	case	14:case	MWE=como_mínimo|MWEPOS=ADV
+14	mínimo	mínimo	NOUN	_	_	10	nmod	10:nmod	Entity=NOCOREF:Spec.location)|SpaceAfter=No
 15	.	.	PUNCT	fp	PunctType=Peri	8	punct	8:punct	_
 
 # sent_id = CESS-CAST-P-20020103-34-s45

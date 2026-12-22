@@ -43352,9 +43352,9 @@
 84	nuestra	nuestro	DET	dp1fsp	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	85	det	85:det	ArgTem=arg0:agt
 85	defensa	defensa	NOUN	ncfs000	Gender=Fem|Number=Sing	90	nsubj	90:nsubj	ArgTem=arg0:agt|SpaceAfter=No
 86	,	,	PUNCT	fc	PunctType=Comm	87	punct	87:punct	_
-87	como	como	SCONJ	cs	ExtPos=ADV	90	advmod	90:advmod	ArgTem=argM:adv|MWE=como_mínimo|MWEPOS=ADV
-88	mínimo	mínimo	NOUN	_	_	87	fixed	87:fixed	SpaceAfter=No
-89	,	,	PUNCT	fc	PunctType=Comm	87	punct	87:punct	_
+87	como	como	SCONJ	cs	_	88	case	88:case	ArgTem=argM:adv|MWE=como_mínimo|MWEPOS=ADV
+88	mínimo	mínimo	NOUN	_	_	90	obl	90:obl	SpaceAfter=No
+89	,	,	PUNCT	fc	PunctType=Comm	88	punct	88:punct	_
 90	roza	rozar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	78	ccomp	78:ccomp	ArgTem=arg1:tem
 91	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	92	det	92:det	_
 92	ilegalidad	ilegalidad	NOUN	ncfs000	Gender=Fem|Number=Sing	90	obj	90:obj	ArgTem=arg1:pat|SpaceAfter=No
@@ -215398,9 +215398,9 @@
 18	avances	avance	NOUN	ncmp000	Gender=Masc|Number=Plur	15	nsubj	15:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)
 19	pueden	poder	AUX	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux	15:aux	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
-21	como	como	SCONJ	cs	ExtPos=ADV	15	advmod	15:advmod	ArgTem=argM:adv|MWE=como_mínimo|MWEPOS=ADV
-22	mínimo	mínimo	NOUN	_	_	21	fixed	21:fixed	SpaceAfter=No
-23	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
+21	como	como	SCONJ	cs	_	22	case	22:case	ArgTem=argM:adv|MWE=como_mínimo|MWEPOS=ADV
+22	mínimo	mínimo	NOUN	_	_	15	obl	15:obl	SpaceAfter=No
+23	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
 24-25	calificarse	_	_	_	_	_	_	_	_
 24	calificar	calificar	VERB	vmn0000	VerbForm=Inf	15	xcomp	15:xcomp	ArgTem=arg1:pat
 25	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	24	expl:pass	24:expl:pass	_
@@ -356002,8 +356002,8 @@
 # text = Parece como mínimo sorprendente que la UE obligue a tener un título a todos los que ejerzan como especialista, pero que no se faciliten herramientas para evaluarlo de forma eficaz, equitativa e igualitaria en todos los países.
 # orig_file_sentence 101#10
 1	Parece	parecer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-2	como	como	SCONJ	cs	ExtPos=ADV	1	advmod	1:advmod	MWE=como_mínimo|MWEPOS=ADV
-3	mínimo	mínimo	NOUN	_	_	2	fixed	2:fixed	_
+2	como	como	SCONJ	cs	_	3	case	3:case	MWE=como_mínimo|MWEPOS=ADV
+3	mínimo	mínimo	NOUN	_	_	1	obl	1:obl	_
 4	sorprendente	sorprendente	ADJ	aq0cs0	Number=Sing	1	xcomp	1:xcomp	ArgTem=arg2:atr
 5	que	que	SCONJ	cs	_	8	mark	8:mark	_
 6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	7:det	Entity=(CESSCASTP1999070118c20-organization-2-CorefType:ident,gstype:spec
@@ -379535,10 +379535,10 @@
 12	de	de	ADP	sps00	_	20	case	20:case	SpaceAfter=No
 13	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
 14	"	"	PUNCT	fe	PunctType=Quot	15	punct	15:punct	SpaceAfter=No
-15	como	como	SCONJ	cs	ExtPos=ADV	20	advmod	20:advmod	MWE=como_mínimo|MWEPOS=ADV
-16	mínimo	mínimo	NOUN	_	_	15	fixed	15:fixed	SpaceAfter=No
-17	"	"	PUNCT	fe	PunctType=Quot	15	punct	15:punct	SpaceAfter=No
-18	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
+15	como	como	SCONJ	cs	_	16	case	16:case	MWE=como_mínimo|MWEPOS=ADV
+16	mínimo	mínimo	NOUN	_	_	20	nmod	20:nmod	SpaceAfter=No
+17	"	"	PUNCT	fe	PunctType=Quot	16	punct	16:punct	SpaceAfter=No
+18	,	,	PUNCT	fc	PunctType=Comm	16	punct	16:punct	_
 19	15.000	15000	NUM	dn0000	NumForm=Digit|NumType=Card	20	nummod	20:nummod	_
 20	millones	millón	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nmod	7:nmod	ArgTem=argM:ext
 21	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	23	punct	23:punct	Entity=(NOCOREF:Spec.number-number-3-gstype:spec|SpaceAfter=No
