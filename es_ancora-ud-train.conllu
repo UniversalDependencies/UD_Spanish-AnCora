@@ -40022,9 +40022,9 @@
 48	en	en	ADP	sps00	_	50	case	50:case	_
 49	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	50:det	_
 50	sartén	sartén	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	ArgTem=argM:loc
-51	como	como	SCONJ	cs	ExtPos=ADV	44	advmod	44:advmod	ArgTem=argM:mnr|MWE=como_Dios_manda|MWEPOS=ADV
-52	Dios	dios	NOUN	_	_	51	fixed	51:fixed	_
-53	manda	manda	NOUN	_	_	51	fixed	51:fixed	SpaceAfter=No
+51	como	como	SCONJ	cs	_	53	mark	53:mark	ArgTem=argM:mnr|MWE=como_Dios_manda|MWEPOS=ADV
+52	Dios	dios	NOUN	_	_	53	nsubj	53:nsubj	_
+53	manda	mandar	VERB	_	_	44	advcl	44:advcl	SpaceAfter=No
 54	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # sent_id = 3LB-CAST-c4-0-s6
@@ -81958,9 +81958,9 @@
 37	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	38	det	38:det	_
 38	centro	centro	NOUN	ncms000	Gender=Masc|Number=Sing	35	obj	35:obj	ArgTem=arg1:pat
 39	cultural	cultural	ADJ	aq0cs0	Number=Sing	38	amod	38:amod	_
-40	como	como	SCONJ	cs	ExtPos=ADV	35	advmod	35:advmod	ArgTem=argM:adv|MWE=como_Dios_manda|MWEPOS=ADV
-41	Dios	dios	NOUN	_	_	40	fixed	40:fixed	_
-42	manda	manda	NOUN	_	_	40	fixed	40:fixed	SpaceAfter=No
+40	como	como	SCONJ	cs	_	42	mark	42:mark	ArgTem=argM:adv|MWE=como_Dios_manda|MWEPOS=ADV
+41	Dios	dios	NOUN	_	_	42	nsubj	42:nsubj	_
+42	manda	mandar	VERB	_	_	35	advcl	35:advcl	SpaceAfter=No
 43	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
 
 # sent_id = 3LB-CAST-n1-3-s18

@@ -60186,7 +60186,7 @@
 17	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	18:det	Entity=(CESSCASTP2002010334c11--2-gstype:gen
 18	ser	ser	NOUN	ncms000	Gender=Masc|Number=Sing	13	nmod	13:nmod	_
 19	minusválido	minusválido	ADJ	aq0ms0	Gender=Masc|Number=Sing	18	amod	18:amod	_
-20	que	que	PRON	pr0cn000	PronType=Rel	23	nsubj	23:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2002010334c11--1-CorefType:ident,gstype:gen)
+20	que	que	PRON	pr0cn000	PronType=Rel	21	nsubj	21:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2002010334c11--1-CorefType:ident,gstype:gen)
 21	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	18:acl:relcl	_
 22	que	que	SCONJ	cs	_	23	mark	23:mark	_
 23	vender	vender	VERB	vmn0000	VerbForm=Inf	21	xcomp	21:xcomp	_
@@ -60207,9 +60207,9 @@
 37	tener	tener	VERB	vmn0000	VerbForm=Inf	23	advcl	23:advcl	ArgTem=argM:fin
 38	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	39	nummod	39:nummod	Entity=(NOCOREF:Gen--2-gstype:gen
 39	piernas	pierna	NOUN	ncfp000	Gender=Fem|Number=Plur	37	obj	37:obj	ArgTem=arg2:atr|Entity=NOCOREF:Gen)
-40	como	como	SCONJ	cs	ExtPos=ADV	37	advmod	37:advmod	MWE=como_Dios_manda|MWEPOS=ADV
-41	Dios	dios	NOUN	_	_	40	fixed	40:fixed	_
-42	manda	manda	NOUN	_	_	40	fixed	40:fixed	_
+40	como	como	SCONJ	cs	_	42	mark	42:mark	MWE=como_Dios_manda|MWEPOS=ADV
+41	Dios	dios	NOUN	_	_	42	nsubj	42:nsubj	_
+42	manda	mandar	VERB	_	_	37	advcl	37:advcl	_
 43	y	y	CCONJ	cc	_	46	cc	46:cc	_
 44	así	así	ADV	rg	_	46	advmod	46:advmod	ArgTem=argM:adv
 45	poder	poder	AUX	vmn0000	VerbForm=Inf	46	aux	46:aux	_
