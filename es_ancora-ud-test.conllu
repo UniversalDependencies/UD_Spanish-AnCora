@@ -44709,11 +44709,11 @@
 10	rival	rival	NOUN	nccs000	Number=Sing	8	nsubj	8:nsubj	ArgTem=arg1:tem
 11	de	de	ADP	sps00	_	12	case	12:case	_
 12	consideración	consideración	NOUN	ncfs000	Gender=Fem|Number=Sing	10	nmod	10:nmod	_
-13	cara	cara	NOUN	spcms	ExtPos=ADP	16	case	16:case	MWE=cara_al|MWEPOS=ADP
+13	cara	cara	NOUN	spcms	_	12	nmod	12:nmod	MWE=cara_al|MWEPOS=ADP
 14-15	al	_	_	_	_	_	_	_	_
-14	a	a	ADP	sps00	_	13	fixed	13:fixed	_
+14	a	a	ADP	sps00	_	16	case	16:case	_
 15	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	16:det	_
-16	Mundial	Mundial	PROPN	np00000	_	12	nmod	12:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Mundial_de_Sevilla|MWEPOS=PROPN
+16	Mundial	Mundial	PROPN	np00000	_	13	nmod	13:nmod	Entity=(NOCOREF:Spec.other-other-1-gstype:spec|MWE=Mundial_de_Sevilla|MWEPOS=PROPN
 17	de	de	ADP	sps00	_	18	case	18:case	_
 18	Sevilla	Sevilla	PROPN	_	_	16	flat	16:flat	Entity=NOCOREF:Spec.other)CESSCASTP19990701118c2)|SpaceAfter=No
 19	.	.	PUNCT	fp	PunctType=Peri	8	punct	8:punct	_

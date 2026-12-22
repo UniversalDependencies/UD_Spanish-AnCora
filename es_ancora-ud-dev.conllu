@@ -42649,10 +42649,10 @@
 55	Eduard	Eduard	PROPN	np00000	_	42	appos	42:appos	MWE=Eduard_Shevardnadze|MWEPOS=PROPN
 56	Shevardnadze	Shevardnadze	PROPN	_	_	55	flat	55:flat	SpaceAfter=No
 57	,	,	PUNCT	fc	PunctType=Comm	55	punct	55:punct	Entity=CESSCASTP1999110126c2)CESSCASTP1999110126c2)NOCOREF:Gen)
-58	cara	cara	NOUN	sps00	ExtPos=ADP	61	case	61:case	MWE=cara_a|MWEPOS=ADP
-59	a	a	ADP	sps00	_	58	fixed	58:fixed	_
+58	cara	cara	NOUN	sps00	_	32	obl	32:obl	MWE=cara_a|MWEPOS=ADP
+59	a	a	ADP	sps00	_	61	case	61:case	_
 60	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	61	det	61:det	Entity=(CESSCASTP1999110126c3--2-gstype:gen,HomoDD
-61	elecciones	elección	NOUN	ncfp000	Gender=Fem|Number=Plur	32	obl	32:obl	ArgTem=argM:adv
+61	elecciones	elección	NOUN	ncfp000	Gender=Fem|Number=Plur	58	nmod	58:nmod	ArgTem=argM:adv
 62	presidenciales	presidencial	ADJ	aq0cp0	Number=Plur	61	amod	61:amod	ArgTem=arg1:pat
 63	que	que	PRON	pr0cn000	PronType=Rel	65	nsubj	65:nsubj	ArgTem=arg1:pat|Entity=(CESSCASTP1999110126c3--1-CorefType:ident,gstype:gen)
 64	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	65	expl:pass	65:expl:pass	_
