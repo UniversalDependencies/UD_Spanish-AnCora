@@ -30184,12 +30184,12 @@
 54	de	de	ADP	sps00	_	63	case	63:case	_
 55	"	"	PUNCT	fe	PunctType=Quot	63	punct	63:punct	SpaceAfter=No
 56	uno	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	63	det	63:det	SpaceAfter=No
-57	,	,	PUNCT	fc	PunctType=Comm	56	punct	56:punct	_
-58	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	63	nummod	63:nummod	_
-59	o	o	CCONJ	cc	_	60	cc	60:cc	_
-60	como	como	SCONJ	cs	_	58	conj	58:conj	MWE=como_mucho|MWEPOS=ADV
-61	mucho	mucho	ADV	_	_	60	fixed	60:fixed	_
-62	tres	tres	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	63	nummod	63:nummod	_
+57	,	,	PUNCT	fc	PunctType=Comm	58	punct	58:punct	_
+58	dos	dos	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	56	conj	56:conj	_
+59	o	o	CCONJ	cc	_	62	cc	62:cc	_
+60	como	como	SCONJ	cs	_	61	mark	61:mark	MWE=como_mucho|MWEPOS=ADV
+61	mucho	mucho	ADV	rg	_	62	advmod	62:advmod	_
+62	tres	tres	NUM	dn0cp0	Number=Plur|NumForm=Word|NumType=Card	56	conj	56:conj	_
 63	meses	mes	NOUN	ncmp000	Gender=Masc|Number=Plur	53	nmod	53:nmod	Entity=NOCOREF:Gen)|SpaceAfter=No
 64	,	,	PUNCT	fc	PunctType=Comm	53	punct	53:punct	_
 65	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	66	det	66:det	Entity=(CESSCASTAA2000092319559c6-organization-2-CorefType:ident,gstype:spec
@@ -38933,9 +38933,9 @@
 # sent_id = CESS-CAST-P-19990802-48-s5
 # text = Como mucho, pone en evidencia que su poseedor es persona ocupada y, en ocasiones, mal educada.
 # orig_file_sentence 015#26
-1	Como	como	SCONJ	cs	ExtPos=ADV	4	advmod	4:advmod	MWE=Como_mucho|MWEPOS=ADV
-2	mucho	mucho	ADV	_	_	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	Como	como	SCONJ	cs	_	2	mark	2:mark	MWE=Como_mucho|MWEPOS=ADV
+2	mucho	mucho	ADV	rg	_	4	advmod	4:advmod	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 3.1	_	_	PRON	p	_	_	_	4:nsubj	ArgTem=arg0:cau|Entity=(CESSCASTP1999080248c6--1-CorefType:ident,gstype:gen)
 4	pone	poner	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	en	en	ADP	sps00	ExtPos=ADV	6	case	6:case	ArgTem=argL:|MWE=en_evidencia|MWEPOS=ADV
