@@ -47,11 +47,11 @@
     <feat name="Degree" value="Abs" upos="ADJ,DET,PRON">52</feat><!-- muchísimos, importantísimo, mismísimo, altísimo, dificilísimo, importantísima, muchísimas, rapidísimo, altísima, anticuadísimo -->
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">2783</feat><!-- más, menos, mayor, mejor, mayores, menor, mejores, peor, menores, peores -->
     <feat name="Degree" value="Sup" upos="ADJ">174</feat><!-- máximo, máxima, mínimo, máximos, mínimas, mínima, mínimos, pésimo, máximas, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">792</feat><!-- a, junto, respecto, pese, por, en, además, debido, como, conforme -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1021</feat><!-- por, en, de, a, no, más, ni, tal, sin, mientras -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">779</feat><!-- a, junto, respecto, pese, por, en, además, debido, conforme, sin -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,PRON,SCONJ">1020</feat><!-- por, en, de, a, no, más, ni, tal, sin, mientras -->
     <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,NOUN,PRON">313</feat><!-- así, sino, no, es, además, o, junto, esto, más, en -->
     <feat name="ExtPos" value="PROPN" upos="VERB">2</feat><!-- Save, Speed -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,DET,NOUN,SCONJ,VERB">712</feat><!-- ya, mientras, pese, a, puesto, tal, si, debido, siempre, una -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,DET,NOUN,SCONJ,VERB">711</feat><!-- ya, mientras, pese, a, puesto, tal, si, debido, siempre, una -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,AUX,CCONJ,DET,INTJ,NOUN,NUM,PART,PROPN,PUNCT,VERB,X">308</feat><!-- the, de, Baix, les, els, Times, a, le, New, York -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,VERB">85941</feat><!-- la, las, una, esta, vez, parte, pesetas, primera, política, esa -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,VERB">118682</feat><!-- el, los, un, lo, este, años, gobierno, presidente, millones, todo -->
@@ -115,12 +115,12 @@
     <dep name="acl">2907</dep>
     <dep name="acl:relcl">7877</dep>
     <dep name="advcl">9229</dep>
-    <dep name="advmod">18136</dep>
+    <dep name="advmod">18134</dep>
     <dep name="amod">29624</dep>
     <dep name="appos">7529</dep>
     <dep name="aux">6340</dep>
     <dep name="aux:pass">922</dep>
-    <dep name="case">79108</dep>
+    <dep name="case">79124</dep>
     <dep name="cc">14976</dep>
     <dep name="ccomp">6085</dep>
     <dep name="compound">1438</dep>
@@ -136,17 +136,17 @@
     <dep name="expl:impers">365</dep>
     <dep name="expl:pass">2233</dep>
     <dep name="expl:pv">3215</dep>
-    <dep name="fixed">3163</dep>
+    <dep name="fixed">3134</dep>
     <dep name="flat">14238</dep>
     <dep name="list">21</dep>
-    <dep name="mark">20076</dep>
-    <dep name="nmod">40972</dep>
+    <dep name="mark">20075</dep>
+    <dep name="nmod">40987</dep>
     <dep name="nsubj">29238</dep>
     <dep name="nsubj:outer">14</dep>
     <dep name="nsubj:pass">750</dep>
     <dep name="nummod">6045</dep>
     <dep name="obj">23999</dep>
-    <dep name="obl">25281</dep>
+    <dep name="obl">25282</dep>
     <dep name="obl:agent">1287</dep>
     <dep name="obl:arg">7796</dep>
     <dep name="orphan">1</dep>
