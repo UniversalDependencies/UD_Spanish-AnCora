@@ -253706,11 +253706,11 @@
 23	500	500	NUM	dn0000	NumForm=Digit|NumType=Card	24	nummod	24:nummod	_
 24	hectómetros	hectómetro	NOUN	ncmp000	Gender=Masc|Number=Plur	21	obj	21:obj	ArgTem=arg1:pat
 25	cúbicos	cúbico	ADJ	aq0mp0	Gender=Masc|Number=Plur	24	amod	24:amod	Entity=NOCOREF:Spec.number)CESSCASTAA200006086170c11)|SpaceAfter=No
-26	,	,	PUNCT	fc	PunctType=Comm	42	punct	42:punct	Entity=NOCOREF:Gen)
-27	y	y	CCONJ	cc	_	42	cc	42:cc	_
+26	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	Entity=NOCOREF:Gen)
+27	y	y	CCONJ	cc	_	30	cc	30:cc	_
 28	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	30:det	Entity=(CESSCASTAA200006086170c12--15-gstype:gen,HomoDD
 29	"	"	PUNCT	fe	PunctType=Quot	30	punct	30:punct	SpaceAfter=No
-30	agobio	agobio	NOUN	ncms000	Gender=Masc|Number=Sing	42	nsubj	42:nsubj	SpaceAfter=No
+30	agobio	agobio	NOUN	ncms000	Gender=Masc|Number=Sing	3	conj	3:conj	SpaceAfter=No
 31	"	"	PUNCT	fe	PunctType=Quot	30	punct	30:punct	_
 32	para	para	ADP	sps00	_	34	case	34:case	_
 33	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	34:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -253721,7 +253721,7 @@
 38	escasez	escasez	NOUN	ncfs000	Gender=Fem|Number=Sing	36	obj	36:obj	ArgTem=arg2:atr
 39	de	de	ADP	sps00	_	40	case	40:case	_
 40	agua	agua	NOUN	ncfs000	Gender=Fem|Number=Sing	38	nmod	38:nmod	Entity=(CESSCASTAA200006086170c13--1-CorefType:ident,gstype:gen)CESSCASTAA200006086170c14)|SpaceAfter=No
-41	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	_
+41	,	,	PUNCT	fc	PunctType=Comm	44	punct	44:punct	_
 42	así	así	ADV	cc	ExtPos=CCONJ	44	cc	44:cc	MWE=así_como|MWEPOS=CCONJ
 43	como	como	SCONJ	cs	_	42	fixed	42:fixed	_
 44	riesgo	riesgo	NOUN	ncms000	Gender=Masc|Number=Sing	3	conj	3:conj	_
@@ -408902,21 +408902,21 @@
 # sent_id = CESS-CAST-P-20000401-85-s5
 # text = Así que ni se cerró el suculento trato ni la testigo entregó los anillos.
 # orig_file_sentence 139#81
-1	Así	así	ADV	cc	_	0	root	0:root	MWE=Así_que|MWEPOS=CCONJ
+1	Así	así	ADV	cc	ExtPos=ADV	5	advmod	5:advmod	MWE=Así_que|MWEPOS=CCONJ
 2	que	que	SCONJ	cs	_	1	fixed	1:fixed	_
 3	ni	ni	CCONJ	cc	_	5	cc	5:cc	_
 4	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pass	5:expl:pass	_
-5	cerró	cerrar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	conj	1:conj	_
+5	cerró	cerrar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	8:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 7	suculento	suculento	ADJ	aq0ms0	Gender=Masc|Number=Sing	8	amod	8:amod	_
 8	trato	trato	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	5:nsubj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)
 9	ni	ni	CCONJ	cc	_	12	cc	12:cc	_
 10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	11:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 11	testigo	testigo	NOUN	nccs000	Number=Sing	12	nsubj	12:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)
-12	entregó	entregar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	conj	1:conj	_
+12	entregó	entregar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	5:conj	_
 13	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	14:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 14	anillos	anillo	NOUN	ncmp000	Gender=Masc|Number=Plur	12	obj	12:obj	ArgTem=arg1:pat|Entity=NOCOREF:Gen)|SpaceAfter=No
-15	.	.	PUNCT	fp	PunctType=Peri	1	punct	1:punct	_
+15	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
 
 # sent_id = CESS-CAST-P-20000401-85-s6
 # text = A cambio, el pasaje destiló tanta indignación que se amotinó.
