@@ -456257,10 +456257,10 @@
 4	de	de	ADP	sps00	_	5	case	5:case	_
 5	cambios	cambio	NOUN	ncmp000	Gender=Masc|Number=Plur	3	nmod	3:nmod	Entity=NOCOREF:Gen)
 6	y	y	CCONJ	cc	_	12	cc	12:cc	SpaceAfter=No
-7	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
-8	cómo	cómo	ADV	rg	ExtPos=ADV|PronType=Int	12	advmod	12:advmod	MWE=cómo_no|MWEPOS=ADV
-9	no	no	ADV	rn	Polarity=Neg	8	fixed	8:fixed	SpaceAfter=No
-10	,	,	PUNCT	fc	PunctType=Comm	8	punct	8:punct	_
+7	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
+8	cómo	cómo	ADV	rg	PronType=Int	9	advmod	9:advmod	MWE=cómo_no|MWEPOS=ADV
+9	no	no	ADV	rn	Polarity=Neg	12	advcl	12:advcl	SpaceAfter=No
+10	,	,	PUNCT	fc	PunctType=Comm	9	punct	9:punct	_
 11	más	más	ADV	rg	Degree=Cmp	12	advmod	12:advmod	Entity=(CESSCASTP20010301132c21--2-gstype:gen
 12	goles	gol	NOUN	ncmp000	Gender=Masc|Number=Plur	1	conj	1:conj	_
 13	ingleses	inglés	ADJ	aq0mp0	Gender=Masc|Number=Plur	12	amod	12:amod	_
