@@ -254998,10 +254998,10 @@
 21	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	Entity=CESSCASTAA200006108039c16)
 22	pidió	pedir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 23	andar	andar	VERB	vmn0000	VerbForm=Inf	22	xcomp	22:xcomp	ArgTem=arg1:pat
-24	con	con	ADP	sps00	ExtPos=ADV	23	advmod	23:advmod	ArgTem=argM:mnr|MWE=con_pies_de_plomo|MWEPOS=ADV
-25	pies	pies	NOUN	_	_	24	fixed	24:fixed	_
-26	de	de	ADP	sps00	_	24	fixed	24:fixed	_
-27	plomo	plomo	NOUN	_	_	24	fixed	24:fixed	_
+24	con	con	ADP	sps00	_	25	case	25:case	ArgTem=argM:mnr|MWE=con_pies_de_plomo|MWEPOS=ADV
+25	pies	pie	NOUN	ncmp000	Gender=Masc|Number=Plur	23	obl	23:obl	_
+26	de	de	ADP	sps00	_	27	case	27:case	_
+27	plomo	plomo	NOUN	ncms000	Gender=Masc|Number=Sing	25	nmod	25:nmod	_
 28	para	para	ADP	sps00	_	30	mark	30:mark	_
 29	no	no	ADV	rn	Polarity=Neg	30	advmod	30:advmod	_
 30	comprometer	comprometer	VERB	vmn0000	VerbForm=Inf	23	advcl	23:advcl	ArgTem=argM:fin
