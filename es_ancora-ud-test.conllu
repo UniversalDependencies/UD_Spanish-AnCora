@@ -2677,7 +2677,7 @@
 7	plumas	pluma	NOUN	ncfp000	Gender=Fem|Number=Plur	11	nsubj	11:nsubj	ArgTem=arg1:tem
 8	no	no	ADV	rn	Polarity=Neg	11	advmod	11:advmod	_
 9	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	ArgTem=arg1:pat
-10	otra	otro	DET	_	_	11	det	11:det	ArgTem=argM:adv|MWE=otra_cosa_que|MWEPOS=ADV
+10	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	11	det	11:det	ArgTem=argM:adv|MWE=otra_cosa_que|MWEPOS=ADV
 11	cosa	cosa	NOUN	_	_	23	ccomp	23:ccomp	_
 12	que	que	SCONJ	cs	_	13	case	13:case	_
 13	escamas	escama	NOUN	ncfp000	Gender=Fem|Number=Plur	11	obl	11:obl	ArgTem=arg2:atr
@@ -7018,7 +7018,7 @@
 19	acercaban	acercar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	8	conj	8:conj	_
 20	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	23	det	23:det	_
 21	y	y	CCONJ	cc	_	22	cc	22:cc	_
-22	otra	otro	PRON	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	20	conj	20:conj	_
+22	otra	otro	PRON	pi0fs000	Gender=Fem|Number=Sing|PronType=Ind	20	conj	20:conj	_
 23	vez	vez	NOUN	ncfs000	Gender=Fem|Number=Sing	19	obl	19:obl	ArgTem=argM:adv
 24-25	al	_	_	_	_	_	_	_	_
 24	a	a	ADP	spcms	_	27	case	27:case	_
@@ -9819,7 +9819,7 @@
 13	empleo	empleo	NOUN	ncms000	Gender=Masc|Number=Sing	3	conj	3:conj	Entity=(NOCOREF:Gen--1-gstype:gen
 14	indirecto	indirecto	ADJ	aq0ms0	Gender=Masc|Number=Sing	13	amod	13:amod	Entity=NOCOREF:Gen)
 15	a	a	ADP	sps00	_	17	case	17:case	_
-16	otras	otro	PRON	di0fp0	Gender=Fem|Number=Plur|PronType=Ind	17	nmod	17:nmod	Entity=(CESSCASTA200001031267c20-number-2-gstype:spec
+16	otras	otro	PRON	pi0fp000	Gender=Fem|Number=Plur|PronType=Ind	17	nmod	17:nmod	Entity=(CESSCASTA200001031267c20-number-2-gstype:spec
 17	150.000	150000	NUM	dn0000	NumForm=Digit|NumType=Card	13	nummod	13:nummod	SpaceAfter=No
 18	,	,	PUNCT	fc	PunctType=Comm	23	punct	23:punct	_
 19	muchas	mucho	PRON	pi0fp000	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	23	nsubj	23:nsubj	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--1-gstype:gen
@@ -28247,7 +28247,7 @@
 19	eran	ser	AUX	vsii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	20	cop	20:cop	_
 20	parados	parado	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	8	acl	8:acl	ArgTem=arg2:atr
 21	y	y	CCONJ	cc	_	24	cc	24:cc	_
-22	otros	otro	PRON	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	23	nmod	23:nmod	Entity=(NOCOREF:Gen--2-gstype:gen
+22	otros	otro	PRON	pi0mp000	Gender=Masc|Number=Plur|PronType=Ind	23	nmod	23:nmod	Entity=(NOCOREF:Gen--2-gstype:gen
 23	cuatro	cuatro	NUM	pn0cp000	Number=Plur|NumForm=Word|NumType=Card	24	nsubj	24:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)
 24	tenían	tener	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	20	conj	20:conj	_
 25	contrato	contrato	NOUN	ncms000	Gender=Masc|Number=Sing	24	obj	24:obj	ArgTem=arg2:atr|Entity=(NOCOREF:Gen--1-gstype:gen
@@ -32558,7 +32558,7 @@
 13	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
 14	que	que	PRON	pr0cn000	PronType=Rel	20	nsubj	20:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200008128195c3--1-CorefType:ident,gstype:gen)
 15	por	por	ADP	sps00	_	17	case	17:case	MWE=por_otra_parte|MWEPOS=ADV
-16	otra	otra	ADJ	_	_	17	amod	17:amod	_
+16	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	17	amod	17:amod	_
 17	parte	parte	NOUN	_	_	20	obl	20:obl	_
 18	nunca	nunca	ADV	rg	_	20	advmod	20:advmod	_
 19	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux	20:aux	_
@@ -49008,7 +49008,7 @@
 # text = Por otro lado, vale la pena comentar los tan cacareados, por parte del Gobierno, nuevos miles de nuevos afiliados.
 # orig_file_sentence 013#64
 1	Por	por	ADP	sps00	_	3	case	3:case	MWE=Por_otro_lado|MWEPOS=ADV
-2	otro	otro	ADJ	_	_	3	amod	3:amod	_
+2	otro	otro	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Ind	3	amod	3:amod	_
 3	lado	lado	NOUN	_	_	5	obl	5:obl	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	vale	valer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	MWE=vale_la_pena|MWEPOS=VERB
@@ -55497,7 +55497,7 @@
 # sent_id = CESS-CAST-P-20010103-85-s14
 # text = Otros 20 operarios, señaló Frigola, debían llegar entre las 4.30 y las cinco de la mañana, provistos de dos camiones de recogida, dos cisternas de limpieza y dos barredoras.
 # orig_file_sentence 017#40
-1	Otros	otro	PRON	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	2	nmod	2:nmod	Entity=(NOCOREF:Gen--3-gstype:gen
+1	Otros	otro	PRON	pi0mp000	Gender=Masc|Number=Plur|PronType=Ind	2	nmod	2:nmod	Entity=(NOCOREF:Gen--3-gstype:gen
 2	20	20	NUM	dn0000	NumForm=Digit|NumType=Card	3	nummod	3:nummod	_
 3	operarios	operario	NOUN	ncmp000	Gender=Masc|Number=Plur	9	nsubj	9:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)|SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	5	punct	5:punct	_
