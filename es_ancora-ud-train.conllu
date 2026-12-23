@@ -25105,7 +25105,7 @@
 5	mayor	mayor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	0	root	0:root	ArgTem=arg2:atr
 6	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	7	punct	7:punct	SpaceAfter=No
 7	bendita	bendita	INTJ	_	_	5	dep	5:dep	MWE=bendita_sea|MWEPOS=INTJ
-8	sea	sea	INTJ	_	_	7	dep	7:dep	SpaceAfter=No
+8	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	dep	7:dep	SpaceAfter=No
 9	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	7	punct	7:punct	SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
 11	pues	pues	SCONJ	cs	_	12	mark	12:mark	_
@@ -34415,7 +34415,7 @@
 # text = O sea, que en este campo del intercambio de relaciones las chicas de entonces apenas si teníamos oportunidades, y si las teníamos era porque las otras les habían dado calabazas.
 # orig_file_sentence 009#83
 1	O	o	CCONJ	cc	ExtPos=ADV	19	advmod	19:advmod	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	que	que	SCONJ	cs	_	19	mark	19:mark	_
 5	en	en	ADP	sps00	_	7	case	7:case	_
@@ -37302,7 +37302,7 @@
 27	pen	pen	NOUN	ncfs000	Gender=Fem|Number=Sing	23	obl	23:obl	ArgTem=arg1:tem|SpaceAfter=No
 28	;	;	PUNCT	fx	PunctType=Semi	34	punct	34:punct	_
 29	o	o	CCONJ	cc	ExtPos=CCONJ	34	cc	34:cc	MWE=o_sea|MWEPOS=CCONJ
-30	sea	sea	NOUN	_	_	29	fixed	29:fixed	SpaceAfter=No
+30	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	fixed	29:fixed	SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 32	a	a	ADP	sps00	_	34	case	34:case	_
 33	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	34:det	_
@@ -102485,7 +102485,7 @@
 # text = O sea, ninguna".
 # orig_file_sentence 036#84
 1	O	o	CCONJ	cc	ExtPos=CCONJ	4	cc	4:cc	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	ninguna	ninguno	PRON	pi0fs000	Gender=Fem|Number=Sing|PronType=Neg	0	root	0:root	SpaceAfter=No
 5	"	"	PUNCT	fe	PunctType=Quot	4	punct	4:punct	SpaceAfter=No
@@ -275625,7 +275625,7 @@
 25	mismo	mismo	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Dem	24	det	24:det	ArgTem=arg2:atr|Entity=CESSCASTAA200009096304c15)|SpaceAfter=No
 26	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 27	o	o	CCONJ	cc	_	30	cc	30:cc	MWE=o_sea|MWEPOS=CCONJ
-28	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	30:cop	SpaceAfter=No
+28	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	30:cop	SpaceAfter=No
 29	,	,	PUNCT	fc	PunctType=Comm	28	punct	28:punct	_
 30	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	conj	24:conj	Entity=(CESSCASTAA200009096304c15--1-CorefType:pred.definit,gstype:gen
 31	de	de	ADP	sps00	_	32	mark	32:mark	_
@@ -324203,7 +324203,7 @@
 21	destinos	destino	NOUN	ncmp000	Gender=Masc|Number=Plur	17	nmod	17:nmod	Entity=CESSCASTP1998120214c33)|SpaceAfter=No
 22	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
 23	o	o	CCONJ	cc	_	25	cc	25:cc	MWE=o_sea|MWEPOS=CCONJ
-24	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	25:cop	_
+24	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	25:cop	_
 25	libres	libre	ADJ	aq0cp0	Number=Plur	17	conj	17:conj	SpaceAfter=No
 26	,	,	PUNCT	fc	PunctType=Comm	17	punct	17:punct	_
 27	no	no	ADV	rn	Polarity=Neg	28	advmod	28:advmod	_
@@ -328656,7 +328656,7 @@
 14	-	-	PUNCT	fg	PunctType=Dash	18	punct	18:punct	_
 15	-	-	PUNCT	fg	PunctType=Dash	18	punct	18:punct	_
 16	o	o	CCONJ	cc	ExtPos=CCONJ	18	cc	18:cc	MWE=o_sea|MWEPOS=CCONJ
-17	sea	sea	NOUN	_	_	16	fixed	16:fixed	_
+17	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	fixed	16:fixed	_
 18-19	admirarlo	_	_	_	_	_	_	_	_
 18	admirar	admirar	VERB	vmn0000	VerbForm=Inf	12	conj	12:conj	Entity=(CESSCASTP1999010329c2-person-1-CorefType:ident,gstype:spec
 19	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	18	obj	18:obj	Entity=CESSCASTP1999010329c2)
@@ -356749,7 +356749,7 @@
 # text = O sea, que nada de cabezadas.
 # orig_file_sentence 109#8
 1	O	o	CCONJ	cc	ExtPos=CCONJ	5	cc	5:cc	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	que	que	SCONJ	cs	_	5	mark	5:mark	_
 5	nada	nada	PRON	pi0cs000	Number=Sing|PronType=Neg	0	root	0:root	_
@@ -357559,7 +357559,7 @@
 # text = O sea, que podría decirse que ese artículo incluso era catalanista.
 # orig_file_sentence 109#52
 1	O	o	CCONJ	cc	ExtPos=ADV	6	advmod	6:advmod	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	que	que	SCONJ	cs	_	6	mark	6:mark	_
 5	podría	poder	AUX	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	6	aux	6:aux	_
@@ -357800,7 +357800,7 @@
 1	-	-	PUNCT	fg	PunctType=Dash	9	punct	9:punct	_
 2	-	-	PUNCT	fg	PunctType=Dash	9	punct	9:punct	_
 3	O	o	CCONJ	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=O_sea|MWEPOS=CCONJ
-4	sea	sea	NOUN	_	_	3	fixed	3:fixed	SpaceAfter=No
+4	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	fixed	3:fixed	SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 6	que	que	SCONJ	cs	_	9	mark	9:mark	_
 7	eso	ese	PRON	pd0ns000	Number=Sing|PronType=Dem	9	nsubj	9:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP1999070126_ac44--1-gstype:gen)
@@ -360915,7 +360915,7 @@
 # text = O sea, lloraba el músico.
 # orig_file_sentence 095#15
 1	O	o	CCONJ	cc	ExtPos=ADV	4	advmod	4:advmod	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	lloraba	llorar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTP19990702151_ac4-person-2-CorefType:ident,gstype:spec
@@ -381122,7 +381122,7 @@
 16	oficiales	oficial	ADJ	aq0cp0	Number=Plur	15	amod	15:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	30	punct	30:punct	_
 18	no	no	ADV	rn	ExtPos=SCONJ|Polarity=Neg	30	mark	30:mark	MWE=no_sea_que|MWEPOS=SCONJ
-19	sea	sea	NOUN	_	_	18	fixed	18:fixed	_
+19	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	fixed	18:fixed	_
 20	que	que	SCONJ	cs	_	18	fixed	18:fixed	_
 21	alguien	alguien	PRON	pi0cs000	Number=Sing|PronType=Ind	30	nsubj	30:nsubj	ArgTem=arg0:agt|Entity=(NOCOREF:Gen--1-gstype:gen
 22	a	a	ADP	sps00	_	24	case	24:case	_
@@ -431456,7 +431456,7 @@
 # text = O sea, el agua es tan extraordinariamente importante que, negándola, es como peor se puede castigar al enemigo.
 # orig_file_sentence 121#50
 1	O	o	CCONJ	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	Entity=(CESSCASTP2000090244c2--2-CorefType:ident,gstype:gen,HomoDD
 5	agua	agua	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem|Entity=CESSCASTP2000090244c2)
@@ -437706,7 +437706,7 @@
 16	Concepción	Concepción	PROPN	_	_	15	flat	15:flat	Entity=NOCOREF:Spec.other)|SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	Entity=NOCOREF:Gen)
 18	o	o	CCONJ	cc	ExtPos=CCONJ	25	cc	25:cc	MWE=o_sea|MWEPOS=CCONJ
-19	sea	sea	NOUN	_	_	18	fixed	18:fixed	_
+19	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	fixed	18:fixed	_
 20	que	que	SCONJ	cs	_	25	mark	25:mark	_
 21	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	22:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
 22	virgen	virgen	PROPN	np00000	_	25	nsubj	25:nsubj	ArgTem=arg1:tem|MWE=virgen_María|MWEPOS=PROPN
@@ -445129,7 +445129,7 @@
 80	sostenido	sostenido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	79	amod	79:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 81	;	;	PUNCT	fx	PunctType=Semi	49	punct	49:punct	_
 82	o	o	CCONJ	cc	_	0	root	0:root	MWE=o_sea|MWEPOS=CCONJ
-83	sea	sea	NOUN	_	_	82	fixed	82:fixed	SpaceAfter=No
+83	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	82	fixed	82:fixed	SpaceAfter=No
 84	,	,	PUNCT	fc	PunctType=Comm	87	punct	87:punct	_
 85	que	que	SCONJ	cs	_	87	mark	87:mark	_
 86	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	87	expl:pass	87:expl:pass	_
@@ -480295,7 +480295,7 @@
 # text = O sea, niño, criatura, amor, vuelve, a casa por favor.
 # orig_file_sentence 087#92
 1	O	o	CCONJ	cc	ExtPos=CCONJ	4	cc	4:cc	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 4	niño,	niño,	PROPN	np00000	_	0	root	0:root	Entity=(CESSCASTP20010702129c7--1-CorefType:ident|MWE=niño,_criatura,_amor,_vuelve,_a_casa_por_favor|MWEPOS=PROPN
 5	criatura,	criatura,	PROPN	_	_	4	flat	4:flat	_
@@ -500475,7 +500475,7 @@
 # text = O sea: la opción del catedrático vale lo mismo que la del estudiante.
 # orig_file_sentence 140#84
 1	O	o	CCONJ	cc	ExtPos=ADV	9	advmod	9:advmod	MWE=O_sea|MWEPOS=CCONJ
-2	sea	sea	NOUN	_	_	1	fixed	1:fixed	SpaceAfter=No
+2	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	fixed	1:fixed	SpaceAfter=No
 3	:	:	PUNCT	fd	PunctType=Colo	1	punct	1:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	5:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 5	opción	opción	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem
@@ -512887,7 +512887,7 @@
 15	ganar	ganar	VERB	vmn0000	VerbForm=Inf	14	xcomp	14:xcomp	ArgTem=arg1:pat|SpaceAfter=No
 16	,	,	PUNCT	fc	PunctType=Comm	21	punct	21:punct	_
 17	ya	ya	ADV	cc	ExtPos=CCONJ	21	cc	21:cc	MWE=ya_sea|MWEPOS=CCONJ
-18	sea	sea	NOUN	_	_	17	fixed	17:fixed	_
+18	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	fixed	17:fixed	_
 19	en	en	ADP	sps00	_	21	case	21:case	_
 20	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	21:det	Entity=(CESSCASTP20020402101c10-place-2-CorefType:ident,gstype:spec
 21	Apostolos	Apostolos	PROPN	np00000	_	15	obl	15:obl	ArgTem=argM:loc|MWE=Apostolos_Nikolaidis|MWEPOS=PROPN
@@ -519162,7 +519162,7 @@
 4	platinas	platina	NOUN	ncfp000	Gender=Fem|Number=Plur	3	conj	3:conj	ArgTem=arg4:des|Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 6	o	o	CCONJ	cc	ExtPos=CCONJ	10	cc	10:cc	MWE=o_sea|MWEPOS=CCONJ
-7	sea	sea	NOUN	_	_	6	fixed	6:fixed	SpaceAfter=No
+7	sea	ser	AUX	vssp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	fixed	6:fixed	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	6	punct	6:punct	_
 9	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	10:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 10	sentinas	sentina	NOUN	ncfp000	Gender=Fem|Number=Plur	3	conj	3:conj	_
