@@ -34828,11 +34828,11 @@
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	Entity=(CESSCASTAA200012128504c1-organization-2-CorefType:ident,gstype:spec
 9	Grupo	Grupo	PROPN	np00000	_	6	obl:agent	6:obl:agent	ArgTem=arg0:agt|MWE=Grupo_Socialista|MWEPOS=PROPN
 10	Socialista	Socialista	PROPN	_	_	9	flat	9:flat	Entity=CESSCASTAA200012128504c1)
-11	conforme	conforme	ADJ	aq0cs0	ExtPos=ADP|Number=Sing	15	case	15:case	MWE=conforme_a|MWEPOS=ADP
-12	a	a	ADP	sps00	_	11	fixed	11:fixed	_
+11	conforme	conforme	ADJ	aq0cs0	Number=Sing	6	advmod	6:advmod	MWE=conforme_a|MWEPOS=ADP
+12	a	a	ADP	sps00	_	15	case	15:case	_
 13	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
 14	"	"	PUNCT	fe	PunctType=Quot	15	punct	15:punct	SpaceAfter=No
-15	necesidad	necesidad	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obl	6:obl	ArgTem=argM:adv
+15	necesidad	necesidad	NOUN	ncfs000	Gender=Fem|Number=Sing	11	obl	11:obl	ArgTem=argM:adv
 16	de	de	ADP	sps00	_	19	mark	19:mark	_
 17	que	que	SCONJ	cs	_	19	mark	19:mark	_
 18	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	19	expl:pv	19:expl:pv	_
@@ -44540,9 +44540,9 @@
 35	que	que	PRON	pr0cn000	PronType=Rel	42	nsubj	42:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP1999110132c68-organization-1-CorefType:ident,gstype:spec)
 36	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	42	cop	42:cop	SpaceAfter=No
 37	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
-38	con	con	ADP	sps00	ExtPos=ADV	42	advmod	42:advmod	MWE=con_creces|MWEPOS=ADV
-39	creces	creces	NOUN	_	_	38	fixed	38:fixed	SpaceAfter=No
-40	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
+38	con	con	ADP	sps00	_	39	case	39:case	MWE=con_creces|MWEPOS=ADV
+39	creces	creces	NOUN	_	_	42	obl	42:obl	SpaceAfter=No
+40	,	,	PUNCT	fc	PunctType=Comm	39	punct	39:punct	_
 41	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	42:det	Entity=(CESSCASTP1999110132c68-organization-2-CorefType:pred.definit,gstype:spec
 42	formación	formación	NOUN	ncfs000	Gender=Fem|Number=Sing	30	acl:relcl	30:acl:relcl	ArgTem=arg2:atr
 43	capaz	capaz	ADJ	aq0cs0	Number=Sing	42	amod	42:amod	_
