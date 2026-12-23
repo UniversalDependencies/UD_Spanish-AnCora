@@ -2668,19 +2668,19 @@
 # sent_id = 3LB-CAST-dc1-14-s9
 # text = Es más, incluso las propias plumas no son otra cosa que escamas modificadas, con los bordes deshilachados y desplegados, concluirían los más avezados.
 # orig_file_sentence 001#75
-1	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advmod	13:advmod	ArgTem=argM:adv|MWE=Es_más|MWEPOS=ADV
-2	más	más	ADV	_	Degree=Cmp	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
-4	incluso	incluso	ADV	rg	_	7	advmod	7:advmod	_
+1	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	ArgTem=argM:adv|MWE=Es_más|MWEPOS=ADV
+2	más	más	ADV	_	Degree=Cmp	11	advcl	11:advcl	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
+4	incluso	incluso	ADV	rg	_	11	advmod	11:advmod	_
 5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	7:det	_
 6	propias	propio	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Ind	7	det	7:det	_
-7	plumas	pluma	NOUN	ncfp000	Gender=Fem|Number=Plur	13	nsubj	13:nsubj	ArgTem=arg1:tem
-8	no	no	ADV	rn	Polarity=Neg	13	advmod	13:advmod	_
-9	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	13:cop	ArgTem=arg1:pat
-10	otra	otra	NOUN	rg	ExtPos=ADV	13	advmod	13:advmod	ArgTem=argM:adv|MWE=otra_cosa_que|MWEPOS=ADV
-11	cosa	cosa	NOUN	_	_	10	fixed	10:fixed	_
-12	que	que	SCONJ	cs	_	10	fixed	10:fixed	_
-13	escamas	escama	NOUN	ncfp000	Gender=Fem|Number=Plur	23	ccomp	23:ccomp	ArgTem=arg2:atr
+7	plumas	pluma	NOUN	ncfp000	Gender=Fem|Number=Plur	11	nsubj	11:nsubj	ArgTem=arg1:tem
+8	no	no	ADV	rn	Polarity=Neg	11	advmod	11:advmod	_
+9	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	ArgTem=arg1:pat
+10	otra	otro	DET	_	_	11	det	11:det	ArgTem=argM:adv|MWE=otra_cosa_que|MWEPOS=ADV
+11	cosa	cosa	NOUN	_	_	23	ccomp	23:ccomp	_
+12	que	que	SCONJ	cs	_	13	case	13:case	_
+13	escamas	escama	NOUN	ncfp000	Gender=Fem|Number=Plur	11	obl	11:obl	ArgTem=arg2:atr
 14	modificadas	modificado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	13	amod	13:amod	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
 16	con	con	ADP	sps00	_	18	case	18:case	_

@@ -43451,11 +43451,11 @@
 21	imaginar	imaginar	VERB	vmn0000	VerbForm=Inf	18	acl	18:acl	_
 22	por	por	ADP	sps00	_	23	case	23:case	ArgTem=argM:tmp|MWE=por_ahora|MWEPOS=ADV
 23	ahora	ahora	ADV	_	_	21	obl	21:obl	_
-24	otra	otra	NOUN	rg	ExtPos=ADV	28	advmod	28:advmod	Entity=(NOCOREF:Gen--5-gstype:gen|MWE=otra_cosa_que|MWEPOS=ADV
-25	cosa	cosa	NOUN	_	_	24	fixed	24:fixed	_
-26	que	que	SCONJ	cs	_	24	fixed	24:fixed	_
+24	otra	otro	DET	_	_	25	det	25:det	Entity=(NOCOREF:Gen--5-gstype:gen|MWE=otra_cosa_que|MWEPOS=ADV
+25	cosa	cosa	NOUN	_	_	21	obj	21:obj	_
+26	que	que	SCONJ	cs	_	28	case	28:case	_
 27	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Gen--2-gstype:gen
-28	monarquía	monarquía	NOUN	ncfs000	Gender=Fem|Number=Sing	21	obj	21:obj	ArgTem=arg1:pat
+28	monarquía	monarquía	NOUN	ncfs000	Gender=Fem|Number=Sing	21	obl	21:obl	ArgTem=arg1:pat
 29	fuerte	fuerte	ADJ	aq0cs0	Number=Sing	28	amod	28:amod	Entity=NOCOREF:Gen)NOCOREF:Gen)|SpaceAfter=No
 30	"	"	PUNCT	fe	PunctType=Quot	18	punct	18:punct	SpaceAfter=No
 31	,	,	PUNCT	fc	PunctType=Comm	18	punct	18:punct	_
