@@ -27096,14 +27096,14 @@
 1	Un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	_
 2	monstruo	monstruo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	_
 3	cuya	cuyo	DET	pr0fs000	Gender=Fem|Number=Sing|Poss=Yes|PronType=Rel	4	nmod	4:nmod	_
-4	morada	morada	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nsubj	11:nsubj	ArgTem=arg1:tem
-5	no	no	ADV	rn	Polarity=Neg	11	advmod	11:advmod	_
-6	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	11:cop	_
-7	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	11	advmod	11:advmod	ArgTem=argM:adv|MWE=otra_que|MWEPOS=ADV
-8	que	que	SCONJ	cs	_	7	fixed	7:fixed	_
+4	morada	morada	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nsubj	7:nsubj	ArgTem=arg1:tem
+5	no	no	ADV	rn	Polarity=Neg	7	advmod	7:advmod	_
+6	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	7:cop	_
+7	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	2	acl:relcl	2:acl:relcl	ArgTem=argM:adv|MWE=otra_que|MWEPOS=ADV
+8	que	que	SCONJ	cs	_	11	case	11:case	_
 9	nuestro	nuestro	DET	dp1msp	Gender=Masc|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	11	det	11:det	_
 10	propio	propio	ADJ	aq0ms0	Gender=Masc|Number=Sing	11	amod	11:amod	_
-11	subconsciente	subconsciente	NOUN	ncms000	Gender=Masc|Number=Sing	2	acl:relcl	2:acl:relcl	ArgTem=arg2:atr|SpaceAfter=No
+11	subconsciente	subconsciente	NOUN	ncms000	Gender=Masc|Number=Sing	7	obl	7:obl	ArgTem=arg2:atr|SpaceAfter=No
 12	:	:	PUNCT	fd	PunctType=Colo	16	punct	16:punct	_
 13	a	a	ADP	sps00	_	15	case	15:case	ArgTem=argM:adv|MWE=a_lo_mejor|MWEPOS=ADV
 14	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	15	det	15:det	_
@@ -123834,10 +123834,10 @@
 23	no	no	ADV	rn	Polarity=Neg	25	advmod	25:advmod	_
 24	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	25	expl	25:expl	ArgTem=arg2:ben|Entity=(CESSCASTA2000031814944c1-organization-1-CorefType:ident,gstype:spec)
 25	queda	quedar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	ccomp	13:ccomp	ArgTem=arg1:pat
-26	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	29	advmod	29:advmod	MWE=otra_salida_que|MWEPOS=ADV
-27	salida	salida	NOUN	_	_	26	fixed	26:fixed	_
-28	que	que	SCONJ	cs	_	26	fixed	26:fixed	_
-29	respetar	respetar	VERB	vmn0000	VerbForm=Inf	25	csubj	25:csubj	ArgTem=arg1:tem
+26	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	27	det	27:det	MWE=otra_salida_que|MWEPOS=ADV
+27	salida	salida	NOUN	_	Gender=Fem|Number=Sing	25	nsubj	25:nsubj	_
+28	que	que	SCONJ	cs	_	29	mark	29:mark	_
+29	respetar	respetar	VERB	vmn0000	VerbForm=Inf	27	acl	27:acl	ArgTem=arg1:tem
 30	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	31:det	Entity=(CESSCASTA2000031814944c5--2-CorefType:ident,gstype:gen
 31	acuerdo	acuerdo	NOUN	ncms000	Gender=Masc|Number=Sing	29	obj	29:obj	ArgTem=arg1:pat|Entity=CESSCASTA2000031814944c5)
 32	para	para	ADP	sps00	_	33	mark	33:mark	_
@@ -290827,7 +290827,7 @@
 14.1	_	_	PRON	p	_	_	_	15:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200010118697c6-person-1-CorefType:ident,gstype:spec)
 15	estuvo	estar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	acl:relcl	12:acl:relcl	_
 16	algo	algo	ADV	rg	_	17	advmod	17:advmod	Entity=(NOCOREF:Spec.number-number-5-gstype:spec
-17	más	más	ADV	rg	Degree=Cmp	20	advmod	20:advmod	_
+17	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	20	advmod	20:advmod	_
 18	de	de	ADP	sps00	_	17	fixed	17:fixed	_
 19	15	15	NUM	dn0000	NumForm=Digit|NumType=Card	20	nummod	20:nummod	_
 20	segundos	segundo	NOUN	ncmp000	Gender=Masc|Number=Plur	15	obl	15:obl	ArgTem=argM:tmp|Entity=NOCOREF:Spec.number)CESSCASTAA200010118697c8)|SpaceAfter=No
@@ -355447,17 +355447,17 @@
 # text = El origen de la actual situación no es otra que la improvisación y falta de coordinación a la hora de planificar con suficiente adelanto las necesidades de nuestra sociedad, tanto de médicos en general (somos el país europeo con mayor proporción de estos profesionales por número de habitantes) como del exceso de especialidades médicas existentes (somos después de Italia el que tiene mayor número) y también del número de especialistas en algunas de ellas, si bien es cierto que en algunos periodos han existido déficits.
 # orig_file_sentence 100#97
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-2	origen	origen	NOUN	ncms000	Gender=Masc|Number=Sing	12	nsubj	12:nsubj	ArgTem=arg1:tem
+2	origen	origen	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem
 3	de	de	ADP	sps00	_	6	case	6:case	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTP1999070118c1--3-CorefType:ident,gstype:gen
 5	actual	actual	ADJ	aq0cs0	Number=Sing	6	amod	6:amod	_
 6	situación	situación	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	2:nmod	Entity=CESSCASTP1999070118c1)NOCOREF:Gen)
-7	no	no	ADV	rn	Polarity=Neg	12	advmod	12:advmod	_
-8	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	12:cop	_
-9	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	12	advmod	12:advmod	MWE=otra_que|MWEPOS=ADV
-10	que	que	SCONJ	cs	_	9	fixed	9:fixed	_
+7	no	no	ADV	rn	Polarity=Neg	9	advmod	9:advmod	_
+8	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	9:cop	_
+9	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	0	root	0:root	MWE=otra_que|MWEPOS=ADV
+10	que	que	SCONJ	cs	_	12	case	12:case	_
 11	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	12:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
-12	improvisación	improvisación	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	0:root	ArgTem=arg2:atr|Cxn=Conditional-NeutralEpistemic|CxnElt=12:Conditional-NeutralEpistemic.Apodosis@p
+12	improvisación	improvisación	NOUN	ncfs000	Gender=Fem|Number=Sing	9	obl	9:obl	ArgTem=arg2:atr|Cxn=Conditional-NeutralEpistemic|CxnElt=12:Conditional-NeutralEpistemic.Apodosis@p
 13	y	y	CCONJ	cc	_	14	cc	14:cc	_
 14	falta	falta	NOUN	ncfs000	Gender=Fem|Number=Sing	12	conj	12:conj	_
 15	de	de	ADP	sps00	_	16	case	16:case	_
@@ -355543,7 +355543,7 @@
 91	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	92	aux	92:aux	_
 92	existido	existir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	86	csubj	86:csubj	ArgTem=arg1:tem
 93	déficits	déficit	NOUN	ncmp000	Gender=Masc|Number=Plur	92	nsubj	92:nsubj	ArgTem=arg1:tem|Entity=(NOCOREF:Gen--1-gstype:gen)|SpaceAfter=No
-94	.	.	PUNCT	fp	PunctType=Peri	12	punct	12:punct	_
+94	.	.	PUNCT	fp	PunctType=Peri	9	punct	9:punct	_
 
 # sent_id = CESS-CAST-P-19990701-18-s6
 # text = Como consecuencia ejercen como médicos especialistas dos poblaciones de formación distinta.

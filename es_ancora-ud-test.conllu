@@ -2668,8 +2668,8 @@
 # sent_id = 3LB-CAST-dc1-14-s9
 # text = Es más, incluso las propias plumas no son otra cosa que escamas modificadas, con los bordes deshilachados y desplegados, concluirían los más avezados.
 # orig_file_sentence 001#75
-1	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	ArgTem=argM:adv|MWE=Es_más|MWEPOS=ADV
-2	más	más	ADV	_	Degree=Cmp	11	advcl	11:advcl	SpaceAfter=No
+1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	ArgTem=argM:adv|MWE=Es_más|MWEPOS=ADV
+2	más	más	ADV	rg	Degree=Cmp	11	advcl	11:advcl	SpaceAfter=No
 3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	incluso	incluso	ADV	rg	_	11	advmod	11:advmod	_
 5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	7:det	_
