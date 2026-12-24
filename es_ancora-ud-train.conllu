@@ -353989,8 +353989,8 @@
 23.1	_	_	PRON	p	_	_	_	25:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP1999060219_ec1--1-CorefType:ident,gstype:gen)
 24	me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	25	expl:pv	25:expl:pv	_
 25	di	dar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	15	conj	15:conj	_
-26	de	de	ADP	sps00	ExtPos=ADV	25	advmod	25:advmod	ArgTem=argL:|MWE=de_baja|MWEPOS=ADV
-27	baja	baja	NOUN	_	_	26	fixed	26:fixed	_
+26	de	de	ADP	sps00	_	27	case	27:case	ArgTem=argL:|MWE=de_baja|MWEPOS=ADV
+27	baja	baja	NOUN	ncfs000	Gender=Fem|Number=Sing	25	obl:arg	25:obl:arg	_
 28	después	después	ADV	rg	_	25	advmod	25:advmod	ArgTem=argM:tmp
 29	de	de	ADP	sps00	_	32	case	32:case	_
 30	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	32:det	Entity=(NOCOREF:Gen--3-gstype:gen,HomoDD
