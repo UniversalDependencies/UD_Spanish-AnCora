@@ -2851,9 +2851,9 @@
 # sent_id = 3LB-CAST-d1-14-s7
 # text = De ahí que Clifford Luyk presentase alineaciones clásicas.
 # orig_file_sentence 001#69
-1	De	de	ADP	cs	ExtPos=SCONJ	6	mark	6:mark	MWE=De_ahí_que|MWEPOS=SCONJ
-2	ahí	ahí	ADV	_	_	1	fixed	1:fixed	_
-3	que	que	SCONJ	cs	_	1	fixed	1:fixed	_
+1	De	de	ADP	cs	_	2	case	2:case	MWE=De_ahí_que|MWEPOS=SCONJ
+2	ahí	ahí	ADV	rg	_	6	advmod	6:advmod	_
+3	que	que	SCONJ	cs	_	6	mark	6:mark	_
 4	Clifford	Clifford	PROPN	np0000p	_	6	nsubj	6:nsubj	ArgTem=arg0:agt|Entity=(NOCOREF:Spec.person-person-1-gstype:spec|MWE=Clifford_Luyk|MWEPOS=PROPN
 5	Luyk	Luyk	PROPN	_	_	4	flat	4:flat	Entity=NOCOREF:Spec.person)
 6	presentase	presentar	VERB	vmsi3s0	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	0:root	_

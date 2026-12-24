@@ -341060,9 +341060,9 @@
 15	de	de	ADP	sps00	_	16	case	16:case	ArgTem=argM:tmp|MWE=de_nuevo|MWEPOS=ADV
 16	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	14	obl	14:obl	SpaceAfter=No
 17	;	;	PUNCT	fx	PunctType=Semi	33	punct	33:punct	_
-18	de	de	ADP	cs	ExtPos=SCONJ	33	mark	33:mark	MWE=de_ahí_que|MWEPOS=SCONJ
-19	ahí	ahí	ADV	_	_	18	fixed	18:fixed	_
-20	que	que	SCONJ	cs	_	18	fixed	18:fixed	_
+18	de	de	ADP	cs	_	19	case	19:case	MWE=de_ahí_que|MWEPOS=SCONJ
+19	ahí	ahí	ADV	rg	_	33	advmod	33:advmod	_
+20	que	que	SCONJ	cs	_	33	mark	33:mark	_
 21	Joan	Joan	PROPN	np00000	_	33	nsubj	33:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTP1999040112c8-person-1-gstype:spec|MWE=Joan_Lerma|MWEPOS=PROPN
 22	Lerma	Lerma	PROPN	_	_	21	flat	21:flat	SpaceAfter=No
 23	,	,	PUNCT	fc	PunctType=Comm	24	punct	24:punct	_
@@ -370876,17 +370876,17 @@
 # orig_file_sentence 127#76
 1	Un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Gen--2-gstype:gen
 2	mundo	mundo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	0:root	_
-3	patas	patas	NOUN	rg	ExtPos=ADV	2	advmod	2:advmod	MWE=patas_arriba|MWEPOS=ADV
-4	arriba	arriba	NOUN	_	_	3	fixed	3:fixed	Entity=NOCOREF:Gen)|SpaceAfter=No
+3	patas	pata	NOUN	ncfp000	Gender=Fem|Number=Plur	2	nmod	2:nmod	MWE=patas_arriba|MWEPOS=ADV
+4	arriba	arriba	NOUN	rg	_	3	advmod	3:advmod	Entity=NOCOREF:Gen)|SpaceAfter=No
 5	,	,	PUNCT	fc	PunctType=Comm	7	punct	7:punct	_
 6	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	7:det	Entity=(NOCOREF:Gen--2-gstype:gen
 7	milagro	milagro	NOUN	ncms000	Gender=Masc|Number=Sing	2	appos	2:appos	_
 8	alemán	alemán	ADJ	aq0ms0	Gender=Masc|Number=Sing	7	amod	7:amod	_
 9	visto	visto	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	7	amod	7:amod	_
 10	escépticamente	escépticamente	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:adv|Entity=NOCOREF:Gen)|SpaceAfter=No
-11	,	,	PUNCT	fc	PunctType=Comm	12	punct	12:punct	_
-12	he	he	NOUN	rg	ExtPos=ADV	2	advmod	2:advmod	MWE=he_ahí|MWEPOS=ADV
-13	ahí	ahí	ADV	_	_	12	fixed	12:fixed	_
+11	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
+12	he	haber	AUX	vaip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	aux	15:aux	MWE=he_ahí|MWEPOS=ADV
+13	ahí	ahí	ADV	rg	_	15	advmod	15:advmod	_
 14	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	15:det	Entity=(CESSCASTP1999100159c14--2-gstype:gen,HomoDD
 15	nota	nota	NOUN	ncfs000	Gender=Fem|Number=Sing	2	appos	2:appos	_
 16	que	que	PRON	pr0cn000	PronType=Rel	17	obj	17:obj	ArgTem=arg1:pat|Entity=(CESSCASTP1999100159c14--1-CorefType:ident,gstype:gen)
