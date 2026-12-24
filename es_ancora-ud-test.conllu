@@ -2030,8 +2030,8 @@
 25	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	19:cop	ArgTem=argM:adv
 26	casi	casi	ADV	rg	_	27	advmod	27:advmod	_
 27	inevitable	inevitable	ADJ	aq0cs0	Number=Sing	19	nsubj	19:nsubj	ArgTem=arg2:atr
-28	en	en	ADP	cs	ExtPos=SCONJ	32	mark	32:mark	MWE=en_cuanto|MWEPOS=SCONJ
-29	cuanto	cuanto	PRON	_	PronType=Rel	28	fixed	28:fixed	_
+28	en	en	ADP	cs	_	29	case	29:case	MWE=en_cuanto|MWEPOS=SCONJ
+29	cuanto	cuanto	PRON	_	PronType=Rel	32	obl	32:obl	_
 30	uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	32	nsubj	32:nsubj	ArgTem=arg0:agt
 31	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	32	expl:pv	32:expl:pv	_
 32	acerca	acercar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	advcl	19:advcl	ArgTem=argM:tmp
@@ -22829,9 +22829,9 @@
 28	precios	precio	NOUN	ncmp000	Gender=Masc|Number=Plur	25	nmod	25:nmod	Entity=NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)
 29	y	y	CCONJ	cc	_	35	cc	35:cc	_
 30	que	que	PRON	pr0cn000	PronType=Rel	35	nsubj	35:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200002043836c18--1-CorefType:ident,gstype:gen)
-31	por	por	ADP	sps00	ExtPos=ADV	35	advmod	35:advmod	MWE=por_lo_tanto|MWEPOS=ADV
-32	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	31	fixed	31:fixed	_
-33	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	31	fixed	31:fixed	_
+31	por	por	ADP	sps00	_	33	case	33:case	MWE=por_lo_tanto|MWEPOS=ADV
+32	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	33	det	33:det	_
+33	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	35	obl	35:obl	_
 34	pude	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Typo=Yes|VerbForm=Fin	35	aux	35:aux	CorrectForm=puede
 35	hacer	hacer	VERB	vmn0000	VerbForm=Inf	22	conj	22:conj	_
 36	que	que	SCONJ	cs	_	39	mark	39:mark	_
@@ -26069,8 +26069,8 @@
 16	capacidad	capacidad	NOUN	ncfs000	Gender=Fem|Number=Sing	46	ccomp	46:ccomp	ArgTem=arg2:atr|Entity=NOCOREF:Gen)|SpaceAfter=No
 17	,	,	PUNCT	fc	PunctType=Comm	29	punct	29:punct	_
 18	y	y	CCONJ	cc	_	29	cc	29:cc	_
-19	en	en	ADP	cs	ExtPos=SCONJ	25	mark	25:mark	MWE=en_cuanto|MWEPOS=SCONJ
-20	cuanto	cuanto	PRON	_	PronType=Rel	19	fixed	19:fixed	_
+19	en	en	ADP	cs	_	20	case	20:case	MWE=en_cuanto|MWEPOS=SCONJ
+20	cuanto	cuanto	PRON	_	PronType=Rel	25	obl	25:obl	_
 21	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	22:det	Entity=(CESSCASTAA2000022823424c1-other-2-CorefType:ident,gstype:spec
 22	Hispasat	Hispasat	PROPN	np00000	_	25	nsubj	25:nsubj	ArgTem=arg1:tem|MWE=Hispasat_1C|MWEPOS=PROPN
 23	1C	1C	PROPN	np00000	_	22	flat	22:flat	Entity=CESSCASTAA2000022823424c1)
@@ -31764,8 +31764,8 @@
 34	delante	delante	ADV	rg	_	32	advmod	32:advmod	ArgTem=argM:loc
 35	de	de	ADP	sps00	_	36	case	36:case	_
 36	ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	34	obl	34:obl	Entity=(CESSCASTAA200007106482c17-person-1-CorefType:ident,gstype:spec)
-37	en	en	ADP	cs	ExtPos=SCONJ	39	mark	39:mark	MWE=en_cuanto|MWEPOS=SCONJ
-38	cuanto	cuanto	PRON	_	PronType=Rel	37	fixed	37:fixed	_
+37	en	en	ADP	cs	_	38	case	38:case	MWE=en_cuanto|MWEPOS=SCONJ
+38	cuanto	cuanto	PRON	_	PronType=Rel	39	obl	39:obl	_
 38.1	_	_	PRON	p	_	_	_	39:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA200007106482c16-person-1-CorefType:ident,gstype:spec)
 39	escuchó	escuchar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	30	advcl	30:advcl	ArgTem=argM:tmp
 40	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	41:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
@@ -61782,9 +61782,9 @@
 # sent_id = CESS-CAST-P-20020402-11-s5
 # text = Por lo tanto Israel quiere eliminarle política o físicamente para crear una situación caótica.
 # orig_file_sentence 011#41
-1	Por	por	ADP	sps00	ExtPos=ADV	5	advmod	5:advmod	MWE=Por_lo_tanto|MWEPOS=ADV
-2	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	fixed	1:fixed	_
-3	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	1	fixed	1:fixed	_
+1	Por	por	ADP	sps00	_	3	case	3:case	MWE=Por_lo_tanto|MWEPOS=ADV
+2	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	det	3:det	_
+3	tanto	tanto	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	5	obl	5:obl	_
 4	Israel	Israel	PROPN	np00000	_	5	nsubj	5:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2002040211c7-organization-1-gstype:spec)
 5	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 6-7	eliminarle	_	_	_	_	_	_	_	_
