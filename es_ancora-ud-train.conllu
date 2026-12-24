@@ -357620,9 +357620,9 @@
 5	camareros	camarero	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	7:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)
 6	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	7:expl:pv	ArgTem=arg1:pat
 7	dirigen	dirigir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	Cxn=Interrogative-WHInfo-Direct|CxnElt=7:Interrogative-WHInfo-Direct.Clause
-8	en	en	ADP	sps00	ExtPos=ADV	7	advmod	7:advmod	ArgTem=argM:mnr|MWE=en_voz_alta|MWEPOS=ADV
-9	voz	voz	NOUN	_	_	8	fixed	8:fixed	_
-10	alta	alta	NOUN	_	_	8	fixed	8:fixed	_
+8	en	en	ADP	sps00	_	9	case	9:case	ArgTem=argM:mnr|MWE=en_voz_alta|MWEPOS=ADV
+9	voz	voz	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obl	7:obl	_
+10	alta	alto	ADJ	aq0fs0	Gender=Fem|Number=Sing	9	amod	9:amod	_
 11	a	a	ADP	sps00	_	13	case	13:case	_
 12	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	13:det	Entity=(CESSCASTP1999070126_ac38--2-gstype:gen,HomoDD
 13	espías	espía	NOUN	nccp000	Number=Plur	7	obl:arg	7:obl:arg	ArgTem=arg2:ben|Entity=CESSCASTP1999070126_ac38)
@@ -361270,8 +361270,8 @@
 28	Gràcia	Gràcia	PROPN	np00000	_	21	nmod	21:nmod	Entity=(NOCOREF:Spec.location-place-1-gstype:spec)CESSCASTP1999070286c2)CESSCASTP1999070286c6)
 29	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	30	aux:pass	30:aux:pass	_
 30	dados	dar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	0:root	_
-31	de	de	ADP	sps00	ExtPos=ADV	30	advmod	30:advmod	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
-32	alta	alta	NOUN	_	_	31	fixed	31:fixed	_
+31	de	de	ADP	sps00	_	32	case	32:case	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
+32	alta	alta	NOUN	ncfs000	Gender=Fem|Number=Sing	30	obl:arg	30:obl:arg	_
 33	ayer	ayer	ADV	rg	_	30	advmod	30:advmod	ArgTem=argM:tmp
 34	después	después	ADV	rg	_	30	advmod	30:advmod	ArgTem=argM:tmp
 35	de	de	ADP	sps00	_	39	case	39:case	_
@@ -466540,8 +466540,8 @@
 1	Todos	todo	PRON	pi0mp000	Gender=Masc|Number=Plur|PronType=Tot	3	nsubj:pass	3:nsubj:pass	ArgTem=arg1:pat|Entity=(CESSCASTP2001050169c11_PLUS_CESSCASTP2001050169c17--1-CorefType:ident,gstype:gen)|SplitAnte=CESSCASTP2001050169c11<CESSCASTP2001050169c11_PLUS_CESSCASTP2001050169c17,CESSCASTP2001050169c17<CESSCASTP2001050169c11_PLUS_CESSCASTP2001050169c17
 2	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	aux:pass	3:aux:pass	_
 3	dados	dar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	0:root	_
-4	de	de	ADP	sps00	ExtPos=ADV	3	advmod	3:advmod	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
-5	alta	alta	NOUN	_	_	4	fixed	4:fixed	_
+4	de	de	ADP	sps00	_	5	case	5:case	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
+5	alta	alta	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl:arg	3:obl:arg	_
 6	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	7	nmod	7:nmod	_
 7	después	después	ADV	rg	_	3	advmod	3:advmod	ArgTem=argM:tmp|SpaceAfter=No
 8	.	.	PUNCT	fp	PunctType=Peri	3	punct	3:punct	_

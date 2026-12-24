@@ -62062,8 +62062,8 @@
 3	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	5:aux:pass	_
 4	ayer	ayer	ADV	rg	_	5	advmod	5:advmod	ArgTem=argM:tmp
 5	dados	dar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	0:root	_
-6	de	de	ADP	sps00	ExtPos=ADV	5	advmod	5:advmod	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
-7	alta	alta	NOUN	_	_	6	fixed	6:fixed	SpaceAfter=No
+6	de	de	ADP	sps00	_	7	case	7:case	ArgTem=argL:|MWE=de_alta|MWEPOS=ADV
+7	alta	alta	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obl:arg	5:obl:arg	SpaceAfter=No
 8	,	,	PUNCT	fc	PunctType=Comm	14	punct	14:punct	_
 9	por	por	ADP	sps00	_	14	mark	14:mark	_
 10	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	14	det	14:det	Entity=(NOCOREF:Gen--5-gstype:gen
