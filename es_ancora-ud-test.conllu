@@ -41915,9 +41915,9 @@
 7	estaba	estar	AUX	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	cop	8:cop	ArgTem=arg1:pat
 8	tan	tanto	ADV	rg	_	4	ccomp	4:ccomp	ArgTem=arg2:atr
 9	"	"	PUNCT	fe	PunctType=Quot	10	punct	10:punct	SpaceAfter=No
-10	fuera	fuera	NOUN	rg	ExtPos=ADV	8	advmod	8:advmod	MWE=fuera_de_sí|MWEPOS=ADV
-11	de	de	ADP	sps00	_	10	fixed	10:fixed	_
-12	sí	sí	NOUN	_	_	10	fixed	10:fixed	SpaceAfter=No
+10	fuera	fuera	ADV	rg	_	8	advmod	8:advmod	MWE=fuera_de_sí|MWEPOS=ADV
+11	de	de	ADP	sps00	_	12	case	12:case	_
+12	sí	él	PRON	pp3cno00	Case=Acc|Person=3|PrepCase=Pre|PronType=Prs|Reflex=Yes	10	obl	10:obl	SpaceAfter=No
 13	"	"	PUNCT	fe	PunctType=Quot	10	punct	10:punct	_
 14	por	por	ADP	sps00	_	17	mark	17:mark	_
 15	lo	él	PRON	da0ns0	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Dem	17	nsubj	17:nsubj	Entity=(NOCOREF:Gen--4-gstype:gen
