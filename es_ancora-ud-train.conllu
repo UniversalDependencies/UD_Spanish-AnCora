@@ -26009,9 +26009,9 @@
 16	ser	ser	AUX	vsn0000	VerbForm=Inf	17	cop	17:cop	_
 17	excesivo	excesivo	ADJ	aq0ms0	Gender=Masc|Number=Sing	14	xcomp	14:xcomp	ArgTem=arg2:atr|SpaceAfter=No
 18	,	,	PUNCT	fc	PunctType=Comm	22	punct	22:punct	_
-19	por	por	ADP	cs	ExtPos=SCONJ	22	mark	22:mark	MWE=por_más_que|MWEPOS=SCONJ
-20	más	más	ADV	_	Degree=Cmp	19	fixed	19:fixed	_
-21	que	que	SCONJ	cs	_	19	fixed	19:fixed	_
+19	por	por	ADP	sps00	_	20	case	20:case	MWE=por_más_que|MWEPOS=SCONJ
+20	más	más	ADV	_	Degree=Cmp	22	advmod	22:advmod	_
+21	que	que	SCONJ	cs	_	22	mark	22:mark	_
 22	haya	haber	VERB	vasp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	17:advcl	Cxn=Existential-HavePred
 23	muchísimos	muchísimo	DET	di0mp0	Degree=Abs|Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	24	det	24:det	_
 24	rasgos	rasgo	NOUN	ncmp000	Gender=Masc|Number=Plur	22	obj	22:obj	ArgTem=arg1:tem|CxnElt=22:Existential-HavePred.Pivot@f
@@ -59066,7 +59066,7 @@
 33	guerra	guerra	NOUN	ncfs000	Gender=Fem|Number=Sing	31	nmod	31:nmod	_
 34	de	de	ADP	sps00	_	36	case	36:case	_
 35	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	36	det	36:det	Entity=(NOCOREF:Spec.other-other-2-gstype:spec
-36	Galaxias	Galaxias	PROPN	np0000a	_	33	nmod	33:nmod	Entity=NOCOREF:Spec.other)
+36	Galaxias	galaxia	NOUN	ncfp000	Gender=Fem|Number=Plur	33	nmod	33:nmod	Entity=NOCOREF:Spec.other)
 37	en	en	ADP	sps00	_	39	case	39:case	_
 38	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	39	det	39:det	ArgTem=argM:loc
 39	que	que	PRON	pr0cn000	PronType=Rel	40	obl	40:obl	_
@@ -59074,9 +59074,9 @@
 41	armas	arma	NOUN	ncfp000	Gender=Fem|Number=Plur	40	obj	40:obj	ArgTem=arg1:pat
 42	cada	cada	DET	di0cs0	Number=Sing|PronType=Tot	43	det	43:det	_
 43	vez	vez	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	_
-44	más	más	ADV	rg	Degree=Cmp|ExtPos=ADV	47	advmod	47:advmod	ArgTem=argM:adv|MWE=más_y_más|MWEPOS=ADV
-45	y	y	CCONJ	_	_	44	fixed	44:fixed	_
-46	más	más	ADV	_	Degree=Cmp	44	fixed	44:fixed	_
+44	más	más	ADV	rg	Degree=Cmp	47	advmod	47:advmod	ArgTem=argM:adv|MWE=más_y_más|MWEPOS=ADV
+45	y	y	CCONJ	cc	_	46	cc	46:cc	_
+46	más	más	ADV	rg	Degree=Cmp	44	conj	44:conj	_
 47	sofisticadas	sofisticado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	41	amod	41:amod	SpaceAfter=No
 48	.	.	PUNCT	fp	PunctType=Peri	5	punct	5:punct	_
 
@@ -73356,9 +73356,9 @@
 42	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	cop	43:cop	_
 43	obvio	obvio	ADJ	aq0ms0	Gender=Masc|Number=Sing	29	conj	29:conj	ArgTem=arg2:atr
 44	que	que	SCONJ	cs	_	51	mark	51:mark	_
-45	por	por	ADP	cs	ExtPos=SCONJ	49	mark	49:mark	MWE=por_más_que|MWEPOS=SCONJ
-46	más	más	ADV	_	Degree=Cmp	45	fixed	45:fixed	_
-47	que	que	SCONJ	cs	_	45	fixed	45:fixed	_
+45	por	por	ADP	sps00	_	46	case	46:case	MWE=por_más_que|MWEPOS=SCONJ
+46	más	más	ADV	rg	Degree=Cmp	49	advmod	49:advmod	_
+47	que	que	SCONJ	cs	_	49	mark	49:mark	_
 48	les	él	PRON	pp3cpa00	Case=Dat|Number=Plur|Person=3|PronType=Prs	49	obl:arg	49:obl:arg	ArgTem=arg1:pat
 49	zurren	zurrir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	51	advcl	51:advcl	_
 50	nunca	nunca	ADV	rg	_	51	advmod	51:advmod	ArgTem=argM:tmp
@@ -74747,9 +74747,9 @@
 # sent_id = 3LB-CAST-e2-1-s5
 # text = Es más, la - herencia social - llegaría a ser una - herencia histórica - común a toda la humanidad.
 # orig_file_sentence 022#20
-1	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	advmod	9:advmod	MWE=Es_más|MWEPOS=ADV
-2	más	más	ADV	_	Degree=Cmp	1	fixed	1:fixed	SpaceAfter=No
-3	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
+1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	MWE=Es_más|MWEPOS=ADV
+2	más	más	ADV	rg	Degree=Cmp	9	advmod	9:advmod	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
 4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	_
 5	-	-	PUNCT	fg	PunctType=Dash	4	punct	4:punct	_
 6	herencia	herencia	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem
@@ -81341,19 +81341,19 @@
 29	de	de	ADP	sps00	_	31	case	31:case	_
 30	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	31:det	_
 31	mercancía	mercancía	NOUN	ncfs000	Gender=Fem|Number=Sing	28	nmod	28:nmod	_
-32	-	-	PUNCT	fg	PunctType=Dash	34	punct	34:punct	SpaceAfter=No
-33	,	,	PUNCT	fc	PunctType=Comm	34	punct	34:punct	_
-34	de	de	ADP	cs	ExtPos=SCONJ	44	mark	44:mark	MWE=de_tal_forma_que|MWEPOS=SCONJ
-35	tal	tal	NOUN	_	_	34	fixed	34:fixed	_
-36	forma	forma	NOUN	_	_	34	fixed	34:fixed	_
-37	que	que	SCONJ	cs	_	34	fixed	34:fixed	_
+32	-	-	PUNCT	fg	PunctType=Dash	36	punct	36:punct	SpaceAfter=No
+33	,	,	PUNCT	fc	PunctType=Comm	36	punct	36:punct	_
+34	de	de	ADP	sps00	_	36	case	36:case	MWE=de_tal_forma_que|MWEPOS=SCONJ
+35	tal	tal	DET	_	_	36	det	36:det	_
+36	forma	forma	NOUN	ncfs000	Gender=Fem|Number=Sing	26	obl	26:obl	_
+37	que	que	SCONJ	cs	_	44	mark	44:mark	_
 38	-	-	PUNCT	fg	PunctType=Dash	39	punct	39:punct	_
 39	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	40	det	40:det	_
 40	días	día	NOUN	ncmp000	Gender=Masc|Number=Plur	26	obl	26:obl	ArgTem=argM:adv
 41	buenos	buen	ADJ	aq0mp0	Gender=Masc|Number=Plur	40	amod	40:amod	_
 42	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	26	expl:pass	26:expl:pass	_
 43	pueden	poder	AUX	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	aux	26:aux	_
-44	ofrecer	ofrecer	VERB	vmn0000	VerbForm=Inf	26	xcomp	26:xcomp	ArgTem=argM:adv
+44	ofrecer	ofrecer	VERB	vmn0000	VerbForm=Inf	36	acl	36:acl	ArgTem=argM:adv
 45	hasta	hasta	ADV	rg	_	47	advmod	47:advmod	_
 46	20	20	NUM	dn0000	NumForm=Digit|NumType=Card	47	nummod	47:nummod	_
 47	clases	clase	NOUN	ncfp000	Gender=Fem|Number=Plur	26	nsubj	26:nsubj	ArgTem=arg1:pat
@@ -84691,19 +84691,19 @@
 # text = El PRESIDENTE DEL GOBIERNO ya es un superviviente, por más que se empeñe en seguir en Moncloa.
 # orig_file_sentence 025#17
 1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	2:det	Entity=(NOCOREF:Spec.person-person-2-gstype:spec
-2	PRESIDENTE	PRESIDENTE	PROPN	np0000p	_	9	nsubj	9:nsubj	ArgTem=arg1:tem|MWE=PRESIDENTE_DEL_GOBIERNO|MWEPOS=PROPN
+2	PRESIDENTE	presidente	NOUN	ncms000	Gender=Masc|Number=Sing	9	nsubj	9:nsubj	ArgTem=arg1:tem|MWE=PRESIDENTE_DEL_GOBIERNO|MWEPOS=PROPN
 3-4	DEL	_	_	_	_	_	_	_	_
 3	DE	de	ADP	sps00	_	5	case	5:case	_
 4	EL	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	5:det	_
-5	GOBIERNO	gobierno	NOUN	ncms000	Gender=Masc|Number=Sing	2	flat	2:flat	Entity=NOCOREF:Spec.person)
+5	GOBIERNO	gobierno	NOUN	ncms000	Gender=Masc|Number=Sing	2	nmod	2:nmod	Entity=NOCOREF:Spec.person)
 6	ya	ya	ADV	rg	_	9	advmod	9:advmod	ArgTem=argM:tmp
 7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	9:cop	_
 8	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	9:det	_
 9	superviviente	superviviente	NOUN	nccs000	Number=Sing	0	root	0:root	ArgTem=arg2:atr|SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	15	punct	15:punct	_
-11	por	por	ADP	cs	ExtPos=SCONJ	15	mark	15:mark	MWE=por_más_que|MWEPOS=SCONJ
-12	más	más	ADV	_	Degree=Cmp	11	fixed	11:fixed	_
-13	que	que	SCONJ	cs	_	11	fixed	11:fixed	_
+11	por	por	ADP	sps00	_	12	case	12:case	MWE=por_más_que|MWEPOS=SCONJ
+12	más	más	ADV	rg	Degree=Cmp	15	advmod	15:advmod	_
+13	que	que	SCONJ	cs	_	15	mark	15:mark	_
 14	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	15:expl:pv	_
 15	empeñe	empeñar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	9:advcl	_
 16	en	en	ADP	sps00	_	17	mark	17:mark	_
@@ -223010,9 +223010,9 @@
 7	protagoniza	protagonizar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 8	también	también	ADV	rg	_	7	advmod	7:advmod	_
 9	secuencias	secuencia	NOUN	ncfp000	Gender=Fem|Number=Plur	7	obj	7:obj	ArgTem=arg1:pat|Entity=(NOCOREF:Gen--1-gstype:gen
-10	de	de	ADP	sps00	ExtPos=ADV	13	advmod	13:advmod	MWE=de_lo_más|MWEPOS=ADV
-11	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	10	fixed	10:fixed	_
-12	más	más	ADV	_	Degree=Cmp	10	fixed	10:fixed	_
+10	de	de	ADP	sps00	_	12	case	12:case	MWE=de_lo_más|MWEPOS=ADV
+11	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	12	det	12:det	_
+12	más	más	ADV	rg	Degree=Cmp	13	advmod	13:advmod	_
 13	variopintas	variopinto	ADJ	aq0fp0	Gender=Fem|Number=Plur	9	amod	9:amod	Entity=NOCOREF:Gen)|SpaceAfter=No
 14	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_
 
@@ -241027,9 +241027,9 @@
 # text = "Es más, si nosotros no llegamos a pinchar ante el Racing estaríamos ahora segundos luchando por la Liga".
 # orig_file_sentence 062#38
 1	"	"	PUNCT	fe	PunctType=Quot	16	punct	16:punct	SpaceAfter=No
-2	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advmod	16:advmod	MWE=Es_más|MWEPOS=ADV
-3	más	más	ADV	_	Degree=Cmp	2	fixed	2:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
+2	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	3:cop	MWE=Es_más|MWEPOS=ADV
+3	más	más	ADV	rg	Degree=Cmp	16	advmod	16:advmod	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	si	si	SCONJ	cs	_	8	mark	8:mark	_
 6	nosotros	yo	PRON	pp1mp000	Case=Acc,Nom|Gender=Masc|Number=Plur|Person=1|PronType=Prs	8	nsubj	8:nsubj	ArgTem=arg1:tem|Entity=(CESSCASTAA200005053286c6-organization-1-CorefType:ident,gstype:spec)
 7	no	no	ADV	rn	Polarity=Neg	8	advmod	8:advmod	_
@@ -283120,12 +283120,12 @@
 # sent_id = CESS-CAST-AA-20000929-24933-s7
 # text = De igual forma que el C5, que se sitúa entre el Xantia, con el que convivirá, y el XM, que desaparece, el futuro modelo C3, cuyo lanzamiento se producirá en el 2002, se situará entre el Saxo y el Xsara, sin llegar a sustituir al primero.
 # orig_file_sentence 059#93
-1	De	de	ADP	cs	ExtPos=SCONJ	6	mark	6:mark	MWE=De_igual_forma_que|MWEPOS=SCONJ
-2	igual	igual	ADJ	_	_	1	fixed	1:fixed	_
-3	forma	forma	NOUN	_	_	1	fixed	1:fixed	_
-4	que	que	SCONJ	cs	_	1	fixed	1:fixed	_
+1	De	de	ADP	sps00	_	3	case	3:case	MWE=De_igual_forma_que|MWEPOS=SCONJ
+2	igual	igual	ADJ	aq0cs0	_	3	amod	3:amod	_
+3	forma	forma	NOUN	ncfs000	Gender=Fem|Number=Sing	41	obl	41:obl	_
+4	que	que	SCONJ	cs	_	6	case	6:case	_
 5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	6:det	Entity=(CESSCASTAA2000092924933c10-other-2-CorefType:ident,gstype:spec
-6	C5	C5	PROPN	np00000	_	41	obl	41:obl	ArgTem=argM:mnr|SpaceAfter=No
+6	C5	C5	PROPN	np00000	_	2	obl	2:obl	ArgTem=argM:mnr|SpaceAfter=No
 7	,	,	PUNCT	fc	PunctType=Comm	10	punct	10:punct	_
 8	que	que	PRON	pr0cn000	PronType=Rel	10	nsubj	10:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTAA2000092924933c10-other-1-CorefType:ident,gstype:spec)
 9	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	10	expl:pv	10:expl:pv	_
@@ -325556,15 +325556,15 @@
 27	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	28:det	Entity=(NOCOREF:Spec.organization-organization-2-gstype:spec
 28	embajada	embajada	NOUN	ncfs000	Gender=Fem|Number=Sing	25	nmod	25:nmod	_
 29	británica	británico	ADJ	aq0fs0	Gender=Fem|Number=Sing	28	amod	28:amod	Entity=NOCOREF:Spec.organization)NOCOREF:Gen)NOCOREF:Gen)NOCOREF:Gen)CESSCASTP1998120227c5)|SpaceAfter=No
-30	,	,	PUNCT	fc	PunctType=Comm	38	punct	38:punct	_
-31	construida	construido	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	38	xcomp	38:xcomp	_
-32	de	de	ADP	cs	ExtPos=SCONJ	38	mark	38:mark	MWE=de_tal_forma_que|MWEPOS=SCONJ
-33	tal	tal	NOUN	_	_	32	fixed	32:fixed	_
-34	forma	forma	NOUN	_	_	32	fixed	32:fixed	_
-35	que	que	SCONJ	cs	_	32	fixed	32:fixed	_
+30	,	,	PUNCT	fc	PunctType=Comm	31	punct	31:punct	_
+31	construida	construido	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	16	amod	16:amod	_
+32	de	de	ADP	sps00	_	34	case	34:case	MWE=de_tal_forma_que|MWEPOS=SCONJ
+33	tal	tal	DET	_	_	34	det	34:det	_
+34	forma	forma	NOUN	ncfs000	Gender=Fem|Number=Sing	31	obl	31:obl	_
+35	que	que	SCONJ	cs	_	38	mark	38:mark	_
 36	sólo	sólo	ADV	rg	_	38	advmod	38:advmod	_
 37	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	38	obl:arg	38:obl:arg	ArgTem=arg2:exp|Entity=(CESSCASTP1998120227c6--1-CorefType:ident,gstype:gen)
-38	faltaba	faltar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	12	advcl	12:advcl	ArgTem=argM:mnr
+38	faltaba	faltar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	34	acl	34:acl	ArgTem=argM:mnr
 39	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	40:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 40	explosivo	explosivo	NOUN	ncms000	Gender=Masc|Number=Sing	38	nsubj	38:nsubj	ArgTem=arg1:tem|Entity=NOCOREF:Gen)|SpaceAfter=No
 41	.	.	PUNCT	fp	PunctType=Peri	12	punct	12:punct	_
@@ -463510,8 +463510,8 @@
 21	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	22:det	Entity=(CESSCASTP2001040210_ac8--2-gstype:gen,HomoDD
 22	depredadores	depredador	NOUN	ncmp000	Gender=Masc|Number=Plur	19	nmod	19:nmod	ArgTem=arg2:loc|Entity=CESSCASTP2001040210_ac8)|SpaceAfter=No
 23	:	:	PUNCT	fd	PunctType=Colo	26	punct	26:punct	_
-24	que	que	SCONJ	cs	ExtPos=SCONJ	26	mark	26:mark	ArgTem=argM:adv|MWE=que_más|MWEPOS=ADV
-25	más	más	ADV	_	Degree=Cmp	24	fixed	24:fixed	_
+24	que	que	PRON	_	PronType=Rel	26	obj	26:obj	ArgTem=argM:adv|MWE=que_más|MWEPOS=ADV
+25	más	más	ADV	rg	Degree=Cmp	24	advmod	24:advmod	_
 26	da	dar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	9:advcl	_
 27	que	que	SCONJ	cs	_	28	mark	28:mark	_
 27.1	_	_	PRON	p	_	_	_	28:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTP2001040210_ac8--1-CorefType:ident,gstype:gen)

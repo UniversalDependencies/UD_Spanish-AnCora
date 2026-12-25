@@ -40447,9 +40447,9 @@
 # text = "Es más, será estupendo caminar por Sidney.
 # orig_file_sentence 011#54
 1	"	"	PUNCT	fe	PunctType=Quot	6	punct	6:punct	SpaceAfter=No
-2	Es	ser	AUX	vsip3s0	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advmod	6:advmod	MWE=Es_más|MWEPOS=ADV
-3	más	más	ADV	_	Degree=Cmp	2	fixed	2:fixed	SpaceAfter=No
-4	,	,	PUNCT	fc	PunctType=Comm	2	punct	2:punct	_
+2	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	3:cop	MWE=Es_más|MWEPOS=ADV
+3	más	más	ADV	rg	Degree=Cmp	6	parataxis	6:parataxis	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	3:punct	_
 5	será	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	6	cop	6:cop	ArgTem=arg1:pat
 6	estupendo	estupendo	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	0:root	ArgTem=arg2:atr
 7	caminar	caminar	VERB	vmn0000	VerbForm=Inf	6	csubj	6:csubj	ArgTem=arg1:tem

@@ -8983,7 +8983,7 @@
 21	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	23:det	Entity=(NOCOREF:Gen--3-gstype:gen
 22	solo	solo	ADJ	aq0ms0	Gender=Masc|Number=Sing	23	amod	23:amod	_
 23	partido	partido	NOUN	ncms000	Gender=Masc|Number=Sing	15	obl	15:obl	ArgTem=argM:loc|Entity=NOCOREF:Gen)
-24	que	que	SCONJ	cs	_	27	mark	27:mark	_
+24	que	que	SCONJ	cs	_	25	mark	25:mark	_
 25	tener	tener	VERB	vmn0000	VerbForm=Inf	14	advcl	14:advcl	_
 26	que	que	SCONJ	cs	_	27	mark	27:mark	_
 27-28	enfrentarse	_	_	_	_	_	_	_	_
@@ -9001,17 +9001,17 @@
 37	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	38	det	38:det	Entity=(CESSCASTA2000021713959c4--2-CorefType:ident,gstype:gen,HomoDD
 38	semifinales	semifinal	NOUN	ncfp000	Gender=Fem|Number=Plur	27	obl	27:obl	ArgTem=argM:tmp|SpaceAfter=No
 39	,	,	PUNCT	fc	PunctType=Comm	41	punct	41:punct	_
-40	donde	donde	ADV	pr000000	PronType=Rel	43	advmod	43:advmod	ArgTem=argM:loc|Entity=(CESSCASTA2000021713959c4--1-CorefType:ident,gstype:gen)
+40	donde	donde	ADV	pr000000	PronType=Rel	41	advmod	41:advmod	ArgTem=argM:loc|Entity=(CESSCASTA2000021713959c4--1-CorefType:ident,gstype:gen)
 40.1	_	_	PRON	p	_	_	_	41:nsubj	ArgTem=arg0:agt|Entity=(CESSCASTA2000021713959c2_PLUS_CESSCASTA2000021713959c3-other-1-CorefType:ident,gstype:spec)
 41	tendrían	tener	VERB	vmic3p0	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	38	acl:relcl	38:acl:relcl	_
 42	que	que	SCONJ	cs	_	43	mark	43:mark	_
 43	disputar	disputar	VERB	vmn0000	VerbForm=Inf	41	xcomp	41:xcomp	_
 44	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	45	det	45:det	Entity=(CESSCASTA2000021713959c6--2-gstype:gen
 45	eliminatoria	eliminatoria	NOUN	ncfs000	Gender=Fem|Number=Sing	43	obj	43:obj	ArgTem=arg1:pat
-46	de	de	ADP	sps00	ExtPos=ADV	45	advmod	45:advmod	MWE=de_ida_y_vuelta|MWEPOS=ADV
-47	ida	ida	NOUN	_	_	46	fixed	46:fixed	_
-48	y	y	CCONJ	_	_	46	fixed	46:fixed	_
-49	vuelta	vuelta	NOUN	_	_	46	fixed	46:fixed	Entity=CESSCASTA2000021713959c6)CESSCASTA2000021713959c4)NOCOREF:Gen)|SpaceAfter=No
+46	de	de	ADP	sps00	_	47	case	47:case	MWE=de_ida_y_vuelta|MWEPOS=ADV
+47	ida	ida	NOUN	ncfs000	Gender=Fem|Number=Sing	45	nmod	45:nmod	_
+48	y	y	CCONJ	cc	_	49	cc	49:cc	_
+49	vuelta	vuelta	NOUN	ncfs000	Gender=Fem|Number=Sing	47	conj	47:conj	Entity=CESSCASTA2000021713959c6)CESSCASTA2000021713959c4)NOCOREF:Gen)|SpaceAfter=No
 50	.	.	PUNCT	fp	PunctType=Peri	7	punct	7:punct	_
 
 # sent_id = CESS-CAST-A-20000217-13959-s3
