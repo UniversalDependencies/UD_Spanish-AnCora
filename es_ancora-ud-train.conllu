@@ -57334,11 +57334,11 @@
 18	durante	durante	ADP	sps00	_	20	case	20:case	_
 19	varios	varios	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Ind	20	det	20:det	_
 20	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	23	obl	23:obl	SpaceAfter=No
-21	,	,	PUNCT	fc	PunctType=Comm	20	punct	20:punct	_
-22	incluso	incluso	ADV	rg	_	23	advmod	23:advmod	_
-23	de	de	ADP	sps00	ExtPos=ADV	17	advmod	17:advmod	ArgTem=argM:tmp|MWE=de_por_vida|MWEPOS=ADV
-24	por	por	ADP	sps00	_	23	fixed	23:fixed	_
-25	vida	vida	NOUN	_	_	23	fixed	23:fixed	SpaceAfter=No
+21	,	,	PUNCT	fc	PunctType=Comm	25	punct	25:punct	_
+22	incluso	incluso	ADV	rg	_	25	advmod	25:advmod	_
+23	de	de	ADP	sps00	_	25	case	25:case	ArgTem=argM:tmp|MWE=de_por_vida|MWEPOS=ADV
+24	por	por	ADP	sps00	_	25	case	25:case	_
+25	vida	vida	NOUN	ncfs000	Gender=Fem|Number=Sing	17	obl	17:obl	SpaceAfter=No
 26	.	.	PUNCT	fp	PunctType=Peri	17	punct	17:punct	_
 
 # global.Entity = eid-etype-head-other
@@ -88553,9 +88553,9 @@
 4	que	que	PRON	pr0cn000	PronType=Rel	6	nsubj	6:nsubj	ArgTem=arg0:cau
 5	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	6	obj	6:obj	ArgTem=arg1:tem
 6	perturbara	perturbar	VERB	vmsi3s0	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	acl:relcl	3:acl:relcl	_
-7	de	de	ADP	sps00	ExtPos=ADV	6	advmod	6:advmod	ArgTem=argM:tmp|MWE=de_por_vida|MWEPOS=ADV
-8	por	por	ADP	sps00	_	7	fixed	7:fixed	_
-9	vida	vida	NOUN	_	_	7	fixed	7:fixed	SpaceAfter=No
+7	de	de	ADP	sps00	_	9	case	9:case	ArgTem=argM:tmp|MWE=de_por_vida|MWEPOS=ADV
+8	por	por	ADP	sps00	_	9	case	9:case	_
+9	vida	vida	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obl	6:obl	SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	1	punct	1:punct	_
 11	éste	este	PRON	pd0ms000	Gender=Masc|Number=Sing|PronType=Dem	12	nsubj	12:nsubj	ArgTem=arg0:agt
 12	apresuró	apresurar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -190086,9 +190086,9 @@
 4	posee	poseer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	6:det	Entity=(NOCOREF:Gen--2-gstype:gen
 6	marca	marca	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	4:obj	ArgTem=arg2:atr
-7	de	de	ADP	sps00	ExtPos=ADV	6	advmod	6:advmod	MWE=de_por_vida|MWEPOS=ADV
-8	por	por	ADP	sps00	_	7	fixed	7:fixed	_
-9	vida	vida	NOUN	_	_	7	fixed	7:fixed	_
+7	de	de	ADP	sps00	_	9	case	9:case	MWE=de_por_vida|MWEPOS=ADV
+8	por	por	ADP	sps00	_	9	case	9:case	_
+9	vida	vida	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nmod	6:nmod	_
 10	de	de	ADP	sps00	_	12	case	12:case	_
 11	86	86	NUM	dn0000	NumForm=Digit|NumType=Card	12	nummod	12:nummod	_
 12	triunfos	triunfo	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	6:nmod	_
@@ -245522,10 +245522,10 @@
 42	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	43	det	43:det	Entity=(NOCOREF:Gen--2-gstype:gen(CESSCASTAA2000052520070c10_PLUS_CESSCASTAA2000052520070c26_PLUS_CESSCASTAA2000052520070c27-other-1-CorefType:ident,gstype:spec)
 43	colaboradores	colaborador	NOUN	ncmp000	Gender=Masc|Number=Plur	44	nsubj	44:nsubj	ArgTem=arg0:agt|Entity=NOCOREF:Gen)
 44	iban	ir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	40	ccomp	40:ccomp	ArgTem=arg1:pat
-45	de	de	ADP	sps00	ExtPos=ADV	44	advmod	44:advmod	ArgTem=argM:adv|MWE=de_puerta_en_puerta|MWEPOS=ADV
-46	puerta	puerta	NOUN	_	_	45	fixed	45:fixed	_
-47	en	en	ADP	sps00	_	45	fixed	45:fixed	_
-48	puerta	puerta	NOUN	_	_	45	fixed	45:fixed	_
+45	de	de	ADP	sps00	_	46	case	46:case	ArgTem=argM:adv|MWE=de_puerta_en_puerta|MWEPOS=ADV
+46	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	_
+47	en	en	ADP	sps00	_	46	case	46:case	_
+48	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	_
 49	a	a	ADP	sps00	_	51	case	51:case	_
 50	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	51	det	51:det	Entity=(NOCOREF:Gen--2-gstype:gen,HomoDD
 51	caza	caza	NOUN	ncfs000	Gender=Fem|Number=Sing	44	obl	44:obl	ArgTem=arg4:des
