@@ -7633,17 +7633,17 @@
 # text = Lo peor no es negarnos sino ignorarnos.
 # orig_file_sentence 003#45
 1	Lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	2	det	2:det	_
-2	peor	peor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	4	nsubj	4:nsubj	ArgTem=arg1:tem
-3	no	no	ADV	rn	Polarity=Neg	4	advmod	4:advmod	_
-4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
+2	peor	peor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	0	root	0:root	ArgTem=arg1:tem
+3	no	no	ADV	rn	Polarity=Neg	2	advmod	2:advmod	_
+4	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	2:cop	_
 5-6	negarnos	_	_	_	_	_	_	_	_
-5	negar	negar	VERB	vmn0000	VerbForm=Inf	4	ccomp	4:ccomp	ArgTem=arg2:atr
+5	negar	negar	VERB	vmn0000	VerbForm=Inf	2	csubj	2:csubj	ArgTem=arg2:atr
 6	nos	yo	PRON	_	Case=Acc|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	5	obj	5:obj	_
 7	sino	sino	CCONJ	cc	_	8	cc	8:cc	_
 8-9	ignorarnos	_	_	_	_	_	_	_	SpaceAfter=No
-8	ignorar	ignorar	VERB	vmn0000	VerbForm=Inf	4	conj	4:conj	_
+8	ignorar	ignorar	VERB	vmn0000	VerbForm=Inf	5	conj	5:conj	_
 9	nos	yo	PRON	_	Case=Acc|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	8	obj	8:obj	_
-10	.	.	PUNCT	fp	PunctType=Peri	4	punct	4:punct	_
+10	.	.	PUNCT	fp	PunctType=Peri	2	punct	2:punct	_
 
 # global.Entity = eid-etype-head-other
 # newdoc id = 3LB-CAST-t5-0
